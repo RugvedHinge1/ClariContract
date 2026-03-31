@@ -1,0 +1,12 @@
+Yield Maintenance Agreement
+Wells Fargo Bank
+Counterparty
+UBS AG
+Wells Fargo Mortgage Backed Securities 2006-6 Trust
+on behalf of Wells Fargo Mortgage Backed Securities 2006-6 Trust
+27 April 2006
+01 April 2006
+1 April 2009
+The parties to this Agreement hereby agree that the law         of the State of New York shall govern their rights and duties in whole         without regard to the conflict of law provisions thereof (other than New         York General Obligations Law Sections 5-1401 and 5-1402).
+No transfer, amendment, waiver, supplement, assignment or other modification of this Transaction (other than the pledge of this Transaction to the Master Servicer pursuant to the Pooling and Servicing Agreement) shall be permitted by either party unless Moody's and Fitch have been provided notice of the same and confirm in writing (including by facsimile transmission) that they will not downgrade, qualify, withdraw or otherwise modify its then-current rating of the Certificates; provided however that except with respect to a transfer at the direction of UBS, nothing in this provision shall impose any obligation on UBS to give notice to any rating agency.
+Notwithstanding any provision herein or in the ISDA Form         to the contrary, the obligations of Counterparty hereunder are limited         recourse obligations of Counterparty, payable solely from the Trust         Estate (as defined in the Pooling and Servicing Agreement) and the         proceeds thereof to satisfy Counterparty's obligations hereunder.

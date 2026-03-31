@@ -1,0 +1,95 @@
+CLAUSE 1 — DEFINITIONS & EFFECTIVE DATE
+
+Defines Effective Date based on signature, HSR clearance, or Acceptance Time.
+
+CLAUSE 2 — AGREEMENT TERM STRUCTURE
+
+2.1 Agreement commencement and overall Agreement Term
+2.2 ctDNA Platform Development Program term (12 months)
+2.3 Immunotherapy Testing Platform Development Program term (5 years)
+2.4 Database Insights Term (5 years)
+2.5 CDx Development Program term (5 years)
+2.6 Sample Profiling Term (5 years)
+2.7 Signature Identification Renewal Terms
+2.8 Optional term extensions during Roche majority ownership
+
+CLAUSE 3 — GOVERNING LAW
+
+New York law governs; UN Convention on International Sale of Goods excluded.
+
+CLAUSE 4 — PRICING & MOST-FAVORED CUSTOMER OBLIGATIONS
+
+4.1 FMI pricing must be at least as favorable as offered to any other customer
+4.2 Roche entitled to pricing parity upon later favorable third-party pricing
+
+CLAUSE 5 — EXCLUSIVITY OBLIGATIONS
+
+5.1 Immunotherapy Exclusivity Period defined
+5.2 FMI prohibited from working with third parties in immunotherapy field
+5.3 Restrictions on data, technology, and result sharing
+5.4 Post-exclusivity third-party engagement allowed
+
+CLAUSE 6 — TERMINATION RIGHTS
+
+6.1 Roche termination without cause (work-stream basis)
+6.2 Marker-specific termination rights
+6.3 Molecular Information Platform termination rights
+
+CLAUSE 7 — ASSIGNMENT
+
+7.1 No assignment to third parties without prior written consent
+7.2 Affiliate assignments permitted
+
+CLAUSE 8 — FORECASTING & SUPPLY COMMITMENTS
+
+8.1 Rolling forecasts required
+8.2 Binding orders defined
+
+CLAUSE 9 — OWNERSHIP OF INTELLECTUAL PROPERTY
+
+9.1 Roche ownership of Immunotherapy Platform inventions
+9.2 Roche ownership of Advanced Genomic Analysis Results
+9.3 FMI assignment obligations
+9.4 Joint ownership of Joint Inventions
+
+CLAUSE 10 — LICENSE GRANTS (CORE IP ENGINE)
+
+10.1 Exclusive ctDNA license to Roche
+10.2 Non-exclusive research licenses
+10.3 Background IP cross-licenses
+10.4 Perpetual, royalty-free, sublicensable rights
+10.5 Territory-specific fallback licenses
+
+CLAUSE 11 — FAILURE-TO-COMMERCIALIZE FALLBACK RIGHTS
+
+11.1 FMI inability triggers Roche license rights
+11.2 Country-specific development fallback licenses
+
+CLAUSE 12 — POST-TERMINATION OBLIGATIONS
+
+12.1 Sample return or destruction
+12.2 Wind-down obligations
+12.3 Survival of IP ownership and licenses
+12.4 Joint Patent handling
+
+CLAUSE 13 — RECORDKEEPING & AUDIT RIGHTS
+
+13.1 Maintenance of books and records
+13.2 Audit rights (frequency limited)
+13.3 Confidentiality of audit materials
+13.4 International audit scope
+
+CLAUSE 14 — REPORTING OBLIGATIONS
+
+14.1 Progress reports to JRDC
+14.2 Final reports upon Work Stream completion
+
+CLAUSE 15 — QUALITY AUDITS
+
+15.1 Roche inspection rights
+15.2 Facility and procedural audits
+
+CLAUSE 16 — LIMITATION OF LIABILITY
+
+16.1 No indirect, special, incidental, or consequential damages
+16.2 Applies to contract, tort, and statutory claims

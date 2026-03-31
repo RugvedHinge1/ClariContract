@@ -1,0 +1,35 @@
+CLAUSE 1 — Term and Renewal
+
+The term of this Agreement shall be three (3) years from and including the effective date of this Agreement (the “Initial Term”). Thereafter, this Agreement shall automatically renew for successive one-year periods (each, a “Renewal Term”, and together with the Initial Term, the “Term”), unless either Party provides written notice of its intent to terminate the Agreement no later than [***] days prior to the expiration of the Initial Term or the applicable Renewal Term.
+
+CLAUSE 2 — Governing Law
+
+This Agreement shall be governed by and construed in accordance with the laws of the State of New York, without giving effect to its conflict of laws principles.
+
+CLAUSE 3 — Change of Control and Right of First Offer
+
+Notwithstanding anything to the contrary in this Agreement, Medica shall not enter into or consummate (a) any Change of Control or (b) any sale of all or substantially all of its assets relating to the manufacture of the Cartridges unless:
+
+(a) Medica provides Vapotherm with prior written notice of the proposed transaction, including the identity of the proposed acquirer and the material terms and conditions of such transaction;
+(b) Medica offers Vapotherm the opportunity to enter into such transaction on substantially the same terms and conditions; and
+(c) Vapotherm declines such offer within [***] days of receipt of the notice.
+
+CLAUSE 4 — Assignment
+
+Neither Party may assign or transfer this Agreement or any of its rights or obligations hereunder without the prior written consent of the other Party, except that Vapotherm may assign this Agreement to an Affiliate or to a successor acquiring all or substantially all of its assets or business related to this Agreement.
+
+CLAUSE 5 — Forecasting and Purchase Obligations
+
+The quantity forecasted for any month in a Rolling Forecast shall not be less than the aggregate number of Cartridges for which Vapotherm has previously submitted purchase orders specifying delivery in such month. Vapotherm shall order for delivery in any given month at least [***]% of the final forecasted quantity for that month (the “Final Forecast Quantity”).
+
+CLAUSE 6 — Audit and Inspection Rights
+
+Upon reasonable notice, Medica shall grant Vapotherm and its designees reasonable access to Medica’s facilities, manufacturing operations, procedures, and relevant books and records for the purposes of observing manufacturing activities and verifying compliance with applicable Laws and the terms of this Agreement.
+
+CLAUSE 7 — Limitation of Liability
+
+Except for indemnification obligations, neither Party shall be liable to the other for any indirect, consequential, or special damages, including loss of profits. Each Party’s aggregate liability arising out of or relating to this Agreement shall not exceed $[***], regardless of the form of action.
+
+CLAUSE 8 — Insurance Obligations
+
+Each Party shall maintain insurance coverage sufficient to cover its obligations under this Agreement. Medica shall obtain and maintain insurance coverage of not less than Euro [], including product liability coverage. Vapotherm shall maintain product liability insurance in an amount not less than $[]. Each Party shall provide certificates of insurance upon request and advance notice of any material change or cancellation of coverage.

@@ -1,0 +1,44 @@
+--- CLAUSE 1 — Term of Agreement ---
+The initial period of this Agreement (the "Initial Term") shall commence upon the Effective Date and continue until March 31, 2003.
+Thereafter, this Agreement shall renew only upon mutual written agreement of the Parties for up to three additional renewal terms of one year each (each, a "Renewal Term").
+This Agreement and performance under this Agreement shall be governed by the laws of the United States of America and the Commonwealth of Pennsylvania, excluding its conflicts of law provisions.
+
+--- CLAUSE 2 — Non-Solicitation ---
+During the Term and for a period of one year thereafter, Converge and Vert each agree not to directly or indirectly solicit, encourage, or cause others to solicit or encourage any employees or individual independent contractors of the other Party to terminate their employment or independent contracting relationship with the other Party and become an employee or contractor of the soliciting Party or its Affiliate.
+This provision does not prohibit:
+
+Responding to unsolicited employment inquiries;
+
+Indirect solicitations and other general employment activities (e.g., job postings, advertising positions) not specifically targeted at any individual.
+In the event of a Vert-Non-Renewal Election, the non-solicitation obligations shall cease to apply with respect to Converge's solicitation or encouragement of VNE Service Personnel to join Converge or its Affiliates.
+
+--- CLAUSE 3 — Assignment and Change of Control ---
+No transfer of this Agreement by operation of law or change in Control of a Party, including by merger, consolidation, or sale/transfer of equity interests, shall be considered an assignment.
+Otherwise, neither Party may assign this Agreement without the other Party's prior written consent, which shall not be unreasonably withheld.
+
+--- CLAUSE 4 — Minimum Fee ---
+Converge shall pay VNE a minimum fee of Four and One-Half Million Dollars ($4,500,000) for VNE's provision of Services during the Initial Term (the "Initial Term Minimum Fee").
+The number of Converge Support Personnel shall not exceed seven persons without VNE's prior approval.
+
+--- CLAUSE 5 — License of Materials ---
+Except as otherwise agreed in writing, Converge, to the extent it has the legal right, grants Vert an irrevocable, perpetual, worldwide, non-exclusive license to:
+
+Use, load, store, transmit, execute, copy, market, distribute, display, perform, and sublicense the Converge-Independent Materials and Third-Party Materials;
+
+Use such materials in both Source Code and Object Code formats;
+
+Make unlimited instantiations of such materials for any and all purposes.
+
+--- CLAUSE 6 — Limitation of Liability ---
+To the maximum extent permitted by law, neither Party shall be liable for any special, incidental, exemplary, or consequential damages arising out of or relating to this Agreement, including but not limited to lost profits, revenues, or business opportunities, regardless of legal theory or form of action.
+
+--- CLAUSE 7 — Warranty and Exclusive Remedy ---
+In the event of a breach of warranty, provided Converge reports such breach in writing within 90 days following performance of the Services in question, VNE shall, as its sole obligation and Converge's sole and exclusive remedy, promptly repair, replace, or re-perform the Services to correct the warranty non-compliance, within 30 days to the extent technically feasible.
+If a claim arises from a Product or Services under the Subscription License Agreement, remedies under that Agreement shall be the sole and exclusive remedies.
+If a claim arises from Maintenance, Update, Enhancement, or Services under this Agreement, remedies under this Agreement shall be the sole and exclusive remedies.
+
+--- CLAUSE 8 — Maximum Liability ---
+To the maximum extent permitted by law, the maximum liability of either Party under this Agreement for damages relating to any Maintenance, Update, Enhancement, or Services shall not exceed:
+(i) With respect to any Enhancement, the amounts paid by Converge to Vert for such Enhancement;
+(ii) With respect to Maintenance and Support Services, the amounts paid by Converge to Vert for such Services.
+Unless otherwise required by local law, any legal or other action related to this Agreement must be commenced no later than two years from the date the cause of action arose.

@@ -1,0 +1,91 @@
+--- CLAUSE 1 ---
+
+Unless earlier terminated as provided herein, this Agreement shall continue in effect for an initial term of seven (7) years (the “Initial Term”) and shall automatically renew for successive one (1) year periods (each a “Renewal Term”) unless either party provides written notice of non-renewal at least one hundred eighty (180) days prior to the beginning of the applicable Renewal Term.
+
+--- CLAUSE 2 ---
+
+This Agreement shall be governed by and construed in accordance with the laws of the State of California, excluding conflict of laws principles.
+
+--- CLAUSE 3 ---
+
+Until expiration or earlier termination of this Agreement, DIALOG agrees that it and its Affiliates shall not, without ENERGOUS’ prior written approval, intentionally sell, distribute, or work with any third party to develop products incorporating any Uncoupled Power Transfer Technology other than the Licensed Products, provided that this restriction shall not apply to services or products provided to the Key Customer if the Key Customer terminates its agreement with ENERGOUS.
+
+--- CLAUSE 4 ---
+
+DIALOG may terminate this Agreement immediately upon written notice to ENERGOUS if (a) ENERGOUS undergoes a Change of Control involving a competitor of DIALOG, or (b) ENERGOUS acquires any competitor of DIALOG, and ENERGOUS shall notify DIALOG of any such Change of Control or acquisition within the period specified herein, after which DIALOG’s termination right shall expire.
+
+--- CLAUSE 5 ---
+
+ENERGOUS may terminate this Agreement upon prior written notice to DIALOG if, following termination by the Key Customer of its agreement with ENERGOUS, DIALOG participates in or indicates its intention to participate in the development, design, or manufacture of products incorporating Uncoupled Power Transfer Technology not provided by ENERGOUS.
+
+--- CLAUSE 6 ---
+
+If DIALOG elects to discontinue Sales of any Product, DIALOG shall provide prior written notice to ENERGOUS, and upon such notice any exclusivity rights associated with that Product shall cease, except where DIALOG continues Sales of Product Updates, repackaged Product Dies, or MCMs.
+
+--- CLAUSE 7 ---
+
+Subject to the applicable exceptions, ENERGOUS shall not manufacture, sell, supply, or enable the manufacture or supply of Products or Product Die in commercial volumes, except through Semiconductor Suppliers to the Key Customer for Excluded Applications, and subject to specified customer-driven opt-out conditions.
+
+--- CLAUSE 8 ---
+
+During the Term and for the specified post-termination period, neither party shall solicit or recruit employees of the other party without prior written consent, except for responses to public advertisements or employees terminated without cause, and the parties acknowledge that such restrictions are reasonable and necessary.
+
+--- CLAUSE 9 ---
+
+ENERGOUS may terminate this Agreement with or without cause after the third anniversary of the Effective Date upon at least one hundred eighty (180) days’ prior written notice to DIALOG.
+
+--- CLAUSE 10 ---
+
+If ENERGOUS develops a New Product, ENERGOUS shall provide prior written notice to DIALOG, and ENERGOUS shall not negotiate with third parties regarding such New Product until DIALOG has exercised or waived its negotiation rights within the specified time periods.
+
+--- CLAUSE 11 ---
+
+ENERGOUS may terminate this Agreement immediately upon written notice if DIALOG undergoes a Change of Control involving a competitor of ENERGOUS or acquires a competitor of ENERGOUS, subject to the notice and timing provisions set forth herein.
+
+--- CLAUSE 12 ---
+
+If either party is acquired by a third party, the acquiring entity shall have the right, within the specified post-closing period, to terminate this Agreement upon written notice to the other party.
+
+--- CLAUSE 13 ---
+
+This Agreement may not be assigned by either party without the prior written consent of the other party, except that either party may assign this Agreement in its entirety, upon notice, to a successor in connection with a Change of Control.
+
+--- CLAUSE 14 ---
+
+Royalties and service fees payable by DIALOG and its Affiliates shall be calculated on a Product-by-Product basis in accordance with this Agreement.
+
+--- CLAUSE 15 ---
+
+DIALOG may terminate this Agreement immediately if specified design-win or Net Sales thresholds are not achieved within the timeframes set forth herein.
+
+--- CLAUSE 16 ---
+
+Upon expiration or termination of this Agreement and following any Wind Down or Continuing Obligation period, all right, title, and interest in the Tooling shall automatically transfer to ENERGOUS, and DIALOG shall, at ENERGOUS’ option, sell such Tooling at cost or destroy it and certify such destruction.
+
+--- CLAUSE 17 ---
+
+ENERGOUS grants DIALOG a non-exclusive, non-transferable license under the Product IP to use Deposit Materials released from escrow solely to address Epidemic Defects or Product design or production issues during the Term and any applicable Wind Down or Continuing Obligation period, subject to continued royalty payments.
+
+--- CLAUSE 18 ---
+
+Subject to the restrictions set forth herein, ENERGOUS grants DIALOG a non-exclusive, irrevocable, worldwide, sublicensable, royalty-bearing license under the Product IP to manufacture, repackage, sell, support, and distribute Licensed Products and to use associated Tooling and Documentation during the Term.
+
+--- CLAUSE 19 ---
+
+During any Wind Down Period following termination or expiration, specified license, sales, royalty, indemnification, and compliance provisions shall remain in effect for Products subject to existing design wins or Continuing Obligations, with DIALOG’s license becoming non-exclusive during such period.
+
+--- CLAUSE 20 ---
+
+ENERGOUS may audit DIALOG’s Records during the Record Retention Period through an independent auditor no more than once per calendar year, upon reasonable notice and without interfering with DIALOG’s normal business operations.
+
+--- CLAUSE 21 ---
+
+Except for specified carve-outs, neither party shall be liable for indirect, consequential, punitive, or special damages, and each party’s aggregate liability under this Agreement shall be subject to the stated monetary caps.
+
+--- CLAUSE 22 ---
+
+ENERGOUS shall bear responsibility for costs and expenses arising from Epidemic Defects, subject to the per-occurrence liability cap specified herein, and all warranties shall apply for the stated warranty period.
+
+--- CLAUSE 23 ---
+
+Each party shall maintain commercially reasonable general liability insurance during the Term and for three (3) years thereafter and shall provide certificates of insurance upon request.

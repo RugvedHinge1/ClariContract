@@ -1,0 +1,14 @@
+Support and Maintenance Agreement
+XACCT Technologies, Inc.
+_______________________________
+Licensee
+XACCT
+the ____ day of _______________2000
+the ____ day of _______________2000
+The initial term of this Agreement is one (1) year from the date of          delivery of the Product to Licensee unless earlier terminated in          accordance with this Agreement.
+The Agreement will be automatically          renewed for additional one (1) year terms (subject to applicable fee          adjustments) unless thirty (30) days prior to the anniversary of the          Effective Date Licensee gives written notice to XACCT of its intention          not to renew.
+The Agreement will be automatically          renewed for additional one (1) year terms (subject to applicable fee          adjustments) unless thirty (30) days prior to the anniversary of the          Effective Date Licensee gives written notice to XACCT of its intention          not to renew.
+The laws of the State of California          shall govern all issues arising under or relating to this Agreement,          without giving effect to the conflict of laws principles thereof.
+UNDER NO CIRCUMSTANCES, INCLUDING NEGLIGENCE,          SHALL XACCT BE LIABLE FOR ANY SPECIAL, INCIDENTAL OR CONSEQUENTIAL          DAMAGES INCLUDING, WITHOUT LIMITATION, DAMAGES FOR LOST PROFITS, LOSS          OF DATA, OR COSTS OF PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES,          ARISING IN ANY WAY OUT OF THIS AGREEMENT OR THE USE OF THE PRODUCT AND          DOCUMENTATION EVEN IF XACCT HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH          DAMAGES OR LOSSES.
+XACCT'S SOLE LIABILITY AND LICENSEE'S EXCLUSIVE REMEDY          FOR DAMAGES WITH RESPECT TO PRODUCT MAINTENANCE SHALL BE AS SET FORTH          IN THE LICENSE AGREEMENT.
+XACCT'S SOLE LIABILITY AND LICENSEE'S EXCLUSIVE REMEDY          FOR DAMAGES WITH RESPECT TO THE SUPPORT SERVICES UNDER ANY CONTRACT,          TORT (INCLUDING NEGLIGENCE), STRICT LIABILITY OR OTHER THEORY, SHALL BE          LIMITED TO THE AMOUNT PAID BY LICENSEE FOR THE SUPPORT SERVICES FOR THE          PRIOR 12 MONTHS.

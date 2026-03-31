@@ -1,0 +1,151 @@
+--- CLAUSE 1 ---
+
+The initial term of this Agreement shall be five (5) years from the date of execution and may be extended subject to satisfactory agreement on ongoing commercial terms, to be agreed two (2) months prior to the expiration of this Agreement.
+
+--- CLAUSE 2 ---
+
+This Agreement is governed by the laws of Victoria, Australia, and the parties submit to the jurisdiction of the courts of Victoria, Australia.
+
+--- CLAUSE 3 ---
+
+Commencing on the Exclusivity Date, and continuing for so long as IntriCon continues to make the required payments, the license granted to IntriCon under this Agreement shall, subject to the terms and conditions of this Agreement, be exclusive for Hearing Aids.
+
+--- CLAUSE 4 ---
+
+Commencing on October 1, 2008, and continuing for so long as IntriCon continues to make minimum payments as defined in Section 4.3, Dynamic Hearing agrees that it will not license any Dynamic Hearing Technology for Hearing Aids, subject to Clause 3.5.
+
+--- CLAUSE 5 ---
+
+The Exclusivity Date means October 1, 2008, being the date on which IntriCon makes its first quarterly payment of the Minimum Payment.
+
+--- CLAUSE 6 ---
+
+The rights granted under any agreements executed by Dynamic Hearing and a third party prior to January 1, 2009 shall be excluded from, and treated as exceptions to, the exclusivity of IntriCon’s License Grant.
+
+--- CLAUSE 7 ---
+
+To maintain exclusive rights to Dynamic Hearing Technology for Hearing Aids, IntriCon shall make minimum annual payments to Dynamic Hearing in accordance with the Minimum Payment Schedule.
+
+--- CLAUSE 8 ---
+
+Subject to the provisions of Section 11.1, Dynamic Hearing may terminate this Agreement upon three (3) months’ written notice to IntriCon.
+
+--- CLAUSE 9 ---
+
+Neither IntriCon nor Dynamic Hearing may assign or transfer any of its rights or obligations under this Agreement without the prior written consent of the other party.
+
+--- CLAUSE 10 ---
+
+A royalty rate of two percent (2%) per Base Product Unit shall be added to the initial base rate for each DSP feature or module based on Dynamic Hearing Technology that is added to a Base Product Unit, provided that the total royalty rate shall not exceed the maximum rates specified herein.
+
+--- CLAUSE 11 ---
+
+The maximum royalty rates specified herein include an initial base rate of three percent (3%) for each Ezairo DSP platform and one percent (1%) for each Single Chip Hearing Aid sold.
+
+--- CLAUSE 12 ---
+
+The Minimum Payment shall consist of an annual Access Fee of US$300,000 and a second component that increases from year to year in accordance with the Minimum Payment Schedule.
+
+--- CLAUSE 13 ---
+
+Dynamic Hearing grants to IntriCon, for the Term and in accordance with this Agreement, a license to use Dynamic Hearing’s Technology, Software and Documentation developed as of the Commencement Date to manufacture, import, sell and offer for sale Products containing such Technology and Software throughout the Territory.
+
+--- CLAUSE 14 ---
+
+IntriCon shall maintain complete and accurate records and shall make such records available for inspection, copying and audit by an independent auditor appointed by Dynamic Hearing during ordinary business hours during the Term and for a period of one (1) year following expiration or termination of this Agreement, provided that at least one Business Day’s written notice is given, audits are limited to one per calendar year, and audits shall be at Dynamic Hearing’s expense unless an underpayment in excess of five percent (5%) is identified.
+
+--- CLAUSE 15 ---
+
+Notwithstanding termination of this Agreement, IntriCon shall have the right to continue selling existing products incorporating Dynamic Hearing Technology, provided that IntriCon continues to pay applicable royalties and the relevant provisions of this Agreement remain in effect with respect to such sales.
+
+--- CLAUSE 16 ---
+
+Neither party shall be liable to the other for any indirect, consequential, special, incidental, third-party or economic loss, including loss of profits or data, arising in connection with this Agreement.
+
+--- CLAUSE 17 ---
+
+Dynamic Hearing’s aggregate liability to IntriCon for direct loss or damage arising in connection with this Agreement shall not exceed a maximum amount of five million dollars ($5,000,000).
+
+--- CLAUSE 18 ---
+
+Where any applicable law implies a term or warranty into this Agreement that cannot be excluded, Dynamic Hearing’s liability for breach of such term or warranty shall, at its option, be limited to the remedies permitted under applicable law.
+
+If you want, next we can:
+
+🔍 Force-merge or force-split specific clauses
+
+🧪 Cross-check exclusivity & royalty logic
+
+🛑 Decide if annotation quality is now stable enough to stop
+
+📏 Create weak-label rules from these patterns
+
+Send the next text block when ready.
+
+pasted.txt
+Document
+
+Here is the corrected, boundary-cleaned version, strictly applying your clause correction rules.
+✅ Junk + repetitions removed
+✅ Fragmented license blocks merged
+✅ Change-of-control logic kept intact
+✅ No over-splitting
+Source: uploaded file 
+
+pasted
+
+--- CLAUSE 1 ---
+
+The term of this IP Agreement shall commence on the Effective Date and continue until all Intellectual Property licensed hereunder enters the public domain or until this IP Agreement is terminated pursuant to Section 4.3, provided that the representations and warranties in Article III shall survive as set forth in the Acquisition Agreement.
+
+--- CLAUSE 2 ---
+
+This IP Agreement shall be governed by and construed in accordance with the laws of the State of Delaware, without reference to its conflict of law principles.
+
+--- CLAUSE 3 ---
+
+Effective as of the applicable Closing Date, the Seller hereby sells, assigns, transfers, conveys, and delivers to the Purchaser Assignees all of its right, title, and interest in and to the Assigned IP and all Ancillary IP Rights, together with the goodwill symbolized by any Assigned Trademarks, and the Purchaser Assignees hereby acquire and accept the same.
+
+--- CLAUSE 4 ---
+
+If, as a matter of Law in any jurisdiction, any Assigned IP cannot be fully assigned, the Seller shall assign all assignable rights to the fullest extent permissible and shall grant to the Purchaser Assignees an exclusive, irrevocable, perpetual, worldwide, royalty-free, fully paid-up license to use, exploit, and commercialize such non-assignable rights.
+
+--- CLAUSE 5 ---
+
+Neither party may assign this IP Agreement or any rights or obligations hereunder without the prior written consent of the other party, except that following the Initial Closing Date either party may assign this IP Agreement to an Affiliate, a secured lender, or a successor in connection with a merger, asset sale, or corporate reorganization, upon prior written notice.
+
+--- CLAUSE 6 ---
+
+A Change of Control of a party shall not extend any license rights granted under Article II to the acquiring Person or its Affiliates, except as expressly provided herein, and any surviving entity’s license rights shall be limited to the operation of the business existing as of the Change of Control Event unless otherwise permitted.
+
+--- CLAUSE 7 ---
+
+If a party assigns or transfers any Intellectual Property subject to a license under this Agreement, such assignment or transfer shall be expressly conditioned upon the assignee’s written agreement that such Intellectual Property remains bound by the applicable license grants.
+
+--- CLAUSE 8 ---
+
+Effective as of the Initial Closing Date, the Seller hereby grants to the Purchaser Licensees an irrevocable, perpetual, fully paid-up, royalty-free, worldwide, non-exclusive license under the Licensed IP (excluding Trademarks and Patents) to use, make, have made, sell, offer for sale, import, and otherwise dispose of products, services, and systems in connection with the Business, including Derivative Works and natural evolutions thereof.
+
+--- CLAUSE 9 ---
+
+Effective as of the Initial Closing Date, the Seller grants to the Purchaser Licensees a perpetual, fully paid-up, royalty-free, worldwide, non-exclusive license under the Licensed Patents to use and exploit such Licensed Patents in connection with the Business, including the manufacture, sale, and distribution of Smart Sensing Network Equipment and Public Safety LTE Smartphone Devices.
+
+--- CLAUSE 10 ---
+
+For a limited transition period following the applicable Closing Date, the Seller grants to the Purchaser Licensees temporary, royalty-free, non-exclusive rights to use specified Mobility Trademarks and Non-Mobility Trademarks solely in connection with the operation of the Business and Existing Stock, in a manner substantially consistent with prior use.
+
+--- CLAUSE 11 ---
+
+Effective as of the Initial Closing Date, the Purchaser shall grant to the Seller Parties a perpetual, royalty-free, non-exclusive license under the Acquired Company Patents, Assigned Patents, and Transferred IP to continue operating the Seller Business, including use, manufacture, sale, and support of existing products and Derivative Works.
+
+--- CLAUSE 12 ---
+
+Each Purchaser Licensee may grant sublicenses of the licenses granted under Section 2.2 to Affiliates, successors, distributors, OEMs, service providers, and customers solely as necessary to support the Business, subject to the limitations set forth in this IP Agreement.
+
+--- CLAUSE 13 ---
+
+If an arbitrator determines that any Outstanding Patent should have been assigned as an Assigned Patent, the Seller shall promptly assign such Patent to the Purchaser Assignees in accordance with this Agreement.
+
+--- CLAUSE 14 ---
+
+The sole and exclusive remedy for any breach of this IP Agreement, including representations, warranties, and covenants, shall be as set forth in Article 8 of the Acquisition Agreemen

@@ -1,0 +1,55 @@
+--- CLAUSE 1 ---
+
+The “Term” of this Agreement will commence on the Effective Date and will end on the earlier of: (a) the first anniversary of the expiration date of the last Purchase Schedule; (b) a termination date elected by a Party in a written notice delivered to the other Party any time after the expiration of the last Purchase Schedule; or (c) a termination date elected by a Party in a written notice delivered to the other Party as provided in Subsection 11(d) of this Agreement.
+
+--- CLAUSE 2 ---
+
+This Agreement and all claims or causes of action arising out of or related to this Agreement shall be governed in all respects, including as to validity, interpretation and effect, by the laws of the State of Illinois and the United States of America, without giving effect to its principles or rules of conflict of laws.
+
+--- CLAUSE 3 ---
+
+This Agreement, and its rights and obligations, may not be assigned or transferred by either Party, in whole or in part, without the prior written consent of the other Party, which consent will not be unreasonably withheld, conditioned or delayed. A change of control shall be deemed an assignment requiring consent hereunder, provided that any transfer or assignment that results in Seller’s and Buyer’s current common parent, Reynolds Group Holdings Limited, ceasing to control either Party shall not require the consent of the other Party.
+
+--- CLAUSE 4 ---
+
+A Party that breaches this Agreement will only be liable to the other Party for direct damages arising from such breach, and each Party waives any right to recover consequential, incidental, indirect, exemplary, punitive or other indirect damages from the other Party.
+
+--- CLAUSE 5 ---
+
+Notwithstanding the foregoing limitations of liability, this Agreement shall not limit a Party’s liability for: (1) defense and indemnification of an Indemnified Claim for which the Party is the Indemnifying Party; (2) infringement of the intellectual property of the other Party; (3) unauthorized disclosure or use of the Confidential Information of the other Party; (4) payment or reimbursement of any amount expressly required to be paid under this Agreement; or (5) intentional misconduct in violation of Applicable Laws.
+
+--- CLAUSE 6 ---
+
+If Buyer receives a product that fails to conform to the representations and warranties set forth in this Agreement, Buyer’s sole remedies for breach of warranty shall be to: (1) reject and return the non-conforming product for a refund, credit, or replacement in accordance with the SOP; (2) obtain reimbursement for reasonable, substantiated out-of-pocket expenses incurred in connection with a mandatory product recall or Seller-approved voluntary withdrawal; and (3) obtain indemnification for any Indemnified Claim arising from or relating to the non-conforming product as provided in Section 7.
+
+--- CLAUSE 7 ---
+
+During the Term of this Agreement, each Party shall maintain the minimum types and amounts of insurance coverage required under this Agreement.
+
+--- CLAUSE 8 ---
+
+Each Party shall maintain Workers’ Compensation Liability Insurance providing coverage in the amounts required by Applicable Law for workplace and work-related injuries and illnesses, including coverage under applicable U.S. federal and state statutes, and such insurance shall include alternate employer and waiver of subrogation endorsements.
+
+--- CLAUSE 9 ---
+
+Each Party shall maintain Employers’ Liability Insurance on an occurrence basis with limits of at least $10,000,000 per occurrence, including coverage for workplace and work-related injuries and illnesses, and such policy shall include a waiver of alternate employer endorsement.
+
+--- CLAUSE 10 ---
+
+Each Party shall maintain Automobile Liability Insurance on an occurrence basis with a combined single limit of at least $10,000,000 per occurrence and in the aggregate for owned, non-owned, and hired vehicles, including additional insured and waiver of subrogation endorsements.
+
+--- CLAUSE 11 ---
+
+Each Party shall maintain Commercial General Liability Insurance on an occurrence basis with a combined single limit of at least $10,000,000 per occurrence and in the aggregate, including coverage for premises and operations, products and completed operations, contractual liability, broad form property damage, and personal injury, and such policy shall include additional insured and waiver of subrogation endorsements.
+
+--- CLAUSE 12 ---
+
+Each Party shall maintain Property Insurance providing “all risk” coverage at replacement value for its machinery, equipment, fixtures, tools, materials and other property, including coverage for natural and weather-related events, and such policy shall include a waiver of subrogation endorsement.
+
+--- CLAUSE 13 ---
+
+All insurance maintained by an insuring Party shall be primary and non-contributory with respect to any insurance maintained by the other Party, but only with respect to the negligence or legal liability of the insuring Party.
+
+--- CLAUSE 14 ---
+
+Each insuring Party shall deliver written evidence of the required insurance coverage, including certificates of insurance, declaration pages, and required endorsements, to the other Party within the time periods specified herein, and all insurers shall maintain an A.M. Best rating of at least A-Minus VII.

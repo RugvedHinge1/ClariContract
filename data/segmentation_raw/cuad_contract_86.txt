@@ -1,0 +1,70 @@
+CLAUSE 1 — Parties & Definitions
+
+This Global Maintenance Agreement is entered into between Avions de Transport Régional (“ATR” or the “Repairer”) and Azul Linhas Aéreas Brasileiras S/A (“AZUL” or the “Company”), each individually a “Party” and collectively the “Parties.”
+
+CLAUSE 2 — Effective Date and Term
+
+This Agreement enters into force on the Signing Date and shall continue for the initial term commencing on the Start Date and lasting for the duration specified in Clause 3.1 (the “Initial Term”), unless earlier terminated in accordance with this Agreement.
+
+CLAUSE 3 — End Date Definition
+
+“End Date” means the date on which this Agreement expires or is terminated, being the earliest of:
+(a) the end of the Initial Term;
+(b) the end of any renewal term; or
+(c) the effective date of termination pursuant to Clause 16.
+
+CLAUSE 4 — Renewal
+
+Upon expiration of the Initial Term, this Agreement shall automatically renew for successive annual terms unless either Party provides written notice of non-renewal within the period specified prior to the expiration of the then-current term.
+
+CLAUSE 5 — Governing Law
+
+This Agreement, and any dispute arising out of or relating to it, shall be governed by and construed in accordance with the laws of the State of New York, United States of America, excluding conflict of law principles.
+
+CLAUSE 6 — Exclusive Repair Obligation
+
+All items listed in Exhibit 3 and Exhibit 6 and withdrawn from stock by the Company shall be exclusively repaired by the Repairer during the Term.
+
+CLAUSE 7 — Termination for Convenience
+
+Subject to not being in breach of this Agreement, the Company may terminate this Agreement for convenience by providing written notice, following which termination shall take effect after the applicable notice period specified herein, subject to payment of any applicable early termination fee.
+
+CLAUSE 8 — Assignment
+
+Neither Party may assign or transfer this Agreement or any rights or obligations hereunder, in whole or in part, without the prior written consent of the other Party, which shall not be unreasonably withheld or delayed, and any unauthorized assignment shall be null and void.
+
+CLAUSE 9 — Affiliate Assignment Exception
+
+A Party may assign or transfer its rights and obligations under this Agreement to an Affiliate upon prior written notice to the other Party, provided such assignment does not materially adversely affect the other Party.
+
+CLAUSE 10 — Subcontracting
+
+Nothing in this Agreement restricts the Repairer’s right to subcontract its obligations, provided the Repairer remains fully responsible for performance of the Services in accordance with this Agreement.
+
+CLAUSE 11 — Audit Rights (Repairer)
+
+The Repairer may audit the Company’s maintenance activities, conduct operational visits, and investigate abnormal failure rates, upon reasonable prior written notice.
+
+CLAUSE 12 — Audit Rights (Company)
+
+The Company may audit the Repairer’s performance of the Services during the Term upon prior written notice, and the Company shall bear audit costs unless the Repairer is found to be in default.
+
+CLAUSE 13 — Inventory Inspection
+
+Each Party shall provide full access to stock, records, and premises as reasonably required to enable inventory inspections and audits under this Agreement.
+
+CLAUSE 14 — Warranty
+
+For repaired or overhauled items, the warranty period shall commence on the delivery date and expire after the period specified in the applicable exhibit, subject to stated exclusions.
+
+CLAUSE 15 — Limitation of Liability
+
+Subject to Clause 15.2, the Repairer shall not be liable for indirect, incidental, consequential, or special damages arising out of or in connection with this Agreement.
+
+CLAUSE 16 — Insurance Obligations
+
+Each Party shall procure and maintain insurance coverage in accordance with industry standards, including aviation liability, product liability, hangar keeper liability, hull insurance, and spares all-risk insurance, as applicable.
+
+CLAUSE 17 — Insurance Certificates
+
+Each Party shall provide certificates of insurance evidencing compliance with this Agreement upon execution and upon renewal of applicable policies.

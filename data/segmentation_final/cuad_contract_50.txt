@@ -1,0 +1,67 @@
+--- CLAUSE 1 ---
+
+The term of this Agreement shall commence on the Effective Date and continue until acceptance of all Deliverables for Milestones #1 and #2 and completion of Milestone #3, unless earlier terminated as provided herein or as mutually agreed by the Parties.
+
+--- CLAUSE 2 ---
+
+This Agreement shall be governed by and construed in accordance with the laws of the State of New York, without regard to its conflict of laws provisions.
+
+--- CLAUSE 3 ---
+
+Except as specifically provided in the Distribution Agreement, Conformis shall not develop, assist in developing, or cause the development of Patient-Specific Instrumentation for Off-The-Shelf Knee Implants for any Third Party in the field of orthopedics until January 1, 2032, provided that Conformis and any Acquirer may develop such instrumentation for their own Off-The-Shelf Implants and those of their Affiliates.
+
+--- CLAUSE 4 ---
+
+Nothing herein shall prevent Conformis from granting licenses, releases, covenants not to sue, or other immunities under any Patents to third parties, including rights that authorize manufacture, use, or sale of Patient-Specific Instrumentation outside the Buyer Field.
+
+--- CLAUSE 5 ---
+
+If a Party elects not to file, continue, prosecute, or maintain any Joint IP Rights, such Party shall notify the other Party, and the other Party may elect to continue prosecution or maintenance of such Joint IP Rights at its sole expense and in the names of both Parties.
+
+--- CLAUSE 6 ---
+
+Except as otherwise expressly permitted, neither Party may assign this Agreement or any rights or obligations hereunder without the prior written consent of the other Party, provided that either Party may assign this Agreement to an Affiliate or in connection with a sale of all or substantially all of its business or assets, subject to assumption of obligations and simultaneous assignment of related agreements as required herein.
+
+--- CLAUSE 7 ---
+
+Any assignment of this Agreement not made in accordance with the assignment provisions set forth herein shall be null and void.
+
+--- CLAUSE 8 ---
+
+Any Party engaging Agents or other Third Parties in connection with work under this Agreement shall obtain written agreements requiring assignment of all resulting Inventions to such Party and compliance with the confidentiality obligations set forth herein.
+
+--- CLAUSE 9 ---
+
+Conformis shall assign, and hereby assigns, to Stryker all right, title, and interest in and to all Improved Stryker Background IP, and shall ensure that its employees and consultants execute all documents necessary to perfect such ownership in Stryker.
+
+--- CLAUSE 10 ---
+
+Each Party shall assign, and hereby assigns, to the other Party an undivided one-half interest in all Joint IP, and shall take all actions reasonably necessary to perfect such joint ownership, including securing assignments from employees, consultants, and agents.
+
+--- CLAUSE 11 ---
+
+Joint IP may be used freely by either Party and licensed to Third Parties by Conformis outside the Buyer Field and by Stryker within the Buyer Field, in each case without consent of or accounting to the other Party, subject to the limitations set forth herein.
+
+--- CLAUSE 12 ---
+
+All right, title, and interest in and to the Improved Conformis Background IP and KIB Product IP shall be jointly owned by the Parties.
+
+--- CLAUSE 13 ---
+
+Stryker hereby grants Conformis a non-exclusive license to Stryker Background IP and Improved Stryker Background IP solely to perform obligations under this Agreement and the Distribution Agreement.
+
+--- CLAUSE 14 ---
+
+Except as expressly provided, neither Party shall be liable to the other for indirect, consequential, special, or similar damages, even if advised of the possibility of such damages.
+
+--- CLAUSE 15 ---
+
+Conformis’ liability on a per-occurrence basis under this Agreement shall not exceed the greater of the specified monetary cap or the amount of insurance proceeds actually received in respect of such damages.
+
+--- CLAUSE 16 ---
+
+Termination pursuant to the applicable provisions of this Agreement and the License Agreement shall constitute Stryker’s sole remedy and Conformis’ exclusive liability for failure to deliver materially conforming Deliverables, except in cases of fraud, willful misconduct, gross negligence, or bad faith.
+
+--- CLAUSE 17 ---
+
+Notwithstanding anything to the contrary, Stryker’s sole remedy and Conformis’ exclusive liability for breach of the specified development obligations shall be as set forth in the Distribution Agreement.

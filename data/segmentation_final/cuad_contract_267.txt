@@ -1,0 +1,56 @@
+CLAUSE 1 — Term & Governing Law
+
+This Collaborative Development and Commercialization Agreement shall be effective as of the Effective Date and, unless earlier terminated by mutual written agreement of the Parties or pursuant to Section 9.2 (Termination At Will) or Section 9.3 (Termination for Cause), shall continue until Achaogen ceases development and commercialization of Plazomicin (the “Term”).
+This Agreement shall be governed by and construed in accordance with the laws of the State of Delaware, U.S.A., without regard to conflict of law principles.
+
+CLAUSE 2 — License Grant
+
+During the Term, Achaogen hereby grants to Microgenics a royalty-free, exclusive, worldwide license to use Achaogen Know-How, Achaogen Patents, and Achaogen Materials to research, develop, manufacture, use, market, and sell the Assay in the Territory.
+
+CLAUSE 3 — Termination Rights
+
+Achaogen may terminate this Agreement in its entirety, for any reason, upon at least sixty (60) days’ prior written notice to Microgenics.
+Either Party may terminate this Agreement pursuant to the termination provisions set forth herein.
+
+CLAUSE 4 — Patent Abandonment & Step-In Rights
+
+If the Responsible Party elects to abandon any applicable Patent, it shall provide written notice to the Review Party at least the specified number of days prior to any deadline requiring action to preserve rights.
+If the Review Party timely elects to assume responsibility, it shall have the right to conduct filing, prosecution, and maintenance of such Patent at its own expense.
+
+CLAUSE 5 — Assignment
+
+Neither Party may assign this Agreement without the prior written consent of the other Party, except that either Party may assign this Agreement to an Affiliate or to a Third Party acquiring all or substantially all of the assets to which this Agreement relates.
+Any assignment made in violation of this Section shall be null and void.
+
+CLAUSE 6 — Financial Consideration & Minimum Threshold Revenue
+
+In the event a Transfer License is granted, Achaogen shall owe no payments to Microgenics for the initial specified period and shall thereafter pay royalties on net sales at the agreed percentage.
+If Microgenics does not receive the applicable Minimum Threshold Revenue during a calendar year, Achaogen shall pay the agreed shortfall amount for that year, prorated if applicable.
+
+CLAUSE 7 — Intellectual Property Ownership
+
+Microgenics shall own all Trademarks developed for use in connection with the Assay and all inventions relating solely to Microgenics technologies.
+Achaogen shall retain ownership of all Achaogen Patents, Know-How, and Materials.
+Joint inventions shall be jointly owned, with inventorship determined in accordance with U.S. patent law.
+
+CLAUSE 8 — Reciprocal Licenses
+
+Microgenics grants Achaogen a royalty-free, non-exclusive license to use relevant Trademarks solely for promotion of Plazomicin.
+Microgenics further grants Achaogen a non-exclusive, sublicensable license under Microgenics Intellectual Property to the extent reasonably necessary to commercialize Plazomicin.
+
+CLAUSE 9 — Supply Failure & Contingent Licenses
+
+In the event Microgenics and any approved back-up supplier are unable to meet Assay supply requirements for a defined period, Microgenics shall grant Achaogen a temporary Shortfall License until supply capability is restored.
+
+CLAUSE 10 — Audits & Inspection Rights
+
+Achaogen shall have the right, upon reasonable notice and during normal business hours, to inspect manufacturing facilities, procedures, and records relevant to Microgenics’ obligations under this Agreement, including for-cause audits.
+
+CLAUSE 11 — Limitation of Liability
+
+Except for breaches of confidentiality or indemnification obligations, neither Party shall be liable for indirect, incidental, consequential, exemplary, or punitive damages.
+Each Party’s aggregate liability under this Agreement shall not exceed the agreed monetary cap.
+
+CLAUSE 12 — Insurance
+
+Each Party shall maintain adequate commercial general liability and product liability insurance, through self-insurance or commercially placed coverage, consistent with pharmaceutical and diagnostic industry standards.

@@ -1,0 +1,59 @@
+--- CLAUSE 1 ---
+
+The Term of this Agreement shall begin on the Effective Date and shall end fifteen (15) months thereafter.
+
+--- CLAUSE 2 ---
+
+This Agreement shall be governed by and interpreted under the laws of the State of Delaware, without regard to its conflicts of law provisions.
+
+--- CLAUSE 3 ---
+
+Beginning on the Launch Date and continuing during the Term, VerticalNet shall not place advertising relating to the commercial printing entities listed on Exhibit A, or other such entities subsequently identified by Impresse, on the VerticalNet Area of the Co-Branded Site.
+
+--- CLAUSE 4 ---
+
+Except as otherwise set forth herein, neither party shall assign, transfer, or delegate any rights or obligations under this Agreement, in whole or in part, whether voluntarily or by operation of law, without the prior written consent of the other party, provided that either party may assign this Agreement without consent to an Affiliate, a surviving entity in a merger or consolidation, or a purchaser of all or substantially all of its assets.
+
+--- CLAUSE 5 ---
+
+Impresse shall pay VerticalNet the agreed percentage of Impresse VerticalNet Revenue accruing during the Term, payable on or before the thirtieth (30th) day of the calendar quarter immediately following the quarter in which such revenue was collected.
+
+--- CLAUSE 6 ---
+
+If government regulations prevent Impresse from sharing revenues associated with the Impresse Services, the parties shall negotiate in good faith a compensation structure intended to provide VerticalNet with compensation economically equivalent to the agreed revenue sharing.
+
+--- CLAUSE 7 ---
+
+During the Term, Impresse agrees to purchase from VerticalNet Banners and Newsletters for a total price of at least the minimum amount specified herein, and to purchase a minimum amount in each calendar quarter, provided that no more than seventy percent (70%) of the quarterly purchase amount consists of either Banners or Newsletters.
+
+--- CLAUSE 8 ---
+
+Upon termination of this Agreement, VerticalNet and Impresse shall jointly own all User Data.
+
+--- CLAUSE 9 ---
+
+Impresse shall permit Users accessing the Co-Branded Site to access and use Co-Branded Content solely for their personal use in accordance with Impresse’s then-current standard license agreement governing such content.
+
+--- CLAUSE 10 ---
+
+Impresse hereby grants to VerticalNet a non-exclusive, non-transferable, royalty-free license to link to the Impresse Area of the Co-Branded Site.
+
+--- CLAUSE 11 ---
+
+During the Term of this Agreement and for one (1) year thereafter, VerticalNet may appoint a certified public accountant to audit Impresse’s financial records relating to payments owed under this Agreement, no more frequently than once per year, upon reasonable advance notice and in a manner that does not unreasonably disrupt Impresse’s business.
+
+--- CLAUSE 12 ---
+
+Except for specified indemnification obligations and breaches of designated representations and warranties, neither party shall be liable for any special, indirect, consequential, exemplary, or incidental damages arising out of or relating to this Agreement, regardless of the theory of liability and even if advised of the possibility of such damages.
+
+--- CLAUSE 13 ---
+
+Except as otherwise provided herein, no party may bring any claim or action arising out of or relating to this Agreement, including claims of fraud or misrepresentation, more than two (2) years after the cause of action accrues or becomes known, whichever is later.
+
+--- CLAUSE 14 ---
+
+Impresse shall not contest the validity of VerticalNet’s ownership of its Intellectual Property, provided that Impresse may contest such validity in any proceeding brought against Impresse alleging infringement or misappropriation of VerticalNet’s Intellectual Property.
+
+--- CLAUSE 15 ---
+
+VerticalNet shall not contest the validity of Impresse’s ownership of its Intellectual Property, provided that VerticalNet may contest such validity in any proceeding brought against VerticalNet alleging infringement or misappropriation of Impresse’s Intellectual Property.

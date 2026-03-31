@@ -1,0 +1,51 @@
+e-business Hosting Agreement
+Customer
+International Business Machines Corporation
+Services
+IBM
+Bluefly, Inc.
+1/14/02
+This Agreement will be effective beginning on 12:01 a.m., Eastern Time, on the day after the date of last signature to these Base Terms ("Effective Date") and ending on the expiration and/or termination of all Service Option Attachments, unless the Agreement is terminated earlier in accordance with the terms herein.
+This Agreement will be effective beginning on 12:01 a.m., Eastern Time, on the day after the date of last signature to these Base Terms ("Effective Date") and ending on the expiration and/or termination of all Service Option Attachments, unless the Agreement is terminated earlier in accordance with the terms herein.
+Each Service Option Attachment will renew automatically for an additional term equal in duration to the previous term of the applicable Service Option Attachment unless either party notifies the other party in writing at least ninety (90) days prior to the end of the then-current term for the applicable Service Option Attachment that it has elected to terminate such Service Option Attachment.
+Each Service Option Attachment will renew automatically for an additional term equal in duration to the previous term of the applicable Service Option Attachment unless either party notifies the other party in writing at least ninety (90) days prior to the end of the then-current term for the applicable Service Option Attachment that it has elected to terminate such Service Option Attachment.
+This Agreement will be governed by the substantive laws of the State of New York, without regard for its conflict of laws provisions.
+Customer may terminate this Agreement (including all Service Option Attachments) or any Service Option Attachment (with the exception of any Service Option Attachment that is a prerequisite for the provision of Services under a non-terminated Service Option Attachment) for convenience at the end of any calendar month by:
+
+a.    providing at least one month's prior written notice to IBM; and
+
+b.    paying the applicable early termination charges, if any, specified in       Attachment A and applicable Service Option Attachments.
+If Customer disagrees with any such changes, Customer may in its sole discretion terminate this Agreement (or some or all of the affected Service Option Attachments) without the payment of termination charges upon notice to IBM at least thirty (30) days prior to the effective date of the applicable change.
+Customer will not assign this Agreement or any of its rights hereunder without the prior written consent of IBM, such consent not to be unreasonably withheld.
+Customer grants to IBM:
+
+      1.    an irrevocable, nonexclusive, worldwide, paid-up license to use,             execute, reproduce, display, perform, distribute (internally and             externally) copies of, and prepare derivative works based on Type I             Materials; and       2.    the right to authorize others to do any of the same.
+IBM grants Customer an irrevocable, nonexclusive, worldwide,       paid-up license to use, execute, reproduce, display, perform, and       distribute, within Customer's Enterprise only, copies of Type II       Materials.
+Each of us grants only the licenses expressly specified herein.
+IBM grants Customer a nonexclusive, revocable license to use the Base Components solely in connection with the Services as provided under this Agreement.
+Customer grants to IBM:
+
+      1.    an irrevocable, nonexclusive, worldwide, paid-up license to use,             execute, reproduce, display, perform, distribute (internally and             externally) copies of, and prepare derivative works based on Type I             Materials; and       2.    the right to authorize others to do any of the same.
+IBM grants Customer an irrevocable, nonexclusive, worldwide,       paid-up license to use, execute, reproduce, display, perform, and       distribute, within Customer's Enterprise only, copies of Type II       Materials.
+In no event will either party be liable to the other for special,       incidental, or indirect damages or for any consequential damages       (including lost profits or savings), even if they are informed of the       possibility; provided that this Section 10 does not apply to Customer's       failure to pay any amounts owing to IBM under this Agreement (including       amounts owing for Services that would have been rendered but for       Customer's breach of this Agreement).
+In no event will either party be liable to the other for special,       incidental, or indirect damages or for any consequential damages       (including lost profits or savings), even if they are informed of the       possibility; provided that this Section 10 does not apply to Customer's       failure to pay any amounts owing to IBM under this Agreement (including       amounts owing for Services that would have been rendered but for       Customer's breach of this Agreement).
+Neither party will bring a legal action related to this Agreement more than two years after the cause of action accrued.
+Regardless of the basis on which Customer is entitled to claim damages from IBM (including fundamental breach, negligence, misrepresentation, or other contract or tort claim), IBM is liable for no more than:
+
+a.    indemnification payments as provided in Section 8.1;
+
+b.    damages for bodily injury (including death) and damage to real property       and tangible personal property; and
+
+c.    the amount of any other actual direct damages, up to the greater of       $100,000 or the charges paid by Customer to IBM for the Services in the       twelve (12) months immediately preceding the accrual of the first claim       related to the Services.
+It is the cumulative maximum for which IBM       and its Affiliates and Subcontractors are collectively responsible.
+Regardless of the basis on which IBM is entitled to claim damages from Customer (including fundamental breach, negligence, misrepresentation, or other contract or tort claim), Customer is liable for no more than:
+
+a.    Indemnification payments as provided in Section 8.2;
+
+b.    damages for bodily injury (including death) and damage to real property       and tangible personal property; and
+
+(c) the amount of any other actual direct damages, up to the greater of $100,000 or the charges paid by Customer to IBM for the Services in the twelve (12) months immediately preceding the accrual of the first claim related to the Services.
+It is the cumulative maximum for which Customer and its Affiliates are collectively responsible.
+This is IBM's entire obligation       to Customer with regard to any claim of infringement.
+IBM will give       Customer a credit equal to the amount Customer paid IBM for the applicable       Materials or for use of the applicable Base Components up to a maximum of       twelve (12) months of applicable charges.
+Except as expressly provided in Section 8, this Agreement does not create any intended third party beneficiary rights.

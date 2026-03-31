@@ -1,0 +1,28 @@
+--- CLAUSE 1 ---
+Parties & Term:
+Shipper: ECOPETROL / Sender: Solana Petroleum Exploration Colombia Limited
+Date: January 30, 2012 – July 29, 2012
+Governing Law: Republic of Colombia regulations
+ECOPETROL may terminate the Contract early without indemnity if the Sender assigns the Contract without authorization. Assignment is allowed only if the assignee is legally valid, financially capable, owns crude, and provides an acceptable bond. Written consent from ECOPETROL is required for any assignment.
+
+--- CLAUSE 2 ---
+Quality & Delivery:
+Minimum Hydrocarbon specifications: viscosity, gravity API, sulfur, salt, BSW, acidity, fluidity.
+Transporter may reject or charge costs for non-compliant hydrocarbons.
+Firm Capacity: Deliveries <95% or >105% of scheduled capacity incur transportation fees; deliveries within 95–105% charged based on actual volumes; possible 5% penalty on scheduled capacity.
+
+--- CLAUSE 3 ---
+Non-Firm Capacity & Sanctions:
+Non-firm deliveries <95% or >105% incur transportation fees and possible 5% sanction.
+Deliveries within 95–105% charged for volumes only, no sanction.
+Transporter may reject requests for prior breaches, insufficient quality, or inadequate volume.
+Basket of crude must include at least 10 types. Notifications required if monthly deliveries or withdrawals <95% of scheduled capacity.
+
+--- CLAUSE 4 ---
+Limits, Liability & Insurance:
+Minimum quality parameters listed in Annex 4. Maximum daily crude: 12% of total light crude at Orito Plant.
+Contracted Capacity = pipeline capacity committed via contracts.
+Liability: ECOPETROL responsible up to 75% of crude value lost/damaged, profit loss limited to 25% of indemnity.
+Extemporary nominations accepted only if capacity available; 2% penalty applies.
+Failure to fulfill obligations: 10% penalty of final contract value. Claims for quantity/quality: within 15 calendar days.
+Insurance & Bonds: Required for coverage of risks, including Performance Insurance Policy of COP 4,047,000,000.

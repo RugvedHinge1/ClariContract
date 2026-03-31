@@ -1,0 +1,71 @@
+Clause 1 – Term of Agreement
+
+This Agreement shall commence on the Effective Date and shall continue for a period of two (2) years unless earlier terminated in accordance with its terms or extended by written agreement of both parties.
+
+Clause 2 – Extension of Term
+
+Cisco may extend the term of this Agreement for up to one (1) additional year by providing written notice to the Distributor at least thirty (30) days prior to the expiration of the then-current term.
+
+Clause 3 – Governing Law and Jurisdiction
+
+This Agreement shall be governed by and construed under the laws of the State of New York, United States of America, without regard to conflict of law principles, and the state and federal courts of California shall have jurisdiction over any disputes arising under this Agreement.
+
+Clause 4 – Non-Exclusive Appointment
+
+Cisco appoints Distributor as an authorized, non-exclusive distributor of Products and Services to Resellers located in the designated Territory.
+
+Clause 5 – Restriction on Product Procurement
+
+Distributor shall not purchase Products for resale from any entity other than Cisco, except for returned Products originally sold by Distributor to Resellers.
+
+Clause 6 – Termination Without Cause
+
+Either party may terminate this Agreement without cause by providing prior written notice to the other party within the notice period specified in this Agreement.
+
+Clause 7 – Assignment Restrictions
+
+Distributor may not assign or delegate its rights or obligations under this Agreement without Cisco’s prior written consent, except for assignments to its parent or majority-owned subsidiary meeting financial requirements.
+
+Clause 8 – Trademark License
+
+Cisco grants Distributor a limited, non-exclusive right to use Cisco trademarks solely for purposes of selling Cisco Products and performing obligations under this Agreement during its term.
+
+Clause 9 – Software Transfer Restrictions
+
+Cisco Software is non-transferable except as expressly permitted, including limited transfers to Affiliates under applicable Cisco policies.
+
+Clause 10 – Inventory Repurchase Upon Termination
+
+Upon termination or expiration of this Agreement under specified conditions, Cisco shall repurchase Distributor’s remaining Product inventory within the defined period, and Distributor shall return such inventory in accordance with Cisco’s instructions.
+
+Clause 11 – Audit Rights
+
+Distributor shall maintain accurate records and make them available for audit by Cisco upon prior written notice during regular business hours.
+
+Clause 12 – Limitation of Liability
+
+Except for specified exclusions, each party’s aggregate liability under this Agreement shall be limited to the greater of a specified monetary cap or the amounts paid under the Agreement during a defined lookback period.
+
+Clause 13 – Exclusion of Consequential Damages
+
+Neither party shall be liable for indirect, incidental, special, consequential, or punitive damages, including loss of profits or data, even if advised of the possibility of such damages.
+
+Clause 14 – Exclusive Remedy for IP Claims
+
+This Agreement sets forth the exclusive remedies for claims related to infringement or misappropriation of intellectual property rights.
+
+Clause 15 – No Termination Compensation
+
+Upon termination of this Agreement, Distributor shall have no right to damages, severance, or compensation for loss of goodwill, future profits, or promotional expenditures.
+
+Clause 16 – Warranty Disclaimer
+
+Cisco’s sole warranty obligations are limited to those expressly stated in Cisco’s published Limited Warranty applicable to the Products.
+
+Clause 17 – Warranty Service Obligations
+
+Distributor shall provide warranty coordination, including software patches, hardware replacements, and return procedures, in accordance with Cisco’s warranty policies.
+
+Clause 18 – Insurance Requirements
+
+Each party shall maintain workers’ compensation and commercial general liability insurance in the amounts required under applicable law and this Agreement.

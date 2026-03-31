@@ -1,0 +1,55 @@
+--- CLAUSE 1 — Term & Renewal ---
+
+This Agreement shall continue through the project’s in-service date and for a period of fifteen (15) years thereafter (the “Initial Term”) and shall automatically renew for up to two (2) additional five-year extension periods unless either Party provides written notice of termination at least six (6) months prior to the end of the Initial Term or any extension period.
+
+--- CLAUSE 2 — Governing Law ---
+
+This Agreement shall be construed and interpreted in accordance with the laws of the State of Ohio, without regard to conflict of law principles.
+
+--- CLAUSE 3 — Post-Termination Replacement Agreement Right ---
+
+Upon termination of this Agreement for reasons other than a default by Shipper, Shipper shall have the right to require MPL to enter into a new transportation services agreement with commercial terms that are, in the aggregate, equal to or more favorable to Shipper than fair market value terms negotiated at arm’s length.
+
+--- CLAUSE 4 — Pre-Service Termination Notice & Capacity Reallocation ---
+
+If Shipper elects to terminate this Agreement prior to commencement of transportation service, Shipper shall notify MPL within one hundred eighty (180) days of the project’s in-service date to allow MPL the opportunity to reallocate Shipper’s unused capacity as unsubscribed capacity.
+
+--- CLAUSE 5 — Expansion Capacity Right of First Offer ---
+
+To the extent permitted by governmental authorities, MPL shall grant Shipper a first right to submit a binding commitment for expansion capacity on terms specified by MPL, subject to the procedures and allocation mechanisms set forth herein.
+
+--- CLAUSE 6 — Expansion Commitment Allocation ---
+
+If binding commitments submitted by shippers exceed available expansion capacity, each committing shipper shall receive the lesser of its requested volume or its pro-rata share of available expansion capacity.
+
+--- CLAUSE 7 — Assignment Restrictions ---
+
+Neither Party may assign its rights or obligations under this Agreement without the prior written consent of the other Party, which shall not be unreasonably withheld, except in connection with a merger, reorganization, consolidation, or sale of substantially all assets.
+
+--- CLAUSE 8 — Volume Commitment & Deficiency Payments ---
+
+If Shipper’s quarterly shipments fall below the applicable Quarterly Volume Commitment, Shipper shall pay MPL a Quarterly Deficiency Payment equal to the deficiency volume multiplied by the applicable tariff rate for such quarter.
+
+--- CLAUSE 9 — Volume Commitment Guarantee ---
+
+Shipper guarantees that it shall meet its Quarterly Volume Commitment for each Contract Year or pay the applicable Quarterly Deficiency Payment as liquidated damages.
+
+--- CLAUSE 10 — Pre-Service Volume Adjustment ---
+
+Upon receipt of a valid Pre-Service Increase Request, MPL shall revise Shipper’s Quarterly Volume Commitment accordingly and update the applicable exhibit to reflect such revised commitment.
+
+--- CLAUSE 11 — Prepaid Transportation Credits ---
+
+If Shipper’s shipments exceed its Quarterly Volume Commitment, Shipper may apply prepaid transportation credits against amounts owed for transportation services during the applicable quarter.
+
+--- CLAUSE 12 — Limitation of Liability ---
+
+Except as expressly provided herein, each Party’s remedies for breach shall be limited to direct damages, and neither Party shall be liable for consequential, indirect, punitive, or economic damages.
+
+--- CLAUSE 13 — Construction Cost Reimbursement ---
+
+If Shipper terminates this Agreement and MPL is unable to fully replace Shipper’s committed volume, Shipper shall reimburse MPL for its pro-rata share of construction costs plus a ten percent (10%) administrative fee.
+
+--- CLAUSE 14 — Liquidated Damages & Exclusive Remedy ---
+
+The Parties agree that Construction Cost Reimbursement constitutes liquidated damages and represents MPL’s sole and exclusive remedy for termination by Shipper, and shall not be deemed a penalty.

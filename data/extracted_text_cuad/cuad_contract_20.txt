@@ -1,0 +1,55 @@
+Strategic Alliance Agreement
+Dynamic Hearing Pty Ltd
+IntriCon
+Dynamic Hearing
+IntriCon  Corporation
+1st day of October, 2008
+1st day of October, 2008
+The initial term of this Agreement shall be five (5) years from the date of execution and may be extended subject to satisfactory  agreement on ongoing commercial terms, to be agreed two (2) months prior to the expiration of this Agreement.
+This Agreement is governed by the laws of Victoria, Australia and the parties submit to the jurisdiction of the courts of Victoria,  Australia
+Commencing on the Exclusivity Date, and continuing for so long as IntriCon continues to make such payments, the license granted to  IntriCon under this Agreement will, subject to the terms and conditions of this Agreement, be exclusive for Hearing Aids.
+Commencing on October 1, 2008, and continuing for so long as IntriCon continues to make minimum payments as defined in 4.3,  Dynamic Hearing agrees that it will not license any Dynamic Hearing Technology for Hearing Aids, subject to Clause 3.5.
+Exclusivity Date means October 1, 2008, the date Intricon makes its first quarterly payment of the Minimum Payment;
+The rights granted under such agreements shall  be included as exceptions to the exclusivity of IntriCon's License Grant, if such agreements are executed by Dynamic Hearing and the third party  before January 1, 2009.
+To maintain exclusive rights to Dynamic Hearing Technology for Hearing Aids IntriCon will make minimum annual payments to  Dynamic Hearing as set out in the Minimum Payment Schedule.
+Subject to the provisions of 11.1, Dynamic Hearing may terminate this Agreement upon three (3) months written notice  to IntriCon of such termination.
+IntriCon may not assign or transfer any of its rights or obligations under this Agreement without the prior written consent of  Dynamic Hearing.
+Likewise, Dynamic Hearing may not assign or transfer any of its rights or obligations under this Agreement without the prior  written consent of IntriCon.
+A 2% royalty rate per Base Product Unit shall be added to the initial base rate for each DSP feature/module  that is based on Dynamic Hearing Technology and that is added to a Base Product Unit.
+However, such additional Royalty Payments when added  to the initial base rate shall not exceed in total the stated maximum rates specified in the table herein.
+Cumulative annual HH & ALD  Volume that use the Framework
+
+Ezairo Maximum Royalty Rate    SCHA Maximum Royalty Rate
+
+Less Than 20,000 Units    10%    8%    20,000-50,000 units    9%    7%    50,000-100,000 units    8%    6%    100,000-200,000 units    7%    5%    200,000-500,000 units    6%    4%    500,000 to 1,000,000 units    5%    3%    Over 1,000,000    5%    1.5%
+The maximum royalty rate identified in the table herein includes an initial base rate of 3% for each Ezairo DSP platform and 1% for each  Single Chip Hearing Aid (SCHA) sold
+The Minimum Payment consists of the Access Fee of US$300,000 per annum and  the Second Component that increases from year to year.
+Minimum Payment Schedule (All amounts are in US Dollars):
+PAYMENT  YEAR
+
+MINIMUM PAYMENT    ACCESS FEE    SECOND COMPONENT
+
+Year 1    $400,000    $300,000    $100,000    Year 2    $700,000    $300,000    $400,000    Year 3    $1,100,000    $300,000    $800,000    Year 4    $1,600,000    $300,000    $1,300,000    Year 5    $2,100,000    $300,000    $1,800,000
+Dynamic Hearing grants to IntriCon in accordance with this Agreement, for the Term, a license, to Use Dynamic Hearing's  Technology, Software and Documentation developed as of the Commencement Date to manufacture, import, sell and offer for sale throughout the  Territory, Products containing Dynamic Hearing's Technology and Software.
+(a)    such inspection, copying or audit must only be made after at least one Business Day's written notice;
+
+       (b)    such audit must not unreasonably interfere with the day to day operations of IntriCon; and
+
+       (c)    such audit must be at Dynamic Hearing's expense unless the auditor finds an underpayment royalty due under this  Agreement in excess of 5% in which case IntriCon must reimburse Dynamic Hearing's reasonable cost of such audit;  and
+
+       (d)    Audits will be limited to one audit in any calendar year.
+Notwithstanding anything herein to the contrary, IntriCon shall have a right after termination to continue selling  existing products that include the Dynamic Hearing Technology as long as IntriCon pays the appropriate royalties in  accordance with the payment clauses in section 4.9 and, for the avoidance of doubt, such other clauses of this  Agreement (including 4.3, 4.10, 5, 6 and 10.1 will continue to apply in respect of such sales.
+IntriCon must make all such records available for inspection, copying and audit by an independent auditor appointed by Dynamic  Hearing (and to which IntriCon has no reasonable objection) during ordinary business hours at any time during the Term and for a period of one  year following the expiration or earlier termination of this Agreement, provided that:
+such audit must be at Dynamic Hearing's expense unless the auditor finds an underpayment royalty due under this  Agreement in excess of 5% in which case IntriCon must reimburse Dynamic Hearing's reasonable cost of such audit;
+IntriCon must make all such records available for inspection, copying and audit by an independent auditor appointed by Dynamic  Hearing (and to which IntriCon has no reasonable objection) during ordinary business hours at any time during the Term and for a period of one  year following the expiration or earlier termination of this Agreement, provided that:
+IntriCon is not liable in any way to Dynamic Hearing for any indirect, consequential, third party, special or incidental  harm, liability, expense, cost, loss or damage, loss of profits, loss of data, exemplary damages or any other indirect  commercial or economic loss of any kind whatsoever incurred by Dynamic Hearing whether in negligence, tort, equity,  contract or otherwise, arising in connection with this Agreement;
+(i)    if the breach relates to goods:
+
+          (A)    the replacement of goods or the supply of equivalent goods; or
+
+          (B)    the repair of such goods; and
+
+          (ii)    if the breach relates to services: the supplying of the services again.
+Dynamic Hearing is not liable in any way to IntriCon for any indirect, consequential, third party, special or incidental  harm, liability, expense, cost, loss or damage, loss of profits, loss of data, exemplary damages or any other indirect  commercial or economic loss of any kind whatsoever incurred by IntriCon whether in negligence, tort, equity, contract  or otherwise, arising in connection with this Agreement;
+Dynamic Hearing's aggregate liability to IntriCon for direct loss and damages and all other liability not described herein  arising in connection with this Agreement whether in negligence, tort, equity, contract or otherwise, is limited to  payment of damages recoverable at law or equity up to a maximum of (and, for the sake of clarity must not exceed) $5m;
+if any legislation implies in this Agreement any term or warranty which cannot be excluded or modified, the liability of  Dynamic Hearing for a breach of any such term or warranty is limited, at the option of Dynamic Hearing, to any one or  more of the following:

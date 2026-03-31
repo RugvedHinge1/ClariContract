@@ -1,0 +1,28 @@
+# Node setup
+node_modules/
+dist/
+build/
+
+# Python setup
+venv/
+__pycache__/
+*.pyc
+
+# Environment setup
+.env
+
+# Machine Learning models and large files
+models/
+*.safetensors
+*.bin
+*.dll
+*.lib
+*.pt
+*.pth
+
+# IDE setup
+.vscode/
+
+# Logs and databases
+*.log
+*.sqlite3

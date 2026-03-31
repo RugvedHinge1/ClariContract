@@ -1,0 +1,63 @@
+--- CLAUSE 1 ---
+
+THIS STRATEGIC ALLIANCE AGREEMENT (the "Agreement") is made effective as of the 17th day of February 2016 and shall continue through February 16, 2019 (the "Initial Term"). After the Initial Term, this Agreement shall continue on a month-to-month basis until terminated by either party upon thirty (30) days prior written notice to the other setting forth the effective date of such termination.
+
+--- CLAUSE 2 ---
+
+The construction, interpretation, and performance of this Agreement and all transactions under it shall be governed by the laws of the State of Texas, irrespective of its conflict of law principles.
+
+--- CLAUSE 3 ---
+
+Subcontractor shall not assign any right or interest under this Agreement (excepting monies due or to become due) or delegate or subcontract any Work or other obligation to be performed or owed under this Agreement without the prior consent of EDGE.
+
+--- CLAUSE 4 ---
+
+Should the Agreement expire during the period of performance, all remaining Work of each Purchase Order shall be completed under the terms of the Agreement then in effect on the date of award for each respective Purchase Order, unless modified in writing by mutual consent of the parties.
+
+--- CLAUSE 5 ---
+
+As set forth in the Exhibit, EDGE shall have the opportunity to review and inspect all elements of the Work in a reasonable manner.
+
+--- CLAUSE 6 ---
+
+Subcontractor, during the term of this Agreement and for a period of one (1) year thereafter, shall not, directly or indirectly, solicit, hire, contract with, or engage the employment of any employee of EDGE with whom Subcontractor or its personnel have had contact as a result of Subcontractor's performance of this Agreement, unless Subcontractor (i) obtains the written consent of EDGE and (ii) pays EDGE a fee to be mutually agreed upon.
+
+--- CLAUSE 7 ---
+
+In the event Subcontractor directly employs or contracts with an employee of EDGE without the consent of EDGE, Subcontractor shall pay, as liquidated damages, an amount equal to two times the then monthly salary of such employee for a three-month period.
+
+--- CLAUSE 8 ---
+
+If within one (1) year from the date of acceptance of the Work, or within one (1) year from the completion and acceptance of all other work or services by EDGE (or within any longer warranty period specified in this Agreement), any defect exists or arises, Subcontractor shall, upon notice, promptly repair or remedy such defect at its sole cost and expense, unless EDGE elects another remedy.
+
+--- CLAUSE 9 ---
+
+The warranties set forth herein extend to the future performance of the materials and shall continue for the longer of (a) the warranty period applicable to EDGE’s sales to its customer, (b) one (1) year after acceptance by EDGE, or (c) such longer period as specified elsewhere in this Agreement. Any repaired or replacement material shall be warranted in accordance with this clause.
+
+--- CLAUSE 10 ---
+
+Subcontractor shall, at its own cost and expense, obtain and maintain in full force and effect during the term of this Agreement Commercial General Liability Insurance written on an occurrence basis, with limits of not less than $1,000,000 per occurrence and $2,000,000 in the aggregate, including contractual liability and completed operations coverage.
+
+--- CLAUSE 11 ---
+
+Subcontractor shall maintain Motor Vehicle Insurance covering bodily injury, death, or property damage arising from the ownership, maintenance, or use of motor vehicles, with limits of not less than $1,000,000 combined single limit.
+
+--- CLAUSE 12 ---
+
+Subcontractor shall maintain Workers’ Compensation Insurance as required by applicable state law and Employer’s Liability Insurance with limits of not less than $1,000,000 per occurrence.
+
+--- CLAUSE 13 ---
+
+Subcontractor shall maintain Umbrella or Excess Liability Insurance with limits of not less than $5,000,000 in excess of the required underlying coverages, subject to reduced limits for specified subcontractor classifications as set forth herein, and such policies shall follow form and include a drop-down feature.
+
+--- CLAUSE 14 ---
+
+All required insurance policies shall be written on an occurrence basis and shall include per-location or per-project aggregates where applicable.
+
+--- CLAUSE 15 ---
+
+EDGE and Mediacom, LLC shall be named as additional insureds under the applicable insurance policies, and Subcontractor shall provide certificates of insurance and endorsements acceptable to EDGE prior to commencement of the Work and upon renewal or replacement of coverage.
+
+--- CLAUSE 16 ---
+
+EDGE’s review or failure to object to any insurance documentation shall not constitute approval of coverage that does not comply with this Agreement, nor shall it constitute acceptance of the adequacy of such insurance.

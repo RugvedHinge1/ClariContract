@@ -1,0 +1,48 @@
+Reseller Agreement
+Telnet
+Galaxy
+695014 B.C. Ltd. dba Galaxy Telecom
+Galaxy Telnet SRL
+1s t day of June, 2004.
+1s t day of June, 2004
+"Effective Date" means the date first written above
+The initial term of this Agreement will be for two (2) year(s) commencing on the Effective Date.
+Thereafter, this agreement will renew automatically from year to year unless cancelled in writing by either Party giving the other written notice of such cancellation a minimum of 60 days before the end of the then current term.
+Thereafter, this agreement will renew automatically from year to year unless cancelled in writing by either Party giving the other written notice of such cancellation a minimum of 60 days before the end of the then current term.
+This Agreement shall be governed by and construed in accordance with the laws of the Province of British Columbia and the federal laws of Canada applicable therein, excluding its conflict-of-laws rules.
+Neither party may assign this Agreement without the prior written consent of the other.
+Table 1
+
+  Business Partner Pricing
+
+VoIP Services One-Time Fee Monthly Service Fee
+
+VoIP Connectivity (per port charge)
+
+Includes: Unlimited VoIP calls, VoIP Caller ID, Call waiting, Basic voicemail
+
+$9.95 $5.95
+
+VoIP Connectivity - Commpanion Galaxy Telecom Brand
+
+With i-box subscription
+
+Includes: Unlimited VoIP calls, VoIP Caller ID, Call waiting, Basic voicemail, 3-way Calling, Call forwarding, Do not disturb, Call hold, Auto answer, Call ignore, Call "go to voicemail", Redial, Mute
+
+$19.95 $1.95
+
+VoIP Connectivity - i-box Commpanion Galaxy Telecom Brand
+
+Stand alone subscription
+
+Includes: Unlimited VoIP calls, VoIP Caller ID, Call waiting, Basic voicemail, 3-way Calling, Call forwarding, Do not disturb, Call hold, Auto answer, Call ignore, Call "go to voicemail", Redial, Mute
+
+$19.95 $5.95
+
+VoIP
+Note 4 Unlimited calling FROM Virtual Calling Zone only. Long distance charges apply when calling to VCZ.
+Upon termination of this Agreement, Galaxy may, at its sole discretion accept inventory returns of Products.
+Galaxy shall have no liability to Telnet, whether in contract, tort (including negligence), strict liability or otherwise, for any special, indirect or consequential damages or for lost profits, in any matter related to this Agreement, including but not limited to any delay or failure by Galaxy to furnish, deliver or provide Products or Services; Galaxy's liability in any matter related to Product shall be limited to the purchase price paid by Telnet for the Product with respect to which such liability relates; Galaxy's liability in any matter related to Services shall be limited to the fee paid by Telnet for the Service with respect to which the liability relates in the month or months in which the event giving rise to the liability occurred.
+Neither Party shall be liable to the other for any damages or compensation in connection with termination of this Agreement including, without limitation, for loss of profits, loss of investment or expenditures made in reliance on this Agreement or loss of goodwill.
+Telnet's sole and exclusive remedies concerning Galaxy's performance or non-performance in any matter related to this Agreement or the provisioning of the Services or Products are limited to those expressly stated in this Agreement.
+Telnet acknowledges Galaxy's exclusive ownership of the Galaxy name and logo as well as certain other trademarks and trade names which Galaxy uses in connection with the Products and Services (the "Trademarked Material") and agrees that Telnet will not acquire any interest in any of the Trademarked Material by virtue of this Agreement or anything done pursuant to it;

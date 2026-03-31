@@ -1,0 +1,89 @@
+<<<<<<< HEAD
+Clause 1 — Governing Law
+
+This Agreement and all claims arising from the relationship between the Parties shall be governed by the laws of the State of Illinois, U.S.A., excluding conflict-of-laws principles, except where federal arbitration law applies.
+
+Clause 2 — Right of First Offer (ROFO)
+
+During the Development Term, each Party grants the other Party a right of first offer with respect to any proposed development opportunity involving a Hyatt All-Inclusive Resort within the Market Area.
+=======
+--- CLAUSE 1 ---
+
+Except to the extent governed by the Federal Arbitration Act or other federal law, this Agreement and all claims arising from the relationship between the Parties and their Affiliates under this Agreement shall be governed by the laws of the State of Illinois, without regard to conflict of laws rules, provided that any law regulating franchises or similar relationships shall apply only if its jurisdictional requirements are independently satisfied.
+>>>>>>> 405530ec767f84022b3bc0e696bdf191489680c5
+
+Clause 3 — Offer Notice Requirement
+
+<<<<<<< HEAD
+The Offering Party must deliver written notice to the Receiving Party of any Development Opportunity, together with reasonable due diligence information necessary to evaluate the opportunity.
+=======
+During the period beginning on the Effective Date and ending on December 31, 2018 (the “Development Term”), each Party shall grant to the other Party a right of first offer with respect to any proposed arrangement under which the Offering Party or its Affiliate seeks to acquire real property in the Market Area on which a Hyatt All-Inclusive Resort would operate.
+>>>>>>> 405530ec767f84022b3bc0e696bdf191489680c5
+
+Clause 4 — ROFO Exercise Period
+
+<<<<<<< HEAD
+The Receiving Party shall have ten (10) business days from receipt of the Offer Notice to notify the Offering Party whether it elects to exercise its right of first offer.
+
+Clause 5 — Good Faith Negotiation Obligation
+
+If the Receiving Party exercises its right of first offer, the Parties shall negotiate in good faith the terms of the applicable management or franchise agreement.
+
+Clause 6 — Acquisition Condition
+
+The right of first offer is conditional upon the Receiving Party or its affiliate acquiring the Development Property on terms acceptable to it within sixty (60) days following delivery of the Offer Notice.
+
+Clause 7 — Expiration of ROFO
+
+If the Receiving Party declines, fails to respond within the applicable period, or fails to acquire the Development Property within the required timeframe, the right of first offer shall automatically expire.
+
+Clause 8 — Freedom After ROFO Expiry
+
+Upon expiration of the right of first offer, the Offering Party may freely acquire, develop, operate, or grant rights to third parties with respect to the Development Property, subject only to existing agreements.
+
+Clause 9 — Third-Party Introduction Obligation (Hyatt)
+
+If a third party approaches Hyatt to operate a Hyatt All-Inclusive Resort without a designated manager, Hyatt shall notify Playa and introduce Playa to such third party for potential management negotiations.
+
+Clause 10 — Third-Party Introduction Obligation (Playa)
+
+If a third party approaches Playa to manage an all-inclusive resort without a designated brand, Playa shall notify Hyatt and introduce Hyatt for potential franchise negotiations.
+
+Clause 11 — Development Term Limitation
+
+The rights and obligations related to development opportunities apply only during the Development Term ending December 31, 2018.
+
+Clause 12 — Waiver of Punitive Damages
+
+Each Party irrevocably waives any right to claim or recover punitive or exemplary damages in any action or proceeding arising under this Agreement.
+=======
+If the Offering Party is required to offer a Development Opportunity to the Receiving Party, the Offering Party shall deliver written notice together with reasonable due diligence information sufficient to enable the Receiving Party to evaluate the Development Opportunity (the “Offer Notice”).
+
+--- CLAUSE 4 ---
+
+The Receiving Party shall have ten (10) business days after receipt of the Offer Notice to notify the Offering Party whether it elects to exercise its right of first offer.
+
+--- CLAUSE 5 ---
+
+If the Receiving Party exercises its right of first offer and the Receiving Party is Playa, Playa (or its Affiliate) and Hyatt’s Affiliate shall negotiate in good faith the terms of a management agreement and related documents for the operation of a Hyatt All-Inclusive Resort on the Development Property, provided that Hyatt’s Affiliate acquires the Development Property on acceptable terms within sixty (60) days after delivery of the Offer Notice.
+
+--- CLAUSE 6 ---
+
+If the Receiving Party exercises its right of first offer and the Receiving Party is Hyatt, Playa (or its Affiliate) shall negotiate in good faith the terms of a franchise agreement and related documents for the operation or development of a Hyatt All-Inclusive Resort on the Development Property, provided that Playa’s Affiliate acquires the Development Property on acceptable terms within sixty (60) days after delivery of the Offer Notice.
+
+--- CLAUSE 7 ---
+
+If the Receiving Party declines its right of first offer, fails to respond within the applicable notice period, or if the applicable Affiliate fails to acquire the Development Property within the specified sixty (60)-day period, the right of first offer shall expire and the Offering Party may thereafter pursue the Development Opportunity without restriction under this Agreement, subject to any restrictions under existing agreements between the Parties or their Affiliates.
+
+--- CLAUSE 8 ---
+
+If a third party approaches Hyatt during the Development Term with a proposal to operate a Hyatt All-Inclusive Resort in the Market Area and has not designated a management company, Hyatt shall notify Playa and introduce Playa to such third party to permit Playa, at its option, to negotiate for the opportunity to manage the resort.
+
+--- CLAUSE 9 ---
+
+If a third party approaches Playa during the Development Term with a proposal under which Playa would manage an all-inclusive resort in the Market Area and has not designated a brand, Playa shall notify Hyatt and introduce Hyatt to such third party to permit Hyatt, at its option, to negotiate for the opportunity to grant franchise rights to brand the resort as a Hyatt All-Inclusive Resort.
+
+--- CLAUSE 10 ---
+
+In any action, proceeding, or arbitration arising out of or relating to this Agreement or the relationship of the Parties, each Party irrevocably waives any right to claim or recover punitive or exemplary damages, acknowledging that the remedies provided under this Agreement and at law or in equity are adequate.
+>>>>>>> 405530ec767f84022b3bc0e696bdf191489680c5

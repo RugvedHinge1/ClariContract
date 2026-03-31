@@ -1,0 +1,55 @@
+--- CLAUSE 1 ---
+
+Subject to termination as provided herein, the non-exclusive license granted to Licensee shall have an initial term of thirty-six (36) months commencing on the acceptance date, and may be renewed thereafter for an additional period of seven (7) years at the option of the Licensor.
+
+--- CLAUSE 2 ---
+
+This Agreement shall be governed by and construed in accordance with the internal laws of the State of New York, without regard to conflict of laws principles.
+
+--- CLAUSE 3 ---
+
+During the Term of this Agreement and for three (3) years following its expiration or termination, Licensee shall not solicit any employee of Licensor or its Affiliates to terminate his or her employment with Licensor.
+
+--- CLAUSE 4 ---
+
+During the Term, Licensor shall have a right of first refusal, exercisable within five (5) business days following written notice, with respect to any bona fide third-party offer involving a sale of all or substantially all of Licensee’s assets or a merger or consolidation constituting a Change of Control.
+
+--- CLAUSE 5 ---
+
+If Licensor declines or fails to exercise its right of first refusal within the applicable exercise period, Licensee may consummate the transaction with the third party on the terms disclosed.
+
+--- CLAUSE 6 ---
+
+Upon the occurrence of a Change of Control of Licensee, this Agreement and all license rights granted hereunder shall automatically terminate unless Licensor has provided prior written consent, which shall not be unreasonably withheld where the acquiring party is not competitive with Licensor and does not adversely affect Licensor’s interests.
+
+--- CLAUSE 7 ---
+
+Licensee may not assign this Agreement or sublicense, transfer, lease, distribute, or otherwise convey any rights in the Licensed Technology, in whole or in part, without the prior written consent of Licensor, and any unauthorized assignment or transfer shall be void.
+
+--- CLAUSE 8 ---
+
+Licensor hereby grants to Licensee a non-exclusive license to use the Licensed Technology solely within the agreed Field of Use, subject to compliance with payment obligations and all restrictions set forth in this Agreement, and Licensor retains the unrestricted right to license the Licensed Technology to third parties.
+
+--- CLAUSE 9 ---
+
+Licensor shall be entitled to receive supplemental payments and rebates from Licensee calculated as specified percentages of Licensee’s gross revenues and billable platform fees derived from permitted third-party usage of the Licensed Technology.
+
+--- CLAUSE 10 ---
+
+Licensor may audit Licensee’s relevant accounting records through an independent audit professional upon written notice, and the cost of such audit shall be borne by Licensor unless discrepancies exceeding five percent (5%) are identified, in which case Licensee shall bear the cost.
+
+--- CLAUSE 11 ---
+
+Except for direct damages resulting from Licensor’s gross negligence or willful misconduct, neither Licensor nor its Affiliates shall be liable for any loss, damage, cost, or expense arising out of or relating to this Agreement or the Licensed Technology.
+
+--- CLAUSE 12 ---
+
+In no event shall Licensor be liable for any indirect, incidental, special, consequential, or punitive damages, including loss of profits, data, goodwill, or business interruption, regardless of theory of liability or whether advised of the possibility of such damages.
+
+--- CLAUSE 13 ---
+
+Licensor’s aggregate cumulative liability under this Agreement shall not exceed one-half (½) of the total amounts paid by Licensee to Licensor hereunder.
+
+--- CLAUSE 14 ---
+
+Neither Party shall be liable to the other for damages arising from expenditures, investments, or commitments made in connection with the termination or expiration of this Agreement in accordance with its terms.

@@ -1,0 +1,34 @@
+SPONSORSHIP AGREEMENT
+Wells Fargo Bank, N.A
+ISO
+iPayment, Inc.
+FDMS
+First Data Merchant Services Corporation
+Bank
+January 29, 2007
+January 29, 2007
+The initial term of this Agreement shall be four (4) Processing Years commencing on the Effective Date of this Agreement and ending on June 30, 2010 unless
+Thereafter, this Agreement shall automatically continue in effect until either party gives the other at least six (6) months prior written notice of termination.
+Thereafter, this Agreement shall automatically continue in effect until either party gives the other at least six (6) months prior written notice of termination.
+This Agreement shall be governed by and construed in accordance with the laws of the State of New York, without giving effect to New York conflict laws.
+(j)   At any time upon one hundred eighty (180) days prior written notice to the SERVICERS with no penalty.
+SERVICERS may terminate this Agreement prior to its expiration for cause upon prior written notice to ISO as follows:
+(k)   Upon the termination of the Service Agreement for any reason with one hundred eighty (180) days prior written notice to ISO;
+ISO may terminate this Agreement prior to its expiration for cause upon prior written notice to SERVICERS as follows:
+In addition, ISO shall provide written notice to SERVICERS within three (3) Business Days of any Change of Control of ISO.
+SERVICERS may terminate this Agreement prior to its expiration for cause upon prior written notice to ISO as follows:
+(l)   Upon a Change of Control of ISO with one hundred eighty (180) days prior written notice to ISO, unless the SERVICERS had previously consented to such change in control.
+Except as expressly set forth herein, ISO shall not subcontract, assign, license or in any other manner extend or transfer to any third party any right or obligation ISO has with respect to SERVICERS' Program.
+Except as expressly set forth herein, ISO shall not assign or otherwise transfer this Agreement or any of its rights or obligations hereunder, by operation of law or otherwise, or contract with any third party (other than the third parties named herein) to perform any of its responsibilities or obligations relating to this Agreement without the prior written consent of SERVICERS, which consent will not be unreasonably withheld.
+ISO may terminate this Agreement prior to its expiration for cause upon prior written notice to SERVICERS as follows:
+(f)   Upon an assignment of this Agreement by SERVICERS without ISO's prior written consent;
+SERVICERS may terminate this Agreement prior to its expiration for cause upon prior written notice to ISO as follows:
+(g)   Upon an assignment of this Agreement by ISO without SERVICERS' prior written consent;
+ISO agrees that the initial amount of the Offset Account will be $[***] and, thereafter, the Offset Account will, at all times, maintain collected funds in an amount at least equal to the amount then due SERVICERS hereunder (which shall be referred to herein as the "Minimum Balance").
+ISO shall make available (whether through public filings or directly) SERVICERS with annual audited financial statements prepared by an independent auditing firm within 90 days of the end of each fiscal year (and shall make available to SERVICERS quarterly financial statements upon request of SERVICERS).
+ISO will, at any and all reasonable times, permit SERVICERS' employees, agents and/or auditors to inspect ISO's books and records at SERVICERS' expense prior request and notice and if for a particular need.
+ISO will, at any and all reasonable times, permit SERVICERS' employees, agents, attorneys, auditors, or bank regulators to inspect ISO's place of business to audit its operations for compliance with all Rules, laws, regulations, and directives of any governmental regulatory agency or Bank Card association, all at SERVICERS' expense.
+Notwithstanding anything in this Agreement to the contrary, the cumulative liability of each of SERVICERS and ISO for all Losses, claims, suits, controversies, breaches or damages arising out of or related to this Agreement
+regardless of the form of action or legal theory relating to events in any one Processing Year shall not exceed [***] [***] times the amount of clearing/sponsorship fees paid to SERVICERS by ISO pursuant to this Agreement during the immediately preceding [***] [***] full months; provided, however, that this limitation shall not apply to either party's obligation to indemnify the other for credit/fraud losses or Losses arising from or related to the indemnifying party's (or its agents, representatives, Merchants, Other MSP's or IC's) failure to comply with Rules.
+Notwithstanding anything in this Agreement to the contrary, in no event shall any party hereto, their respective Affiliates or any of their respective directors, officers, employees, agents or subcontractors, be liable under any theory of tort, contract, strict liability or other legal theory for lost profits, lost revenues, lost business opportunities, exemplary, punitive, special, incidental, indirect or consequential damages, each of which is hereby excluded by agreement of the parties, regardless of whether the damages were foreseeable or whether any party or any entity has been advised of the possibility of the damages.
+ISO agrees to never contest the ownership of these marks and Visa and/or MasterCard may at any time immediately and without advance notice prohibit ISO from using their respective marks.

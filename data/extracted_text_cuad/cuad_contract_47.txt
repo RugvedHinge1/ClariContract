@@ -1,0 +1,47 @@
+--- CLAUSE 1 (Term & Renewal) ---
+
+Subject to earlier termination as provided in this Agreement, the initial term of this Agreement shall be for a period beginning on the Effective Date and ending ten (10) years thereafter. This Agreement will renew automatically thereafter for successive one-year terms unless and until one Party gives notification of termination with at least sixty (60) days written notice.
+
+--- CLAUSE 2 (Governing Law & Venue) ---
+
+The Parties agree that this Agreement shall be governed by and construed in accordance with the laws of the State of Arizona without regard to conflicts of law provisions thereof or any other applicable law, and that exclusive venue shall be in the federal or state courts located in Maricopa County, Arizona.
+
+--- CLAUSE 3 (Non-Solicitation) ---
+
+During the term hereof and for a period of five (5) years thereafter, each Party agrees not to, directly or indirectly, for itself or on behalf of any other person or entity, hire, solicit, contract for, attempt to solicit, or cause to be solicited the employment or services of any current or former employee of the other Party, unless a period of sixty (60) months has elapsed from the last date such employee was employed by the other Party, without the prior written consent of such other Party.
+
+--- CLAUSE 4 (Change of Control & Termination) ---
+
+A Change of Control shall occur with respect to the Manufacturer unless Subcontractor has expressly consented to such Change of Control in writing. In the event of a Change of Control, this Agreement shall immediately terminate.
+
+--- CLAUSE 5 (Assignment Restrictions) ---
+
+Neither Party may assign or transfer this Agreement by operation of law or otherwise. Any assignment made in contravention of this provision shall be null and void for all purposes.
+
+--- CLAUSE 6 (Royalties – Non-Rechargeable Products) ---
+
+For Manufacturer's Products that are non-rechargeable, Manufacturer shall pay Subcontractor a Royalty equal to the higher of (i) eighty percent (80.0%) of the Product Cost, or (ii) eighty dollars ($80) per unit.
+
+--- CLAUSE 7 (Royalties – Rechargeable Products & Payment Terms) ---
+
+For Manufacturer's Products that are rechargeable, Manufacturer shall pay Subcontractor a Royalty equal to the higher of (i) one hundred percent (100.0%) of the Product Cost, or (ii) one hundred dollars ($100) per unit. Royalties shall be paid fifty percent (50%) at the time of shipping, with the remaining fifty percent (50%) due within fifteen (15) days after the Products have shipped from the manufacturing facility.
+
+--- CLAUSE 8 (Termination for Cause & Inventory) ---
+
+If Manufacturer terminates this Agreement or cancels any purchase order for cause pursuant to Section 8.2, Manufacturer shall not be liable for any termination or cancellation charges; provided that Subcontractor may, at its sole discretion, purchase all or part of any remaining inventory.
+
+--- CLAUSE 9 (Audit Rights & Access to Records) ---
+
+Subcontractor agrees to provide Manufacturer, at Manufacturer’s expense and upon reasonable request during ordinary business hours, access to and copies of records, books, and documents relating to the subject matter of this Agreement, including schedules of audits of subcontractors, reports on material subcontractors, and routine reports relating to nonconforming materials identified during manufacture or inspection.
+
+--- CLAUSE 10 (Exclusive Remedy & Limitation of Liability) ---
+
+This Section sets forth Subcontractor’s sole and exclusive liability, and Manufacturer’s sole and exclusive remedy, with respect to any failure of Manufacturer’s Products to meet the warranty standards. In no event shall either Party be liable to the other for any cover damages, incidental, consequential, special, or punitive damages arising out of this Agreement or the sale of Products, whether based on contract, tort, negligence, strict liability, or otherwise, even if advised of the possibility of such damages, and even if any limited remedy fails of its essential purpose.
+
+--- CLAUSE 11 (Liquidated Damages – Non-Solicitation Breach) ---
+
+Each Party agrees that in the event it violates the non-solicitation provisions of this Agreement, it shall pay to the other Party, as liquidated damages and not as a penalty, an amount equal to one hundred times (100×) the affected employee’s then-current base annual salary.
+
+--- CLAUSE 12 (Repair or Replacement Procedure) ---
+
+Upon Manufacturer’s request, Subcontractor shall facilitate the repair or replacement of Manufacturer’s Products, provided that Manufacturer returns the Products to Subcontractor with transportation charges prepaid within fifteen (15) days following the expiration of the applicable thirty (30) day notice period.

@@ -1,0 +1,71 @@
+Clause 1 – Term and Renewal
+
+This Agreement shall remain in effect for a period of one (1) year from the Effective Date and shall automatically renew for successive one (1) year periods unless terminated in accordance with this Agreement.
+
+Clause 2 – Entire Agreement and Governing Law
+
+This Agreement, including all attachments and order acknowledgments, constitutes the entire agreement between the parties regarding the purchase, resale, and distribution of Products and shall be governed by the laws of the State of California, excluding conflict of law principles.
+
+Clause 3 – Exclusive Distribution Appointment
+
+NETGEAR appoints Distributor as the exclusive distributor within the Territory, subject to Distributor performing mutually agreed marketing activities set forth in the Marketing Plan attached as Exhibit 4.
+
+Clause 4 – Restriction on End-User Sales
+
+Distributor shall not sell or license Products directly to end-user customers without the prior written consent of NETGEAR.
+
+Clause 5 – Termination Without Cause
+
+Either party may terminate this Agreement at any time without cause upon ninety (90) days’ prior written notice to the other party.
+
+Clause 6 – Assignment
+
+Neither party may assign or delegate any rights or obligations under this Agreement without the prior written consent of the other party, which shall not be unreasonably withheld or delayed. Any unauthorized assignment shall be voidable.
+
+Clause 7 – Product Ordering Requirements
+
+Products shall be ordered in minimum or standard lot sizes as specified in the applicable Price Schedule. NETGEAR reserves the right to reject orders that do not comply with such requirements.
+
+Clause 8 – Product Returns Limitation
+
+The total value of returned Products shall not exceed the agreed percentage of Net Shipments invoiced during the specified preceding period.
+
+Clause 9 – Trademark License
+
+NETGEAR grants Distributor a non-exclusive, royalty-free, limited license to use NETGEAR trademarks solely for purposes authorized under this Agreement.
+
+Clause 10 – Audit Rights
+
+NETGEAR may, at its expense and not more than twice per year, audit Distributor’s relevant records during normal business hours to verify compliance with this Agreement.
+
+Clause 11 – Limitation of Distributor Liability
+
+Except for specified breaches, Distributor’s total liability arising out of or related to this Agreement shall not exceed the agreed monetary cap.
+
+Clause 12 – Limitation of NETGEAR Liability
+
+Except for specified breaches, NETGEAR’s total liability arising out of or related to this Agreement shall not exceed the agreed monetary cap.
+
+Clause 13 – Exclusion of Consequential Damages
+
+Neither party shall be liable for any indirect, incidental, special, or consequential damages, including loss of profits, data, or business opportunities, even if advised of the possibility thereof.
+
+Clause 14 – Warranty Disclaimer
+
+The warranties stated in this Agreement are exclusive and replace all other express or implied warranties, including warranties of merchantability and fitness for a particular purpose.
+
+Clause 15 – Software Warranty Remedy
+
+If Software fails to perform materially during the warranty period, NETGEAR’s sole obligation shall be to provide a fix, patch, or workaround at its discretion.
+
+Clause 16 – End-User Warranty Remedy
+
+End-users’ exclusive remedy shall be replacement of defective Products by the reseller, and NETGEAR’s sole obligation shall be issuance of an offsetting credit to the reseller.
+
+Clause 17 – No Termination Damages
+
+Except as expressly provided, neither party shall be liable to the other for damages arising from expiration or termination of this Agreement.
+
+Clause 18 – Insurance Requirements
+
+NETGEAR shall maintain reasonable insurance coverage, including workers’ compensation, general liability, and automobile liability insurance, as required by law.

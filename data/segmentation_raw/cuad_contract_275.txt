@@ -1,0 +1,75 @@
+--- CLAUSE 1 ---
+
+This Agreement shall take effect as of the Effective Date and shall expire upon completion of the Project in accordance with the Project Plan and payment of all amounts due, unless earlier terminated pursuant to this Agreement.
+
+--- CLAUSE 2 ---
+
+This Agreement shall be governed exclusively by and construed in accordance with the laws of the State of New York, United States of America, without regard to conflict of laws principles.
+
+--- CLAUSE 3 ---
+
+Subject to XENCOR’s compliance with this Agreement and payment of the applicable Technology Access Fee, BII grants to XENCOR a worldwide, irrevocable, exclusive, sublicensable, royalty-free license to use the Process and related BII Confidential Information, Know-How, Technology, and Intellectual Property solely for making and having made the Product.
+
+--- CLAUSE 4 ---
+
+Nothing in this Agreement shall restrict XENCOR from developing or using alternative manufacturing processes for its products, including the Product, provided that BII Confidential Information and Know-How are not used and XENCOR complies with its confidentiality, non-use, and intellectual property ownership obligations.
+
+--- CLAUSE 5 ---
+
+XENCOR shall provide BII written notice upon completion of Phase 1 clinical trials of the Product or upon entry into an agreement with a Business Partner, whichever occurs first, together with reasonable supporting documentation as applicable.
+
+--- CLAUSE 6 ---
+
+BII shall have a first right to negotiate in good faith to manufacture and supply Product for Phase 2 and Phase 3 clinical trials and, if applicable, commercial supply, at market-rate terms customary in the biopharmaceutical contract manufacturing industry, subject to the negotiation periods and notice requirements set forth herein.
+
+--- CLAUSE 7 ---
+
+If BII declines or fails to timely exercise its first right to negotiate, or if the Parties are unable to reach agreement within the applicable negotiation period despite good-faith efforts, XENCOR and any Business Partner may engage third parties for manufacture and supply of Product, subject to price-matching and notice requirements set forth herein.
+
+--- CLAUSE 8 ---
+
+If a third-party supply price exceeds a specified percentage of the price last proposed by BII, XENCOR shall notify BII and accept BII’s proposed price, and the Parties shall enter into a contract manufacturing agreement unless BII declines to do so within the applicable period.
+
+--- CLAUSE 9 ---
+
+BII’s rights of first negotiation shall terminate upon XENCOR’s payment of the Technology Access Fee or if BII fails to produce a viable cGMP-compliant manufacturing Process within a commercially reasonable timeframe.
+
+--- CLAUSE 10 ---
+
+This Agreement may not be assigned by either Party without the prior written consent of the other Party, except in connection with a merger, sale of stock, sale of assets, or other transfer of substantially all of the business to which this Agreement relates.
+
+--- CLAUSE 11 ---
+
+Each Party hereby assigns and agrees to assign to the other Party all right, title, and interest in Intellectual Property Improvements owned by the receiving Party pursuant to the ownership framework set forth herein, including exclusive ownership of Party-specific Improvements and joint ownership of jointly developed Improvements.
+
+--- CLAUSE 12 ---
+
+Any Improvements relating solely to one Party’s Confidential Information and Know-How shall be exclusively owned by that Party, and such Party shall control patent prosecution and maintenance, with the other Party providing reasonable assistance as necessary.
+
+--- CLAUSE 13 ---
+
+Any Improvements that do not fall within exclusive ownership categories shall be jointly owned by BII and XENCOR, with each Party entitled to practice and license such Improvements without accounting to the other.
+
+--- CLAUSE 14 ---
+
+Subject to confidentiality and non-use obligations, the Parties grant each other the non-exclusive, royalty-free licenses necessary to perform development, manufacturing, regulatory, and permitted commercial activities under this Agreement.
+
+--- CLAUSE 15 ---
+
+Except in cases of willful misconduct or where limitation is prohibited by law, neither Party shall be liable for incidental, indirect, consequential, punitive, or special damages, except for damages arising from negligent or intentional breach of confidentiality or non-use obligations.
+
+--- CLAUSE 16 ---
+
+Each Party’s aggregate liability and indemnification obligations under this Agreement shall be capped at the average annual aggregate amount paid or payable by XENCOR to BII, except that liability for negligent or intentional breach of confidentiality shall be subject to an increased cap, and third-party product liability claims shall not be limited as set forth herein.
+
+--- CLAUSE 17 ---
+
+Claims relating to Obvious Defects must be notified in writing within the specified period following receipt of Product, failing which the Product shall be deemed accepted as free of Obvious Defects as between the Parties.
+
+--- CLAUSE 18 ---
+
+Claims relating to Latent Defects may be asserted within the specified period following receipt of Product, provided that rejection is permitted only if the Acceptance Criteria are not met, and BII shall have the right to sample and retest rejected Product.
+
+--- CLAUSE 19 ---
+
+Each Party shall obtain and maintain during the Term and for a specified period thereafter liability insurance in amounts customary for similarly situated biopharmaceutical companies, covering mandatory liabilities including personal injury, bodily injury, and property damage.

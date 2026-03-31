@@ -1,0 +1,39 @@
+--- CLAUSE 1 ---
+
+The initial term of this Agreement (the “Initial Term”) shall commence on the Effective Date and shall continue for a period of ten (10) years thereafter.
+
+--- CLAUSE 2 ---
+
+This Agreement and any dispute or claim arising out of or in connection with it or its subject matter shall be governed by, and construed in accordance with, the laws of the People’s Republic of China, without regard to conflicts of law principles.
+
+--- CLAUSE 3 ---
+
+In the event E-House Research and Training Institute becomes entitled to receive royalties, fees or other remuneration from Licensee for use of the E-House Licensed Data and Information pursuant to amendments to the Master Transaction Agreement or otherwise, the Parties shall use good faith efforts to amend this Agreement so that Licensor becomes entitled to receive commercially reasonable fees from Licensee for use of the Licensed Domain Names and Licensed Content, provided that such fees shall not exceed those charged by Licensor to unaffiliated third parties, taking into account any other consideration received by Licensor.
+
+--- CLAUSE 4 ---
+
+Subject to the terms and conditions of this Agreement, Licensor hereby grants to Licensee an exclusive, non-transferable (except as set forth in Section 10.7) and non-sublicensable (except as provided in Section 2.1(c)) license to use the Licensed Domain Names in connection with the Business during the Term.
+
+--- CLAUSE 5 ---
+
+Subject to the terms and conditions of this Agreement, Licensor hereby grants to Licensee an exclusive, non-transferable (except as set forth in Section 10.7) and non-sublicensable (except as provided in Section 2.1(c)) license to use the Licensed Content in connection with websites associated with the Licensed Domain Names until the earlier of (i) termination or expiration of this Agreement or (ii) termination or expiration of the Agency Agreement, provided that any amendment or restatement of the Agency Agreement shall not be deemed a termination or expiration thereof.
+
+--- CLAUSE 6 ---
+
+This Agreement and any rights or authority granted hereunder shall not be assigned or transferred by either Party, including by operation of law or merger, without the prior written consent of the other Party, provided that Licensor may assign this Agreement without consent to any of its Affiliates and Licensee may assign this Agreement without consent to SINA Leju or an Affiliate of Licensee controlled by SINA Leju.
+
+--- CLAUSE 7 ---
+
+Licensor may terminate this Agreement upon written notice to Licensee upon the occurrence of a Change of Control.
+
+--- CLAUSE 8 ---
+
+Notwithstanding anything in this Agreement to the contrary, Licensee shall not sublicense or permit any third party to use the Licensed Domain Names or Licensed Content, provided that Licensee may sublicense such rights, without Licensor’s prior written consent, to SINA Leju and Licensee’s Affiliates controlled by SINA Leju solely for the purpose of operating the Business during the Term.
+
+--- CLAUSE 9 ---
+
+Upon termination (but not expiration) of this Agreement for any reason, Licensee shall be entitled to continue using the Licensed Domain Names and Licensed Content for a transition period not exceeding ninety (90) days, during which Licensee shall diligently work to transition to another solution.
+
+--- CLAUSE 10 ---
+
+Except as expressly permitted under the Trademark License Agreement, Licensee shall not use the Licensed Domain Names or Licensed Content in any manner that tarnishes or disparages Licensor, register or attempt to register domain names or trademarks confusingly similar to “SINA,” contest Licensor’s rights in the Licensed Domain Names, or use the Licensed Content for any unlawful or prohibited purposes.

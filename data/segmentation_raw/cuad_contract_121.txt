@@ -1,0 +1,74 @@
+--- CLAUSE 1 ---
+This Agreement shall become effective on the Effective Date and, unless earlier terminated pursuant to Article 13, shall remain in effect on a Product-by-Product and country-by-country basis until the expiration of the applicable Royalty Term.
+
+--- CLAUSE 2 ---
+This Agreement shall be governed by and construed in accordance with the internal laws of the State of California, without regard to conflict-of-law principles, except that matters relating to the construction or effect of any Patent shall be governed by the patent laws of the jurisdiction in which such Patent is granted.
+
+--- CLAUSE 3 ---
+Aimmune covenants that it shall not research or develop the Antibody itself, including any modification, variant, fragment, progeny, or derivative, in a manner that would result in a molecule that is neither the Antibody nor a Product.
+
+--- CLAUSE 4 ---
+Aimmune shall not Develop, Manufacture, or Commercialize the Product for use outside the Licensed Field.
+
+--- CLAUSE 5 ---
+Xencor covenants that it shall not, directly or indirectly, Develop, Manufacture, or Commercialize the Antibody or Product during the Term, or facilitate any Third Party to do so, except as expressly permitted under this Agreement.
+
+--- CLAUSE 6 ---
+Xencor grants to Aimmune an exclusive, worldwide, payment-bearing license under Xencor Patents and Joint Collaboration Patents, and a non-exclusive, payment-bearing license under Xencor Know-How, solely to Develop, Manufacture, and Commercialize the Product in the Licensed Field during the Term.
+
+--- CLAUSE 7 ---
+Aimmune grants to Xencor an exclusive license under Aimmune Patents and a non-exclusive license under Aimmune Know-How, which shall be irrevocable, perpetual, royalty-bearing, and sublicensable, to Develop, Manufacture, and Commercialize the Product as it exists at the effective date of termination.
+
+--- CLAUSE 8 ---
+Aimmune may terminate this Agreement in its entirety for convenience upon sixty (60) days’ prior written notice to Xencor.
+
+--- CLAUSE 9 ---
+If Aimmune elects not to maintain, prosecute, or file certain Product-related Patents, it shall notify Xencor in advance, and Xencor shall have the right to assume responsibility for such Patent activities.
+
+--- CLAUSE 10 ---
+Neither Party may assign this Agreement without prior written consent, except to Affiliates or in connection with a merger, acquisition, or sale of substantially all assets, and any prohibited assignment shall be null and void.
+
+--- CLAUSE 11 ---
+Aimmune shall pay Xencor an upfront payment consisting of cash and equity, including a cash payment of five million dollars ($5,000,000) and issuance of equity pursuant to the Stock Issuance Agreement.
+
+--- CLAUSE 12 ---
+If Generic Products enter a country market during the Royalty Term, royalty rates shall be reduced based on Net Sales thresholds relative to the Baseline Quarter, subject to specified percentage reductions.
+
+--- CLAUSE 13 ---
+No royalty rate reduction shall apply during the initial specified consecutive Calendar Quarters following Generic Product entry.
+
+--- CLAUSE 14 ---
+Aimmune may credit a percentage of royalties paid to Third Parties against royalties otherwise payable to Xencor for the same Product and country.
+
+--- CLAUSE 15 ---
+If a Product is not Covered by a Valid Claim in a country during the Royalty Term, the applicable royalty rate shall be reduced for the duration of such lack of coverage.
+
+--- CLAUSE 16 ---
+No permitted royalty reduction shall reduce royalties payable in any Calendar Quarter by more than the specified maximum percentage.
+
+--- CLAUSE 17 ---
+Upon termination, Aimmune shall assign to Xencor certain Product-related agreements, intellectual property, regulatory materials, and data, subject to assignability and Third-Party consent limitations.
+
+--- CLAUSE 18 ---
+Upon termination, Xencor shall assume management and financial responsibility for ongoing Clinical Trials assigned under this Agreement.
+
+--- CLAUSE 19 ---
+If any agreement or asset cannot be assigned, Aimmune shall reasonably cooperate to allow Xencor to obtain the benefits thereof.
+
+--- CLAUSE 20 ---
+All Joint Inventions shall be jointly owned by the Parties, and Patents covering such inventions shall be Joint Collaboration Patents.
+
+--- CLAUSE 21 ---
+Following termination, Aimmune may sell remaining inventory for a limited period, subject to continued payment obligations and compliance with this Agreement.
+
+--- CLAUSE 22 ---
+Upon termination, all licenses granted to Aimmune shall immediately terminate, and Aimmune shall cease all Product-related activities, subject to expressly stated survival rights.
+
+--- CLAUSE 23 ---
+Xencor may audit Aimmune’s records to verify royalty payments, subject to notice, frequency, and scope limitations.
+
+--- CLAUSE 24 ---
+Neither Party shall be liable for lost profits or indirect or consequential damages, except for indemnification obligations or breaches of confidentiality.
+
+--- CLAUSE 25 ---
+Aimmune shall maintain adequate clinical trial and product liability insurance and provide evidence and notice of changes to Xencor.

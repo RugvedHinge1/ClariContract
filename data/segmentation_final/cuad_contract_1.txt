@@ -1,0 +1,55 @@
+--- CLAUSE 1 ---
+
+"Term" means the earlier of: (a) the end of the two year period from the Effective Date to 31 July 2013; or (b) the last day of the calendar month within which the Maximum Distribution Commitment is reached. This Agreement shall commence on the Effective Date and, unless earlier terminated as set out in this Agreement, shall continue for the Term.
+
+--- CLAUSE 2 ---
+
+This Agreement is governed by English law and the parties submit to the exclusive jurisdiction of the English courts in relation to any dispute (contractual or non-contractual) concerning this Agreement, save that either party may apply to any court for an injunction or other relief to protect its Intellectual Property Rights.
+
+--- CLAUSE 3 ---
+
+[ * ] expected to experience, or [ * ] is experiencing, such Change of Control shall notify [ * ] in writing of this before or within [ * ] after the Change of Control. [ * ] may terminate this Agreement immediately upon written notice if there is a Change of Control of [ * ]. In this Clause the term "Control" shall mean the possession by any person(s) directly or indirectly of the power to direct or cause the direction of another person and "Change of Control" is to be construed accordingly. For the avoidance of doubt, if following [ * ] there is a transfer of shareholding or interests in Distributor to any existing or new shareholder(s) which results in any person or persons subsequently gaining Control of Distributor, then Google may exercise its right to terminate in accordance with this clause 5.4. For the avoidance of doubt, a Change of Control shall be deemed an assignment hereunder unless [ * ] does not exercise its [ * ].
+
+--- CLAUSE 5 ---
+
+[ * ] may [ * ] any of its rights or obligations under this Agreement without the prior written consent of [ * ].
+
+--- CLAUSE 6 ---
+
+Subject to the terms and conditions of this Agreement, Google grants to Distributor a limited, [ * ] license during the Term to use the Google Trademarks, in accordance with Google's trademark usage guidelines, solely to market and promote the Products consistent with this Agreement, provided that all use of the Google Trademarks shall be subject to Google's prior review and advance written consent.
+
+--- CLAUSE 7 ---
+
+Subject to the terms and conditions of this Agreement, Google grants to Distributor a [ * ] license during the Term to: (a) bundle the Distribution Products, in machine-readable binary code format only, solely with Distributor App(s); (b) distribute Bundles directly (or indirectly, subject to Clause 2.2 (Third Party Distribution)) to End Users in the Territory; (c) when indicated by the applicable Criteria Checker and requested by the End User in accordance with clause 3.2 (Form of Distribution Offering), install the Chrome Browser or the Google Toolbar (as applicable) on the End User's system using the Google Installers; and (d) reproduce (or have reproduced by Third Party Distributors as defined in Clause 2.2 (Third Party Distribution)), the Distribution Products to the extent necessary to exercise the rights granted in (a), (b) and (c).
+
+--- CLAUSE 8 ---
+
+During the Term, and for a period of [ * ] thereafter, Google may audit Distributor's relevant records to confirm Distributor's compliance with this Agreement.
+
+--- CLAUSE 9 ---
+
+Subject to Clauses 9.1 and 9.2, each party's total liability under or in connection with this Agreement (whether in contract, tort or otherwise) arising in any Contract Year is limited to the greater of (a) [ * ]% of the total payment due to the Distributor in the relevant Contract Year pursuant to Clause 4 (Payment Terms).
+
+--- CLAUSE 10 ---
+
+Nothing in this Agreement shall exclude or limit either party's liability for (a) death or personal injury resulting from the negligence of either party or their servants, agents or employees; (b) fraud or fraudulent misrepresentation; or (d) misuse of confidential information.
+
+--- CLAUSE 11 ---
+
+Subject to Clauses 9.1 and 9.2, neither party shall be liable under this Agreement (whether in contract, tort or otherwise) for any loss of business opportunity (which for the avoidance of doubt shall not include loss of advertising revenue), indirect or consequential losses, suffered or incurred by the other party (whether or not such losses were within the contemplation of the parties at the date of this Agreement).
+
+--- CLAUSE 12 ---
+
+Nothing in this Agreement shall exclude or limit either party's liability under Clause 10 (Indemnities), or Distributor's liability under Clause 2 (License Grants and Restrictions), Clause 3.5 (Exclusivity), Clause 3.6 (End User License Agreement), Clause 3.7 (Accurate Reproduction) or Clause [ * ].
+
+--- CLAUSE 13 ---
+
+Notwithstanding anything to the contrary, in no event shall the [ * ] paid or payable to Distributor by Google pursuant to Clause 4.1 (Payments) exceed the [ * ].
+
+--- CLAUSE 14 ---
+
+The foregoing Clauses 10.1 to 10.5 state the parties' entire liability and exclusive remedy with respect to infringement of a third party's Intellectual Property Rights.
+
+--- CLAUSE 15 ---
+
+Google warrants that the Distribution Products will for a period of [ * ] from the date of their supply to Distributor be free from any defect which has a materially adverse effect on their use or operation.

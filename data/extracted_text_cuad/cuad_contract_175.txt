@@ -1,0 +1,53 @@
+Network Management Outsourcing Agreement
+BSP
+Bank of South Pacific Ltd
+PNG
+BANK OF SOUTH PACIFIC LIMITED
+Datec
+DATEC (PNG) LIMITED
+Datec PNG Limited
+The commencement date for this contract will be 16th June 2004.
+The commencement date for this contract will be 16th June 2004.
+The initial term of the contracted agreement is 5 years from the commencement date.
+The BSP then have the option to renew the agreement for another 5 years subject to any restructuring of the agreement as required by the parties.
+This agreement will be construed in accordance with the laws of Papua New Guinea and the parties submit to the non-exclusive jurisdiction of the National Court of Papua New Guinea.
+Datec may terminate the whole or any part of this agreement for convenience at any time by giving the BSP at least 6 months prior written notice.
+The BSP may terminate the whole or any part of this agreement for convenience at any time by giving Datec at least 6 months prior written notice.
+If the BSP gives such a notice of termination, then:
+
+  (a) if the change of control:
+
+  (i) results in a competitor of the BSP controlling Datec or
+
+  (ii) is reasonably likely in the BSP's opinion, to have a detrimental effect on Datec's ability to provide the Services in accordance with the agreement,
+
+then the BSP will pay Datec according to Section 14 - "Termination" of this agreement and the Termination Table in Schedule C.
+The BSP may after giving due consideration to all circumstances and not acting unreasonably, terminate this agreement by giving written notice to Datec if there is a change of control or major shareholding of Datec.
+Datec must not assign this agreement or any right under this agreement unless Datec
+
+  (a) is not in breach of this agreement;
+
+  (b) obtains the prior written consent of the BSP
+
+  (c) ensures that the assignee agrees to be bound by all of the Datec's obligations under this agreement; and
+
+  (d) acknowledges that it remains bound by this agreement
+BSP may:
+
+  (a) assign all or part of this agreement to any person as part of a restructure; and
+
+  (b) assign or novate all or part of the rights and obligations under this agreement to any of the BSP's Related Company's as part of a re- organisation of its business.
+No later than 30 days after the end of each contract year the Base Fee must be increased or decreased in accordance with the increase or decrease in the CPI and such increases or decreases will be calculated by using the following formula:
+The BSP itself may also audit the Supplier's (and its subcontractors) records relevant to the supply of the Services for any reasonable purpose including processes, procedures and performance for operational risk assessment, regulatory requirements and annual reporting.
+Datec must give, and must ensure that its Subcontractors give, BSP and their Personnel, (including internal and external auditors and advisers) full access at all reasonable times and on reasonable notice to:
+
+  (a) any premises at which or from which Datec supplies the Services
+
+  (b) the Supplier Personnel; and
+
+  (c) equipment, Software systems, data, accounts, documents and records relating to the Services provided both by Datec and by its Subcontractors, but excluding information relating to the Datec's internal costs and margins for the Services,
+
+in order to enable the BSP to audit Datec's compliance with this agreement and for operational risk reasons.
+If the BSP terminates under clause 14.3 (Termination by BSP for Convenience) the BSP will pay Datec the Termination Fee calculated in accordance with Attachment C (Pricing).
+The BSP will provide documentary evidence to Datec that such insurance is in place for the term of the agreement.
+The BSP will provide full comprehensive replacement insurance cover for all assets contained in the Asset Register (Schedule A).

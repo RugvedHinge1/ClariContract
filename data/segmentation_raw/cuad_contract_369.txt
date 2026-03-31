@@ -1,0 +1,50 @@
+
+
+--- CLAUSE 1 ---
+
+DISTRIBUTOR AGREEMENT
+WLI
+Wireless Links Inc
+Power2Ship
+Jaguar Investments, Inc. and its affiliates,
+7th day of April, 2003
+7th day of April, 2003
+Unless otherwise terminated as provided herein, the initial term of this Agreement shall be three (3) years from the Effective Date and shall thereafter be automatically renewed for subsequent one (1) year periods unless either party notifies the other in writing of its election not to renew the Agreement at least one hundred twenty (120) days prior to the expiration of the then-current term.
+Unless otherwise terminated as provided herein, the initial term of this Agreement shall be three (3) years from the Effective Date and shall thereafter be automatically renewed for subsequent one (1) year periods unless either party notifies the other in writing of its election not to renew the Agreement at least one hundred twenty (120) days prior to the expiration of the then-current term.
+Unless otherwise terminated as provided herein, the initial term of this Agreement shall be three (3) years from the Effective Date and shall thereafter be automatically renewed for subsequent one (1) year periods unless either party notifies the other in writing of its election not to renew the Agreement at least one hundred twenty (120) days prior to the expiration of the then-current term.
+This Agreement, its interpretation and construction, and the remedies for its enforcement or breach are to be applied in accordance with the laws of the State of New Jersey.
+This Agreement may not be assigned by either party without the prior written consent of the other party.
+Power2Ship will pay WLI 10% of any activation commissions ("Unit Commissions"), if any, it receives as a result of any Unit activated on a specific wireless network.
+Notwithstanding the foregoing, Power2Ship is obligated to pay the License Fee to WLI for a minimum of 36 months.
+Once the monthly License Fee for a particular Unit has started, it will continue for a minimum of 36 consecutive months with the only exception being that should Power2Ship uninstall a particular Unit from one customer and install it at another customer, Power2Ship is permitted to suspend the monthly License Fee for that particular Unit for a maximum of 2 months during the life of this Agreement.
+Power2Ship may use for purposes of this Agreement such trademarks and trade names as appear on the Products and on promotional materials therefore when received by Power2Ship from WLI.
+The MidLink software is licensed to Power2Ship for the exclusive use with WLI's products.
+Power2ship commits not to connect to WLI's MidLink software using any other wireless devices and /or terminal (s) and /or GPS devices other than WLI branded products.
+WLI hereby grants to Power2Ship the non-exclusive right and license to distribute certain WLI's products and services (the "Products" or "Units") and software programs ("Licensed Programs") to Power2Ship's customers (which are end users) located in North America.
+Upon expiration of this Agreement or termination by either party, Power2Ship may sell off any remaining inventory of the Products or Licensed Software acquired prior to termination.
+WLI, at its own discretion, may visit Power2Ship's warehouse at normal business hours to verify the actual number of Units in inventory and/or the number of Units suspended.
+Said examination shall be at WLI's sole cost and expense during normal business hours and upon reasonable notice, and may not be conducted more than once annually; provided, however,                                                           --------  ------- that if such audit reveals an underpayment by Power2Ship of more than 10% for the period audited, Power2Ship shall pay WLI's actual costs and expenses for performing such audit.
+Neither party shall be liable to the other party for any special, incidental, or consequential damages arising in connection with, or out of termination of, this agreement.
+REPAIR OR REPLACEMENT BY WLI AS PROVIDED IN THIS LIMITED WARRANTY IS YOUR EXCLUSIVE REMEDY UNDER THIS LIMITED WARRANTY.
+The warranty and remedies set forth in Exhibit B are exclusive and in lieu of any other warranties or remedies, express or implied, including the implied warranties of merchantability and fitness for intended or particular purpose.
+Under no circumstances shall WLI be liable to Power2Ship or to any other person or entity for any incidental, special or consequential damages whether arising out of breach of warranty, breach of contract or otherwise even if WLI has been advised of the possibility of such claims or demands.
+The liability of WLI to Power2Ship for any claim whatsoever related to the Products or the Licensed Programs or this Agreement, including any cause of action in contract, tort, or strict liability, shall not exceed the total amount payable under this Agreement by Power2Ship to WLI within the most recent six-month period for the Licensed Programs (if such claim relates to the Licensed Programs), or for the WLI Products (if such claim relates to the WLI Products).
+WLI SHALL NOT BE LIABLE FOR ANY SPECIAL, INCIDENTAL, CONSEQUENTIAL OR EXEMPLARY DAMAGES.
+Within 14 days from discovery of a defect, the Integrator shall notify WLI      in writing of said defect.
+The first year warranty starts with the date of shipment      and terminates on the anniversary of the first year.
+Replacement or repaired units will be returned to      the Integrator within 14 working days of receipt of a defective unit at      WLI's cost.
+Any implied warranties of the Licensed Software are LIMITED to one year      starting from the date it was shipped to the integrator or starting with      the date specified as the starting date in the leasing and / or purchase      agreement with the Integrator.
+In addition, during the warranty period and/or duration of this agreement WLI from time to time may furnish Power2Ship with further releases of the Licensed Programs to provide corrections of significant programming or software errors.
+The first year limited warranty starts on the day of the activation of the Unit on a wireless network.
+WLI will provide a one year limited warranty      for its hardware products as per the terms and conditions described in      "Attachment B".
+Any implied warranties of the Licensed Software are LIMITED to one year starting from the date of purchase or for the period described in the contractual agreement with the Power2Ship.
+WLI at
+
+--- CLAUSE 2 ---
+
+its discretion will repair or replace the Equipment in accordance with the terms of this limited warranty and send it back to you.
+Wireless Links (WLI) warrants to the original end user purchaser ("You") that the Equipment will be free from defects in workmanship and materials ("Limited Warranty") for a period of one (1) year from the date of the purchase of the Equipment (the "Warranty Period").
+Power2Ship is advised to obtain and maintain property and casualty insurance for the Equipment against all risks of loss or damage.
+The amount of such insurance shall not be less than the replacement cost of the Equipment.
+All applicable rights to copyrights, patents, trademarks, trade names, logos and identifying slogans and other intellectual property rights in the products are the exclusive property of WLI and Power2Ship shall not contest such ownership.
+Power2Ship shall not contest the right of WLI and its affiliates to the use of any trademarks, service marks, commercial symbols or trade names used or claimed by WLI.

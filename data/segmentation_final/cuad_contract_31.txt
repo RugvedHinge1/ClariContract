@@ -1,0 +1,59 @@
+--- CLAUSE 1 ---
+
+The term of this Agreement shall commence on the Effective Date and shall continue in full force and effect for an initial period of five (5) years, and shall thereafter automatically renew for successive one (1) year periods unless either party provides written notice of termination at least thirty (30) days prior to the expiration of the initial term or any renewal term.
+
+--- CLAUSE 2 ---
+
+This Agreement shall be governed by the laws of the State of California, USA, excluding conflict of laws provisions and excluding the 1980 United Nations Convention on Contracts for the International Sale of Goods.
+
+--- CLAUSE 3 ---
+
+Neither party may assign this Agreement or any rights or obligations hereunder without the prior written consent of the other party, provided that either party may assign this Agreement in connection with a merger, acquisition, or sale of all or substantially all of its assets related to this Agreement without consent, except where such transaction involves a direct competitor of the other party, in which case consent shall be required, and any assignment in violation of this provision shall be null and void.
+
+--- CLAUSE 4 ---
+
+The parties shall share certain revenues related to purchases made by Customers utilizing Commerce One’s MarketSite.net Service in accordance with Exhibit B.
+
+--- CLAUSE 5 ---
+
+Subject to Commerce One’s pre-existing ownership of materials or technology provided to Corio, all Developments created solely by Corio during the Term to enable the Software to operate within Corio’s hosted environment shall be owned by Corio, unless such Developments are supported on an ongoing basis by Commerce One, in which case Commerce One shall retain ownership, and Commerce One hereby assigns to Corio any rights it would otherwise have in such Developments.
+
+--- CLAUSE 6 ---
+
+Ownership of intellectual property rights in any enhancements, modifications, or derivative works to the Software developed jointly by the parties or solely by Corio shall be negotiated by the parties prior to the commencement of such development work.
+
+--- CLAUSE 7 ---
+
+Subject to the terms and conditions of this Agreement, Commerce One grants to Corio a nonexclusive, nontransferable (except as expressly permitted herein), royalty-free or fee-bearing, fully paid-up, perpetual right and license in the Territory to reproduce, install, use, manage, and sublicense the Software, Software tools, utilities, and Demonstration Software on Corio Servers, to permit Customers to access and use the Software and MarketSite.net Service through Corio Servers, and to sell and distribute software licenses to Customers as expressly provided in this Agreement.
+
+--- CLAUSE 8 ---
+
+During the Term of this Agreement, each party authorizes the other to display and use its trademarks, trade names, and logos solely in connection with the sale, advertisement, service, and promotion of the Corio Services, Software, and MarketSite.net Service.
+
+--- CLAUSE 9 ---
+
+Within sixty (60) days of the Effective Date, Commerce One shall execute a source code escrow agreement with Corio and a mutually acceptable escrow agent and shall deposit a complete copy of the Software source code, including all updates, upgrades, and documentation, into an escrow account, with Corio bearing all costs associated with maintaining such escrow account.
+
+--- CLAUSE 10 ---
+
+If a Release Condition occurs and the Source Code is released from escrow, Corio shall hold the Source Code in confidence and use it solely for the purposes permitted under this Agreement, and any dispute regarding the occurrence of a Release Condition shall be resolved through negotiation and, if unresolved, arbitration in accordance with this Agreement.
+
+--- CLAUSE 11 ---
+
+Subject to Corio’s payment of applicable support and maintenance fees, Commerce One’s support and maintenance obligations shall continue after termination or expiration of this Agreement with respect to all Software Users granted access prior to such termination or expiration.
+
+--- CLAUSE 12 ---
+
+Each party shall maintain accurate books and records for at least three (3) years, which shall be subject to inspection and audit no more than once per calendar year upon reasonable notice, and if any audit reveals an underpayment exceeding five percent (5%), the underpaying party shall reimburse the reasonable costs of such audit.
+
+--- CLAUSE 13 ---
+
+Except for liability arising under Section 8, neither party’s total liability arising out of this Agreement or the use or performance of the Software shall exceed the total amount paid by Corio for the applicable transaction during the twelve (12) months preceding the filing of the claim, and neither party shall be liable for lost profits, costs of procurement of substitute goods or services, or any indirect, special, or consequential damages.
+
+--- CLAUSE 14 ---
+
+Commerce One warrants that during the Warranty Period the Software and MarketSite.net Service will perform in substantial accordance with the Documentation, will be free from defects in materials and workmanship, and will not contain any willfully introduced harmful or malicious code, and Corio’s sole and exclusive remedies for breach of warranty shall be correction, replacement, or termination with a refund of prepaid fees where correction is not reasonably possible.
+
+--- CLAUSE 15 ---
+
+Each party covenants that it shall not assert patent infringement claims against the other party or its licensees, customers, or distributors with respect to Developments licensed under this Agreement, so long as such entities hold a valid license to the Software or derivative products.

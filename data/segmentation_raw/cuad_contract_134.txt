@@ -1,0 +1,45 @@
+--- CLAUSE 1 — Term of Agreement ---
+Unless otherwise agreed in writing by Accuray and Distributor, and subject to the termination rights contained in this Agreement, this Agreement shall begin on the Effective Date and shall continue until the termination of the Strategic Alliance Agreement.
+If a Termination Election under Section 10.3 of the Strategic Alliance Agreement is made prior to such termination, this Agreement shall terminate 36 months after such Termination Election (the "Term").
+This Agreement shall be governed by, and construed in accordance with, the laws of the Federal Republic of Germany, excluding the United Nations Convention on Contracts for the International Sale of Goods (CISG) and the provisions of German private international law.
+
+--- CLAUSE 2 — Assignment and Change of Control ---
+Neither this Agreement nor any rights, interests, or obligations under this Agreement may be assigned or delegated, in whole or in part, by operation of law or otherwise, without prior written consent of the other Party; any assignment without such consent shall be null and void.
+However, this Agreement may be assigned in connection with a Change in Control of a Party, subject to the termination and other rights set forth in the Strategic Alliance Agreement.
+Siemens may assign its rights and obligations under this Agreement to any Distributor that agrees in writing to be bound by this Agreement and the Strategic Alliance Agreement; Siemens shall remain responsible if the assignee fails to perform its obligations.
+
+--- CLAUSE 3 — Licenses ---
+Software License: Accuray grants Distributor or Customer a non-exclusive, non-transferable, royalty-free right to use software provided in connection with the Products only in machine-readable form and only with the Products provided.
+
+Patent License: Accuray grants Customers of Products a non-exclusive, non-transferable, royalty-free license under any Accuray-owned or controlled Patents that would otherwise be infringed by the use of the Products in accordance with the applicable Specification.
+
+--- CLAUSE 4 — Transition Assistance ---
+Accuray and Distributor agree to negotiate in good faith an orderly transition of Distributor’s distribution responsibilities to Accuray or a third party designated by Accuray.
+Both Parties shall cooperate fully with any reasonable transition assistance required in the event of termination or expiration of this Agreement.
+
+--- CLAUSE 5 — Post-Termination Support ---
+Upon termination, Accuray shall continue to make available support services to Customers on commercially reasonable terms, including spare parts for the Systems, for a minimum period of ten (10) years after the last shipment of a System pursuant to this Agreement.
+
+--- CLAUSE 6 — Limitation of Liability ---
+Without affecting strict product liability under applicable law, Section 10, or obligations under the Confidentiality Agreement:
+
+The total aggregate liability of a Party for any claim relating to a breach of this Agreement shall be limited to the aggregate purchase prices paid by Distributor to Accuray for Products during the twelve calendar months preceding the notification of such claim, less any amounts paid or payable in respect of any other claim during such period.
+
+In no event shall either Party be liable for special, incidental, consequential, punitive, or tort damages, including loss of use, data, profits, or business, whether or not advised of the possibility of such damages.
+
+--- CLAUSE 7 — Warranty and Exclusive Remedies —
+Product Warranty: Accuray warrants that Products will be free from material defects and perform substantially in accordance with written Specifications at the time of sale for a period of one (1) year following Installation at Customer’s facility, but not exceeding eighteen (18) months from shipment to Distributor ("Warranty Period").
+
+Defective Products: If a Customer notifies Accuray in writing during the Warranty Period of a defect:
+
+Accuray shall, at its option, repair or replace the non-conforming Product;
+
+If repair or replacement is not commercially reasonable, Accuray shall refund a pro-rated portion of the price based on straight-line depreciation over five (5) years.
+
+Software Warranty: For ten (10) years following Installation of a System:
+
+Accuray will provide Bug Fixes for software at no charge;
+
+Accuray will provide Safety Updates for any hardware or software at no charge.
+
+Intellectual Property Warranty: Accuray’s obligations set forth herein constitute its sole and exclusive liability, and Distributor’s and Customer’s sole and exclusive remedy for any claims of infringement or misappropriation of intellectual property or proprietary rights.

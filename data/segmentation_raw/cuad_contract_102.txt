@@ -1,0 +1,63 @@
+Clause 1 – Agreement Term
+
+The agreement commences on the Effective Date and continues indefinitely unless terminated in accordance with the termination provisions of the Agreement.
+
+Clause 2 – Governing Law
+
+This Agreement is governed by and construed in accordance with the laws of the State of Washington.
+
+Clause 3 – Termination for Convenience
+
+Microsoft may terminate the Agreement at any time without cause by providing prior written notice as specified in the Agreement.
+
+Clause 4 – Assignment and Transfer Restrictions
+
+Neither party may assign, transfer, or sublicense this Agreement or any rights or obligations under it without the prior written consent of the other party. Any unauthorized transfer is void.
+
+Clause 5 – Change of Control as Assignment
+
+A merger, acquisition, sale of substantial assets, liquidation, or transfer of control shall be deemed an assignment requiring prior written consent.
+
+Clause 6 – Data Ownership
+
+Usage data generated under the Agreement is jointly owned by Microsoft and Inktomi.
+
+Clause 7 – Intellectual Property Assignment
+
+Inktomi irrevocably assigns a specified ownership interest in certain intellectual property to Microsoft.
+
+Clause 8 – Transition License
+
+Upon termination, Inktomi grants Microsoft an irrevocable, non-exclusive, royalty-free license to use the software and related technology solely for transitioning Microsoft’s search engine to non-Inktomi technology.
+
+Clause 9 – Escrow Release
+
+Inktomi shall direct the escrow agent to release confidential materials to Microsoft, subject to use limitations tied to licensed rights.
+
+Clause 10 – Early Termination Election Right
+
+If Microsoft terminates the Agreement, Inktomi may elect an early termination remedy within fifteen (15) days of receiving notice.
+
+Clause 11 – Early Termination Option (Payment)
+
+Inktomi may require Microsoft to pay a specified percentage of outstanding loan obligations immediately following termination.
+
+Clause 12 – Early Termination Option (Collateral Transfer)
+
+Inktomi may transfer ownership of collateral purchased with loan advances to Microsoft in lieu of payment, subject to specified conditions.
+
+Clause 13 – Conditions for Collateral Transfer
+
+The collateral must be returned in good condition, free from liens, taxes, confiscation risks, or unreasonable depreciation.
+
+Clause 14 – Audit Rights
+
+Microsoft has the right to audit Inktomi’s books and records upon reasonable notice during normal business hours.
+
+Clause 15 – Limitation of Liability
+
+Except for specified breaches, neither party shall be liable for indirect, incidental, or consequential damages, even if advised of their possibility.
+
+Clause 16 – Insurance Obligations
+
+Inktomi must maintain appropriate liability and property insurance covering hosting servers and related operations.

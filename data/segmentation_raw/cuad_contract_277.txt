@@ -1,0 +1,59 @@
+CLAUSE 1 — Term & Renewal
+
+The Parties’ respective rights and obligations under this Agreement shall commence on the Effective Date and shall remain in full force for ten (10) years after the First Commercial Sale of the first Licensed Product, and shall thereafter automatically renew for an unlimited period unless terminated in accordance with this Agreement.
+
+CLAUSE 2 — Governing Law
+
+This Agreement shall be governed by and construed in accordance with the laws of [***], without regard to its conflict of laws principles.
+
+CLAUSE 3 — Competitive Conduct Restriction
+
+Bioeq may terminate this Agreement immediately upon written notice if Licensee conducts any clinical development of, markets, sells, or distributes any Competitive Product in the Territory, whether directly or indirectly through any Third Party or Affiliate, except as expressly permitted under this Agreement.
+
+CLAUSE 4 — Change of Control Termination
+
+Licensee shall notify Bioeq in writing within [***] days after entering into any definitive agreement that would result in a Competitor Change of Control. If Licensee has not divested all Competitive Products following such transaction, Bioeq may terminate this Agreement by written notice within sixty (60) days after consummation of such transaction.
+
+CLAUSE 5 — Exclusive License Grant
+
+Subject to the terms of this Agreement, Bioeq grants to Licensee an exclusive (even as to Bioeq), milestone- and royalty-bearing, non-transferable license under the Licensed Technology to Commercialize the Licensed Products in the Field in the Territory, including all Bioeq Improvements embodied therein.
+
+CLAUSE 6 — Non-Solicitation
+
+Each Party agrees that during the [***] period following the Effective Date it shall not solicit for employment any employee of the other Party or its Affiliates, except through general public solicitations not directed specifically to such employees.
+
+CLAUSE 7 — Termination for Convenience
+
+Licensee may terminate this Agreement for convenience upon eighteen (18) months’ prior written notice to Bioeq, provided that such termination shall not take effect earlier than twelve (12) months after the First Commercial Sale of the first Licensed Product.
+
+CLAUSE 8 — Assignment
+
+Neither Party may assign or transfer this Agreement without the prior written consent of the other Party, except that either Party may assign this Agreement without consent to an Affiliate or in connection with a sale of all or substantially all of its assets, subject to Bioeq’s termination rights in the event of assignment to a Competitor.
+
+CLAUSE 9 — Royalties
+
+Licensee shall pay Bioeq royalties on Licensee’s and its Affiliates’ Gross Margins from sales of Licensed Products in the Territory at the rates specified in this Agreement, calculated and payable on a Licensed Product-by-Licensed Product basis.
+
+CLAUSE 10 — Commercialization Commitment
+
+Licensee shall dedicate the minimum commercialization resources specified in the Commercialization Plan during the Commercialization Commitment Period following First Commercial Sale, after which no further minimum commitment shall apply.
+
+CLAUSE 11 — Regulatory Transfer Upon Termination
+
+Upon termination of this Agreement, Licensee shall transfer and assign to Bioeq all Regulatory Approvals and Biologics License Applications for the Licensed Products in the Territory within the specified time period, together with all related documentation.
+
+CLAUSE 12 — Joint Intellectual Property
+
+All Joint Inventions and Joint Improvements shall be jointly owned by Bioeq and Licensee, with each Party holding an equal undivided interest and the right to practice and license such Joint Intellectual Property without duty of accounting.
+
+CLAUSE 13 — Audit Rights
+
+Upon reasonable written notice and no more than once per calendar year, Bioeq may audit Licensee’s records through an independent auditor to verify compliance with royalty and reporting obligations.
+
+CLAUSE 14 — Limitation of Liability
+
+Except for breaches of confidentiality, indemnification obligations, or liability not permitted to be limited under applicable law, neither Party shall be liable for indirect, incidental, consequential, or punitive damages arising from this Agreement.
+
+CLAUSE 15 — Patent Challenge Termination
+
+Bioeq may terminate this Agreement immediately upon written notice if Licensee or any of its Affiliates or sublicensees challenge the validity or enforceability of any Licensed Patent in any legal or administrative proceeding.

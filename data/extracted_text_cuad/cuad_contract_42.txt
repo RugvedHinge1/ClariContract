@@ -1,0 +1,44 @@
+--- CLAUSE 1 (Term)
+The term of this Agreement shall begin on the Effective Date and shall end fifteen (15) months thereafter.
+
+--- CLAUSE 2 (Governing Law)
+This Agreement shall be governed by and interpreted under the laws of the State of Delaware, without regard to its conflicts of law provisions.
+
+--- CLAUSE 3 (Advertising Restriction)
+Beginning on the Launch Date and continuing during the Term, VerticalNet shall not place advertising relating to the commercial printing entities listed on Exhibit “A,” or other such entities subsequently identified by Impresse, on the VerticalNet Area of the Co-Branded Site.
+
+--- CLAUSE 4 (Assignment)
+Except as otherwise set forth herein, neither party shall transfer, assign, or cede any rights or delegate any obligations hereunder, in whole or in part, whether voluntarily or by operation of law, without the prior written consent of the other party, which consent may be withheld in such party’s reasonable business discretion; provided, however, that either party may transfer this Agreement without prior written consent to an Affiliate, to the surviving entity in a merger or consolidation, or to a purchaser of all or substantially all of its assets.
+
+--- CLAUSE 5 (Revenue Sharing Payment)
+Impresse shall pay VerticalNet a percentage of Impresse VerticalNet Revenue accruing during the Term, payable on or before the thirtieth (30th) day of the calendar quarter immediately following the quarter in which such revenue was collected by Impresse.
+
+--- CLAUSE 6 (Regulatory Exception to Revenue Sharing)
+If government regulations prevent Impresse from sharing any revenues associated with Impresse Services, Impresse and VerticalNet shall negotiate in good faith a compensation structure intended to provide VerticalNet with compensation equivalent to the revenue sharing set forth in this Agreement.
+
+--- CLAUSE 7 (Banner and Newsletter Purchase Commitment)
+During the Term, Impresse agrees to purchase from VerticalNet Banners and Newsletters for a total price of at least the amount specified herein.
+
+--- CLAUSE 8 (Quarterly Purchase Minimums)
+Impresse agrees to purchase at least the specified minimum amount of Banners and Newsletters in each calendar quarter following the Effective Date until the total purchase commitment is satisfied, provided that no more than seventy percent (70%) of the total amount purchased in any quarter consists of either Banners or Newsletters alone.
+
+--- CLAUSE 9 (User Data Ownership Upon Termination)
+Upon termination of this Agreement, VerticalNet and Impresse shall jointly own all User Data.
+
+--- CLAUSE 10 (User Content Access Rights)
+Impresse shall permit Users accessing the Co-Branded Site to access and use Co-Branded Content solely for personal use, in accordance with Impresse’s then-current standard license terms.
+
+--- CLAUSE 11 (Linking License Grant)
+Impresse hereby grants to VerticalNet a non-exclusive, non-transferable, royalty-free license to link to the Impresse Area of the Co-Branded Site.
+
+--- CLAUSE 12 (Audit Rights)
+During the Term of this Agreement and for one (1) year thereafter, VerticalNet may appoint a certified public accountant to audit Impresse’s financial records relating to payments under this Agreement, no more frequently than once per year, upon reasonable advance notice and in a manner that does not unreasonably disrupt Impresse’s business operations.
+
+--- CLAUSE 13 (Limitation of Liability & Claims Period)
+Except for specified indemnification obligations and breaches of designated representations and warranties, neither party shall be liable for any special, indirect, consequential, exemplary, or incidental damages arising out of or related to this Agreement, and no claim or action arising out of or related to this Agreement may be brought more than two (2) years after the cause of action accrues or becomes known, whichever is later.
+
+--- CLAUSE 14 (Non-Challenge of Intellectual Property – Impresse)
+Impresse shall not contest the validity of VerticalNet’s ownership of its intellectual property, except in proceedings alleging infringement or misappropriation brought against Impresse.
+
+--- CLAUSE 15 (Non-Challenge of Intellectual Property – VerticalNet)
+VerticalNet shall not contest the validity of Impresse’s ownership of its intellectual property, except in proceedings alleging infringement or misappropriation brought against VerticalNet.

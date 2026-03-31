@@ -1,0 +1,59 @@
+--- CLAUSE 1 ---
+
+This Agreement shall commence on the Effective Date and continue for a term of two (2) years thereafter unless earlier terminated in accordance with this Agreement.
+
+--- CLAUSE 2 ---
+
+This Agreement shall be governed by and construed in accordance with the laws of the State of New York, without regard to its conflicts of law rules.
+
+--- CLAUSE 3 ---
+
+During the Term, FCE shall not conduct any work using Generation 1 Technology in Carbon Capture Applications or any work using Generation 2 Technology outside this Agreement without ExxonMobil’s prior written approval, except that FCE is authorized to conduct approved work using Generation 1 Technology with authorized third parties for Carbon Capture Applications and Generation 2 Technology solely for Power and Hydrogen Applications.
+
+--- CLAUSE 4 ---
+
+Either Party may terminate this Agreement, or any project hereunder, for any reason upon sixty (60) days’ prior written notice to the other Party.
+
+--- CLAUSE 5 ---
+
+If ExxonMobil elects not to prosecute, defend, maintain, or enforce any Program Patent, ExxonMobil shall notify FCE, and FCE shall thereafter have the right, but not the obligation, to assume prosecution and maintenance of such Program Patent at its sole cost and expense.
+
+--- CLAUSE 6 ---
+
+During the Term and for two (2) years thereafter, if either Party proposes to sell or otherwise transfer any Prior JDA Project Patent to a non-affiliated third party, the other Party shall have a right of first refusal to acquire such interest on the same or better terms.
+
+--- CLAUSE 7 ---
+
+ExxonMobil may terminate this Agreement upon fifteen (15) days’ written notice without penalty if FCE undergoes a Change in Control, and FCE shall provide notice of any Change in Control to ExxonMobil as required by applicable law.
+
+--- CLAUSE 8 ---
+
+In the event of termination due to a Change in Control, ExxonMobil may terminate any licenses granted to FCE under this Agreement that would otherwise survive termination, taking into account the circumstances of such Change in Control.
+
+--- CLAUSE 9 ---
+
+Neither Party may assign this Agreement without the prior written consent of the other Party, except that ExxonMobil may assign to its Affiliates and FCE may assign to its wholly-owned Affiliates with notice, provided that any assignment in violation of this provision shall be void and shall not relieve the assigning Party of its obligations.
+
+--- CLAUSE 10 ---
+
+FCE shall assign, and shall cause its employees, contractors, and Affiliates to assign, all right, title, and interest in and to all Program Patents and Program Results to ExxonMobil, and shall provide reasonable assistance and execute documents necessary to perfect such assignments.
+
+--- CLAUSE 11 ---
+
+ExxonMobil grants FCE a worldwide, non-exclusive, royalty-free, perpetual, irrevocable, non-transferable license to practice ExxonMobil Background Information, Background Patents, and Program Results solely within the specific technology fields and applications expressly permitted under this Agreement, subject to termination rights expressly provided herein.
+
+--- CLAUSE 12 ---
+
+Upon specified decisions by either Party not to pursue certain technology applications, the Parties shall negotiate in good faith commercially reasonable licenses granting the other Party defined rights to practice applicable background intellectual property or Program Results, subject to mutually agreed terms.
+
+--- CLAUSE 13 ---
+
+FCE shall maintain complete and accurate books, records, and accounts relating to this Agreement for at least three (3) years following expiration or termination, and ExxonMobil shall have the right, upon reasonable notice and no more than once per fiscal year, to audit such records through an independent certified public accounting firm at ExxonMobil’s expense.
+
+--- CLAUSE 14 ---
+
+Each Party shall remain fully responsible, without limitation, for gross negligence or willful misconduct attributable to its personnel and for its legal obligations to third parties, and no Party shall be required to indemnify the other for such conduct.
+
+--- CLAUSE 15 ---
+
+Except for breaches of confidentiality, restricted use obligations, or other express exceptions, neither Party shall be liable to the other for any consequential, indirect, incidental, special, punitive, or exemplary damages arising out of this Agreement, regardless of theory of liability or foreseeability.

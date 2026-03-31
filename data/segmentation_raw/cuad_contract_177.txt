@@ -1,0 +1,55 @@
+CLAUSE 1 — Term
+
+The term of this Agreement shall commence on the Effective Date and shall expire upon the earliest of (i) termination of this Agreement in accordance with Section 14.2 or (ii) payment of the last Approval Payment due based on all applicable Regulatory Approvals that have been received.
+
+CLAUSE 2 — Governing Law
+
+This Agreement and the rights and obligations of the Parties hereunder shall be governed by and construed in accordance with the internal laws of the State of Delaware, United States of America, without regard to conflict of laws principles.
+
+CLAUSE 3 — Exclusivity / Non-Compete
+
+During the applicable Exclusive Period, SFJ shall not, and shall cause its Affiliates not to, directly or indirectly, whether alone or through a Third Party, conduct human clinical trials of, sell, offer for sale, or have sold (i) any Competing Product, (ii) any combination of the Product with a Competing Product, (iii) any agent intended to neutralize or reverse the antiplatelet activity of any Brilinta Competing Product or the Ticagrelor Compound, or (iv) any Brilinta Competing Product.
+
+CLAUSE 4 — Third-Party Inventions
+
+SFJ shall use commercially reasonable efforts to obtain from each Third Party contractor engaged in activities under this Agreement an assignment or license to PB of any Trial Invention conceived, discovered, developed, or made in connection with such activities, on terms granting PB broad, royalty-free, sublicensable rights.
+
+CLAUSE 5 — Assignment Restrictions
+
+Neither Party may sell, assign, sublicense, or otherwise transfer this Agreement or any rights or obligations hereunder without the prior written consent of the other Party, except that either Party may assign this Agreement to an Affiliate or in connection with the sale of all or substantially all of its business or assets, provided that the assigning Party guarantees the performance of the assignee.
+
+CLAUSE 6 — Change of Control Buy-Out
+
+Following a Change of Control of PB, PB or its successor may make a one-time Change of Control Buy-Out Payment in lieu of all remaining Approval Payments for applicable countries, provided timely written notice is given to SFJ and SFJ has not assigned its payment rights to a Third Party.
+
+CLAUSE 7 — Termination Right Upon Change of Control
+
+SFJ may, in its sole discretion, terminate this Agreement in its entirety at any time following a Change of Control of PB occurring prior to payment of the final Approval Payment.
+
+CLAUSE 8 — Warrant Grant
+
+PB shall issue to SFJ a warrant exercisable for 2,200,000 shares of PB common stock at an exercise price equal to the greater of $5.00 or 120% of the volume-weighted average closing price over the thirty trading days preceding the Effective Date, exercisable in tranches as specified herein.
+
+CLAUSE 9 — Minimum Development Spending
+
+PB shall expend, in connection with the development, manufacture, and commercialization of the Product, an amount at least equal to the funding paid by SFJ to PB pursuant to this Agreement.
+
+CLAUSE 10 — Ownership of Trial Data
+
+In consideration of the Approval Payments and other consideration paid, SFJ shall sell, assign, and transfer to PB sole and exclusive ownership of the Trial Data Package, including all Research Results.
+
+CLAUSE 11 — Post-Termination IP Transfer
+
+Upon termination of this Agreement, SFJ shall assign to PB all right, title, and interest in Product Filings, Regulatory Approvals, Trial Inventions, and Trial Data, and shall provide reasonable assistance to effect such transfers.
+
+CLAUSE 12 — Termination Payments
+
+Upon termination under specified sections, PB shall pay SFJ termination payments equal to a multiple of Development Costs, and PB shall remain obligated to pay adjusted Approval Payments if it elects to continue development and obtain Regulatory Approval.
+
+CLAUSE 13 — Limitation of Liability
+
+Except for breaches of confidentiality, indemnification obligations, or willful misconduct, neither Party shall be liable for indirect, incidental, consequential, special, punitive, or exemplary damages, and each Party’s aggregate liability shall be capped as specified in this Agreement.
+
+CLAUSE 14 — Insurance
+
+Each Party shall maintain clinical trial, product liability, and commercial general liability insurance in amounts customary for similarly situated pharmaceutical companies, naming the other Party as an additional insured, for the duration and post-termination periods specified herein.

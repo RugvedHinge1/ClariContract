@@ -1,0 +1,43 @@
+--- CLAUSE 1 ---
+
+The term of this Agreement (the “Term”) shall begin on February 1, 1998 and shall end on the first anniversary of the date of this Agreement, provided that either party may terminate this Agreement effective at any time after the first three (3) months of the Term by giving thirty (30) days’ written notice to the other party, and provided further that either party may terminate this Agreement at any time by written notice if the other party commits a material breach of its obligations hereunder that is not cured within thirty (30) days after notice thereof from the non-breaching party.
+
+--- CLAUSE 2 ---
+
+This Agreement shall be construed in accordance with and governed by the laws of the State of California, without regard to principles of conflicts of law.
+
+--- CLAUSE 3 ---
+
+During the Term, CNET shall not enter into more than two (2) agreements under which CNET receives consideration from a Competing Computer Products Retailer for displaying permanent links or other fixed promotions for such retailer on any CNET Site, provided that this restriction shall not limit the display of (a) standard advertisements for any Competing Computer Products Retailer or its products, or (b) promotions within COMPUTERS.COM or CNET’s Snap! Online service.
+
+--- CLAUSE 4 ---
+
+The parties acknowledge that the foregoing restriction shall not prevent CNET from displaying text links and other references to Competing Computer Products Retailers as reasonably necessary to provide appropriate editorial and search-related services on the CNET Sites, and the Retail Promotions granted to the Company shall be placed so as to provide no more or less prominence to the Company than is provided to any other Competing Computer Products Retailer entering into an agreement with CNET.
+
+--- CLAUSE 5 ---
+
+This Agreement may not be assigned by either party except to (a) the transferee of substantially all of such party’s business operations, whether by asset sale, stock sale, merger or otherwise, or (b) any entity that controls, is controlled by, or is under common control with such party.
+
+--- CLAUSE 6 ---
+
+For each month during the Term, the Company shall pay CNET a minimum cash amount of [XXXX], plus [XXX] of CNET Sales.
+
+--- CLAUSE 7 ---
+
+The Company hereby grants to CNET a non-exclusive, royalty-free license, effective throughout the Term, to use, display, and publish the Company’s trademarks, tradenames, service marks, and logos delivered to CNET solely for use in connection with the Promotions.
+
+--- CLAUSE 8 ---
+
+Each party shall have the right, upon reasonable notice and during normal business hours, to engage an independent third party to audit the books and records of the other party relevant to the calculation of Retail Impressions or CNET Sales, and the audited party shall provide reasonable cooperation in connection with such audit.
+
+--- CLAUSE 9 ---
+
+CNET shall indemnify and hold the Company harmless from and against all losses, liabilities, costs, and expenses, including reasonable attorneys’ fees, arising out of or resulting from any third-party claim relating to (a) any breach by CNET of its representations, warranties, or covenants under this Agreement, or (b) the operation of the CNET Sites, except where the Company is required to indemnify CNET.
+
+--- CLAUSE 10 ---
+
+The Company shall indemnify and hold CNET harmless from and against all losses, liabilities, costs, and expenses, including reasonable attorneys’ fees, arising out of or resulting from any third-party claim relating to (a) any breach by the Company of its representations, warranties, or covenants under this Agreement, (b) CNET’s use of the Company Marks or Company-provided content in the Promotions, or (c) the operation of the Company Site or the offer or sale of the Products.
+
+--- CLAUSE 11 ---
+
+Neither party shall be liable to the other for any special, indirect, consequential, or incidental damages arising out of or relating to this Agreement, regardless of the theory of liability and even if advised of the possibility of such damages.

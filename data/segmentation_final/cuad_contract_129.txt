@@ -1,0 +1,78 @@
+--- CLAUSE 1 — Term of Agreement ---
+The Parties contemplate that the Effective Date will be on or about __________________________.
+Unless earlier terminated as provided herein, the term of this Agreement shall begin on the Effective Date and shall continue for a period of five (5) years (the "Initial Term"), after which this Agreement may be extended upon mutual agreement of the Parties (a "Renewal Term," and together with the Initial Term, the "Term").
+This Agreement shall be binding on the Parties as of the date hereof and shall be construed in accordance with and governed by the internal laws of the State of Delaware without giving effect to any choice-of-law rule that would cause the application of the laws of any other jurisdiction to the rights and duties of the Parties.
+
+--- CLAUSE 2 — Exclusivity and Non-Competition ---
+During the Term, except as otherwise provided in this Agreement (including the "Exclusivity Exceptions"), Network Affiliate and its affiliates shall not:
+(i) engage or participate in any business that competes with NCM in the Territory;
+(ii) hold equity interests, directly or indirectly, in another entity that competes with NCM;
+(iii) participate in any other joint venture that competes with NCM.
+Subject to the Exclusivity Exceptions, Network Affiliate shall neither engage nor permit a third party to provide, or itself provide, the services defined as "Service" to any of Network Affiliate's theatres, and NCM shall be Network Affiliate's exclusive representative with respect to procurement of Inventory for Advertising Services.
+
+--- CLAUSE 3 — Non-Solicitation ---
+During the Term and for twelve (12) months thereafter, Network Affiliate shall not, without NCM's prior written consent, directly or indirectly:
+(i) solicit, entice, induce, or encourage any employee, contractor, or agent of NCM to terminate their relationship with NCM;
+(ii) solicit any client of NCM to discontinue using NCM's services or products;
+(iii) encourage any client to refer prospective clients to competitors of NCM;
+(iv) induce any NCM employee, client, or prospective client to breach any agreement with NCM;
+(v) interfere with any existing or proposed affiliation or relationship with NCM.
+Exceptions include:
+
+Acquisition of a competing business as part of another acquisition, provided the competing portion is disposed of as soon as commercially reasonable;
+
+Ownership of less than 10% of voting power in a competing business;
+
+Agreements for customary acquisition or installation of equipment or services that do not violate NCM exclusivity.
+
+--- CLAUSE 4 — Assignment and Change of Control ---
+Network Affiliate may not assign or transfer its rights or delegate duties under this Agreement without NCM's prior written consent, which shall not be unreasonably withheld, conditioned, or delayed.
+Any change of control, merger, consolidation, or acquisition of substantially all assets of Network Affiliate shall be deemed an assignment.
+Any attempted assignment in violation of this section shall be void.
+This Agreement shall not be assignable by either Party unless the assignee expressly assumes in writing the obligations of the assignor hereunder.
+
+--- CLAUSE 5 — Advertising Revenue and Minimum Fee ---
+Each Party shall receive 50% of all Net Revenue derived from the sale of advertising Inventory exhibited in the Theatres (the "Advertising Revenue Share").
+Any payments made to satisfy the "Minimum Fee" that are "earned but not yet paid" shall be deducted from the following year's payments upon collection.
+The Minimum Fee shall be prorated to account for:
+(i) periods during which Network Affiliate's annual attendance base is lower than the Base Amount;
+(ii) reductions in revenue associated with Network Affiliate's rejection of content as permitted under Section 3.4.
+For each twelve-month period following the Effective Date, if Network Affiliate's attendance base is equal to or greater than 400,000 patrons (the "Base Amount"), the amount paid by NCM pursuant to Section 7.1(b) shall be not less than $0.17 per Theatre patron, increasing by 5% on each anniversary of the Effective Date.
+
+--- CLAUSE 6 — Digital Content Service and Policy Trailer ---
+The Digital Content Service will feature up to two (2) minutes of Theatre Advertising ("Branded Slots") in each Play List, with at least forty-five (45) seconds included within the final fifteen (15) minutes of the Play List, fifteen (15) seconds of which shall be within the final eleven (11) minutes.
+The policy trailer ("Policy Trailer") shall be up to 60 seconds, exhibited in Theatres after Showtime, customized with the Network Affiliate Theatre name, and may include:
+(i) policy service announcements promoting appropriate theatre behavior;
+(ii) promotions of Network Affiliate Concessions;
+(iii) third-party promotional materials approved in writing by Network Affiliate.
+Strategic Programs may not be exclusive; no more than one Strategic Program may run in any Theatre at any time. Such advertising may be placed in Branded Slots, Digital Carousel slides, and Video Display Program portions, limited to one minute for every thirty minutes of advertising.
+Network Affiliate may promote grand openings and uniform supplier advertising as specified, subject to limitations.
+
+--- CLAUSE 7 — Ownership and License of Derived Works ---
+Any and all data, information, and materials created, conceived, reduced to practice, or developed by or on behalf of either Party, whether alone, in connection with the other Party or third parties, and based in whole or in part on NCM Property (collectively, "Derived Works"), shall be owned exclusively by NCM. Network Affiliate agrees to assign, transfer, and convey all rights, title, and interest in Derived Works to NCM, and shall ensure third parties do the same.
+Subject to NCM Quality Standards, NCM grants Network Affiliate:
+(i) a non-exclusive, non-transferable, non-sublicenseable license to use NCM Marks and Derived Works solely for the receipt, exhibition, and marketing of the Service;
+(ii) a royalty-free, limited license in the Territory to receive, store, convert, manage, display, and exhibit the Service on Equipment at Theatres.
+Network Affiliate grants NCM reciprocal non-exclusive, non-transferable, non-sublicenseable licenses to use Network Affiliate Marks solely in connection with delivery of the Service and approved Marketing Materials.
+Network Affiliate may use the object code version of the Software on Equipment only for performance of this Agreement.
+
+--- CLAUSE 8 — NCM Property Recovery ---
+Upon termination or expiration of this Agreement, and with reasonable prior notice, NCM may enter the Theatres or other premises of Network Affiliate to recover NCM Property, unless Network Affiliate elects to purchase such Property at straight-line five-year depreciated value.
+
+--- CLAUSE 9 — Audit Rights ---
+Any audit regarding amounts payable shall be limited to the current and immediately preceding calendar years.
+During the Term and for three (3) years thereafter, each Party shall, at its own expense, make books and records available for inspection and audit upon reasonable notice.
+NCM may perform quality audits on Network Affiliate premises to confirm performance and satisfaction of obligations. Any period already audited shall not be subject to further audit.
+
+--- CLAUSE 10 — Limitation of Liability ---
+Except in connection with a breach of Article XIV or indemnification obligations under Article X, the aggregate total liability of either Party shall not exceed the Net Revenue received by NCM pursuant to Section 7.2 during the five (5) years preceding the liability, less any amounts already paid for previous events of liability.
+Neither Party shall be liable for indirect, incidental, consequential, special, punitive, or exemplary damages, including lost profits or revenues, even if foreseeable, and even if remedies fail of their essential purpose.
+These provisions constitute the sole and exclusive remedies with respect to intellectual property infringement.
+
+--- CLAUSE 11 — Insurance ---
+Network Affiliate shall maintain insurance on Theatres and Equipment with financially sound companies in amounts and against perils deemed adequate. NCM shall be named as additional insured.
+NCM shall maintain insurance for its business and Equipment, including installation services, with financially sound companies.
+
+--- CLAUSE 12 — Property and Intellectual Rights Protection ---
+Neither Party shall challenge or impair the other's property rights, nor assist others in doing so.
+NCM shall not engage in conduct that places Network Affiliate or Network Affiliate Marks in a negative light, and vice versa for Network Affiliate with respect to NCM or NCM Marks.

@@ -1,0 +1,59 @@
+Clause 1 — Term
+
+The term of this Supply Agreement shall begin on the Effective Date and shall remain in effect until the later of (a) July 31, 2021 or (b) the date on which the Parties enter into the Phase 3/Commercial Supply Agreement and Sutro is supplying each Product thereunder, unless earlier terminated in accordance with this Agreement.
+
+Clause 2 — Governing Law
+
+This Supply Agreement shall be governed by, and construed and enforced in accordance with, the laws of the State of California, without regard to any conflict of laws principles.
+
+Clause 3 — Exclusive Supply Obligation
+
+SutroVax shall purchase all of its requirements of Extract exclusively from Sutro in accordance with this Agreement, except where SutroVax is permitted to obtain Extract from authorized alternate suppliers or contract manufacturing organizations as expressly permitted herein. Any manufacture of Extracts in violation of this obligation shall constitute a material breach of this Agreement and the associated License Agreement.
+
+Clause 4 — Termination by Mutual Consent
+
+This Supply Agreement may be terminated, in whole or with respect to one or more Products on a product-by-product basis, by the mutual written consent of the Parties.
+
+Clause 5 — Termination for Material Breach
+
+Either Party may terminate this Supply Agreement in its entirety upon written notice if the other Party materially breaches any material obligation hereunder and fails to cure such breach within the applicable cure period specified in this Agreement.
+
+Clause 6 — Termination for Convenience
+
+SutroVax may terminate this Supply Agreement, in whole or with respect to one or more Products on a product-by-product basis, for any reason upon prior written notice to Sutro.
+
+Clause 7 — Change of Control Supply Rights
+
+If Sutro undergoes a Change of Control or permits a third party to acquire Extract directly from an authorized alternate supplier, SutroVax shall thereafter have the right to establish a direct supply agreement with such alternate supplier for the supply of Extract.
+
+Clause 8 — Assignment
+
+Neither Party may assign or transfer this Supply Agreement, whether by merger, operation of law, or otherwise, without the prior written consent of the other Party, except that either Party may assign this Agreement to a successor acquiring substantially all of its relevant business and assets. Any unauthorized assignment shall be null and void.
+
+Clause 9 — Capacity Allocation
+
+Sutro shall allocate its available manufacturing capacity and components to supply SutroVax with Product quantities at least equal to the minimum allocation thresholds specified herein, subject to SutroVax demonstrating actual need for such quantities.
+
+Clause 10 — Effect of Termination
+
+Upon expiration or termination of this Supply Agreement, it shall cease to have further force and effect except as expressly provided. If termination occurs while outstanding work orders remain unfulfilled, SutroVax shall reimburse Sutro for non-mitigable costs incurred exclusively for such work, with title to reimbursed materials transferring to SutroVax upon request.
+
+Clause 11 — Audit and Inspection Rights
+
+During the Term and for the specified period thereafter, SutroVax and its Affiliates may, upon reasonable advance notice, audit and inspect Sutro’s and its subcontractors’ facilities, records, and manufacturing activities to verify compliance with this Agreement and applicable laws, subject to reasonable limitations and confidentiality protections.
+
+Clause 12 — Regulatory and Manufacturing Compliance
+
+Sutro shall permit inspections to verify compliance with applicable laws, specifications, regulatory correspondence, manufacturing processes, personnel qualifications, capacity utilization, and corrective action plans, provided that Sutro is not required to disclose protected core know-how.
+
+Clause 13 — Limitation of Liability
+
+Except for specified carve-outs, including breaches of confidentiality and certain third-party penalties, neither Party shall be liable for indirect, incidental, consequential, special, or punitive damages, and each Party’s aggregate liability under this Agreement shall not exceed the contractual liability cap specified herein.
+
+Clause 14 — Third-Party Penalties
+
+Sutro shall be liable for documented, non-cancelable third-party penalties incurred by SutroVax resulting from Sutro’s failure to supply compliant Products within the agreed delivery period, subject to mitigation obligations and contractual liability limits.
+
+Clause 15 — Insurance
+
+Each Party shall procure and maintain insurance coverage consistent with prudent industry practice, including product liability and clinical trial insurance where applicable, and shall provide evidence of such coverage and advance notice of cancellation or material change upon request.

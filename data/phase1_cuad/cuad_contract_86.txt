@@ -1,0 +1,53 @@
+GLOBAL MAINTENANCE AGREEMENT (
+AVIONS DE TRANSPORT REGIONAL
+AZUL LINHAS AÉREAS BRASILEIRAS S/A
+Hereinafter individually referred to as the "Party" or collectively as the "Parties", as the context requires.
+the "Repairer"or "ATR",
+"Company" or "AZUL",
+March 9th 2015
+The Agreement shall end on the End Date without any further action, unless otherwise provided under this Agreement.
+"End Date"
+
+
+
+means the date on which this Agreement is terminated or expires, and shall be the earlier to occur of the following, as appropriate:   (i) the end of the Initial Term as defined in Clause 3.1of this Agreement; or,   (ii) the end of the term of each annual renewal of this Agreement as per Clause 3.2 of this Agreement; or,   (iii) the date on which all or part of this Agreement is terminated as per Clause 16 ("Termination");
+The Agreement enters into force on the Signing Date; it will have a duration of [*****] as from the Start Date (the "Initial Term").
+Upon expiry of the Initial Term, this Agreement [*****] unless a Notice of non-renewal is given by either Party to the other Party [*****] prior to the expiry of the Initial Term or the end of a renewal period, if any.
+Upon expiry of the Initial Term, this Agreement [*****] unless a Notice of non-renewal is given by either Party to the other Party [*****] prior to the expiry of the Initial Term or the end of a renewal period, if any.
+relating to the subject matter of this Agreement or the transactions contemplated hereby or the Company/Repairer relationship being established, shall be governed by, and construed in accordance with, the laws of the State of New York, U.S.A. as applied to contracts to be performed wholly within the State of New York (Exclusive of Section 7-101 of the New York General Obligations Law which is inapplicable to this Agreement).
+Pursuant to and in accordance with Section 5-1401 of the New York General Obligations Law, the Parties hereto agree that this Agreement in all respects, and any claim or cause of action based upon or arising out of this Agreement, or any dealing between the Parties
+Each Item listed in Exhibit 3 ("Main Elements covered under this Agreement") and Exhibit 6 ("LRUs covered by repair and standardexchange Services") withdrawn from the Stock and used by the Company shall be exclusively repaired by the Repairer.
+the receipt of such Notice by the Repairer or any other lesser period to be granted by the Repairer.
+Early termination fee: subject to not being in breach of any of its obligation under the Agreement, the Company may terminate this Agreement for convenience by way of Notice of termination; the Agreement shall be then terminated following a [*****] period as from
+Consequently either this Agreement or any of the respective rights or obligations of the Parties hereunder may be assigned or otherwise transferred, in whole or in part, in any form whatsoever (including by way of change of Control), by either Party subject to the prior written consent of the other Party, which consent shall not be unreasonably withheld or delayed, and any attempt to do so without such consent shall be null and void.
+nothing in this Agreement shall in any way restrict any change in shareholding or control of the Parties or its Affiliates or the Repairer's rights to delegate obligations of it hereunder to a Subcontractor. provided that, in such case, the Repairer will remain responsible for the provision of the Services in accordance with the terms of this Agreement.
+
+provided such assignment or transfer, change in shareholding or control has no material adverse effect on any of the Company's rights and obligations under this Agreement.
+the Parties may at any time assign or transfer all or part of its rights and obligations under this Agreement to any of its Affiliates provided that such assignment or transfer is previously notified to the other Party.
+Consequently either this Agreement or any of the respective rights or obligations of the Parties hereunder may be assigned or otherwise transferred, in whole or in part, in any form whatsoever (including by way of change of Control), by either Party subject to the prior written consent of the other Party, which consent shall not be unreasonably withheld or delayed, and any attempt to do so without such consent shall be null and void.
+The Company shall provide full access to enable the Repairer to conduct periodic inventory inspection of the Advanced Pool Stock.
+The Repairer shall give a Notice to the Company no later than [*****] prior to such audit or operational visit.
+Company's audit: at any time during the Term, the Repairer may:     (i) audit the management and the performance of the Company's maintenance activities which are still under Company'sresponsibility; and/or,     (ii) arrange for operational visits, in order to check that the Company complies with its obligations under this Agreement; and/or,     (iii) investigate in any place, with the assistance of the Company, the causes of any abnormal removal or failure rate of any Itemand/or Abnormal Use.
+The Repairer or its agent shall have the right to inspect the Advanced Pool Stock and to audit any records relating thereto at any reasonable time upon giving prior written notice to the Company.
+Inventory of the Stock: the Repairer or any representative it designates shall have the right to inspect the Stock and to audit any records relating thereto at any reasonable time upon giving prior Notice to the Company, which shall provide full access to such Stock to enable the Repairer to conduct periodic inventory inspections and/or any audit of the Stock.
+Company shall have the right, under EUR OPS or PART M equivalent applicable regulation approval, to audit the management and the performance of the Services provided by the Repairer under this Agreement, subject to giving a [*****] prior Notice to the Repairer.
+The cost of any such audits by the Company's representative(s) shall be borne by the Company unless if, as a result of that audit, the Repairer is found to be in Default, in which cases the cost of such audit will be borne by the Repairer.
+SUBJECT TO CLAUSE 15.2 BELOW, THE REPAIRER, SHALL NOT BE LIABLE TO THE COMPANY FOR ANY OF THE FOLLOWING TYPES OF LOSS OR DAMAGE ARISING UNDER OR IN RELATION TO THIS AGREEMENT (WHETHER ARISING FOR BREACH OF CONTRACT, TORT (INCLUDING NEGLIGENCE), BREACH OF STATUTORY DUTY, MISREPRESENTATION OR OTHERWISE):
+
+[*****]
+
+[*****]
+For used LRUs and Main Elements repaired and overhauled by the Repairer, the warranty period shall start on the date of Delivery and shall end [*****] thereafter, whichever occurs the earliest, and such warranty shall be subject to the exclusions of warranty set forth in Exhibit 10 ("LRUs Repair Service") and in Exhibit 11 ("Main Elements Services").
+In respect of all of the above insurances to contain breach or warranty provisions and confirmation the policies shall not be cancelled or materially changed without [*****] prior written notice [*****] or such lesser period in respect of War and Allied Peril).
+Main Elements Service (Exhibit 11): each Spare Main Element to be delivered by the Repairer to the Company shall be insured by the Company, for not less than its full replacement value, under the Hull Insurance when installed on the Aircraft in addition to the agreed value of such Aircraft and under the Spares All Risk Insurance while in Stock prior to attachment or following removal and replacement from the Aircraft, including transportation to and from the Company.
+reputation reasonably acceptable to the Repairer, insurances in accordance with industry standards with respect to the undertakings of the Company in Clause 15 ("Liability and Indemnity") of this Agreement including
+The Repairer shall at its own expense procure and maintain in force, with insurers of internationally recognized reputation acceptable to the Company an Aviation Liability insurance which should include:
+
+  (i) Aviation Products Liability insurance: the Repairer shall maintain or shall cause its Subcontractors to maintain a Products Liability Insurance during the performance of the Services up to an amount not less than [*****] per occurrence and in the annual aggregate; and,     (ii) Hangar Keeper Liability insurance: the Repairer shall maintain or shall cause its Subcontractors to maintain during the performance ofthe Services an Hangar Keeper Liability Insurance in an amount of not less than [*****] any one occurrence.
+In respect of Hull and Spares All Risk Insurances, the Repairer shall be named as additional insured and loss payee for their respective rights and interests, to the extent required under Clause 15 ("Liability and Indemnity") of this Agreement.
+Prior to the Delivery Date and upon each renewal of any policy, the Company shall supply the Repairer with certificates of insurancecompliant with the terms and conditions set out in Clause 8 of this Agreement.
+Upon each renewal of the relevant insurance policies, the Company shall on reasonable request provide the Repairer with relevant insurance certificates in order to evidence insurance is maintained in accordance with this Clause 8.
+At the latest upon the Signing Date, the Company shall provide the Repairer with relevant insurance certificates, in English, evidencing insurance requirements of this Clause 8, in a form reasonably acceptable to the Repairer, to be attached to this Agreement in the Exhibit 17 ("Insurance certificates").
+Lease of Stock (Exhibit 8 Clause 2.2) and Advanced Pool Service (Exhibit 15): the Items of the Stock shall be insured by theCompany under Spares All Risk Insurance for not less than the full replacement value; and,
+In respect of Liability Insurance, the Repairer shall be named as additional insured and loss payee, as relevant, to the extent required under Clause 15 ("Liability and Indemnity"), with severability of interest and confirmation that the Company policy shall be primary without right of contribution.
+Without prejudice to any term and condition under this Agreement, the Company shall maintain in force, at all times during the Term and [*****], at its own costs and expenses, with insurers of internationally recognized

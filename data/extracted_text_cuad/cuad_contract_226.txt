@@ -1,0 +1,32 @@
+Cooperation Agreement
+Shenzhen iDreamSky Technology Co., Ltd.
+Party A
+Party B
+Dazzle Interactive Network Technologies Co., Ltd
+January 1, 2013
+This Agreement shall come into force as of January 1, 2013 and remain valid for 1 year.
+This Agreement shall come into force as of January 1, 2013 and remain valid for 1 year.
+As of the effective date hereof, the original cooperation of mobile game business executed between the Parties shall terminate automatically.
+Upon the expiry of this Agreement, this Agreement may be renewed automatically for one year (but can only be renewed once) if neither Party raises objection.
+Party B shall not advertise, or make any statement favorable for, any competitor having the same or similar business scope as Party A in the services it provides.
+During the term hereof, any division, merger, dissolution, liquidation, bankruptcy or other events that lead to changes of Party B in the company nature, qualification and capacity for civil acts shall be notified to Party A in time, and subject to the provisions hereunder about the exit grace period.
+In case of division or merger of Party B, this Agreement shall terminate, and the successor company (or other entity) to Party B's wireless value added business hereunder shall re-apply for business opening to Party A, and timely modify Party B's enterprise identifier code and other information existing on Party A's business system or other business management system.
+Any transfer in violation hereof shall be deemed as a breach by Party B, for which Party B shall take relevant breaching liability and Party A may terminate this Agreement, suspend fee settlement and require Party B to undertake any direct or indirect loss thus caused.
+Except otherwise expressly agreed between the parties or agreed by Party A beforehand, Party B shall not transfer any cooperation business to a third party in any form whatsoever.
+After the bad debt provisions and the part allocated to the fee collection agent are deducted from the total revenue, Party B will obtain 70% of the remaining revenue (total revenue * (1 - bad debt rate) * (1 - sharing percentage for fee collection channel) * 70%).
+Party A will deduct the expenses for fee collection at the percentage provided in the agreement executed with the fee collection agent (the current sharing percentage of China Telecom is 15%, and the sharing percentage of other fee collection channels shall be calculated as actually incurred).
+After the bad debt provisions and the part allocated to the fee collection agent are deducted from the total revenue, Party B will obtain 40% of the remaining revenue (total revenue * (1 - bad debt rate) * (1 - sharing percentage for fee collection channel) * 40%)
+After the bad debt provisions and the part allocated to the fee collection agent are deducted from the total revenue (total revenue * (1 - bad debt rate) * (1 - sharing percentage for fee collection channel)), Party A, on the one side, and all content providers participating in such access bundle sales, favorable package or other packaged promotional activities, on the other side, shall share the income at a ratio of 50%:50% (Party A: all content providers participating in such business). Party B and all the other content providers participating in such business shall share such 50% of income according to the proportion of the usage of their business to the total usage.
+Party A will deduct the expenses for fee collection at 15% (or the actual fee collection expense rate if such actual rate exceeds 15%) as provided in the agreement executed with the fee collection agent.
+If the game package only includes multiple console games:
+
+Based on the amount of downloads of the console games, the sharing percentage among all CSPs in the package shall be calculated as follows:
+
+Total income of game package * (1 - bad debt rate) * (1 - sharing percentage for fee collection channel) *50% * (number of downloads of such CSP's online game/aggregate number of downloads of all console games contained in the game package)
+Based on the amount of logons of the online games, the sharing percentage among all CSPs in the package shall be calculated as follows:
+
+Total income of game package * (1 - bad debt rate) * (1 - sharing percentage for fee collection channel) *50% * (logons of such CSP's online game/sum of logons of all online games contained in the game package)
+If Party A discovers in its spot checks conducted from time to time that any game, software, business, works, content or service provided by Party B is not in compliance with laws, regulations, industry rules, Party A's management measures or contractual agreement, Party B shall pay Party A additional amount of performance bond at RMB5,000 per violation, or RMB10,000 per business, to be payable to by Party B within 10 working days after the results of copyright spot checks are posted.
+If Party A discovers that Party B has violated the Integrity Agreement attached hereto by bribing Party A's working personnel, Party A may elect to impose a penalty of RMB10,000 to 100,000, suspend cooperation for 1-3 years or terminate the cooperation depending on the seriousness of the violation and the consequences thus brought about, and any loss thus incurred to Party A shall be borne by Party B
+For the third time of the aforementioned violation, Party A will withhold the full amount of the performance bond already paid by Party B, and terminate the full-range business cooperation for one year.
+For the second time of the aforementioned violation, the amount of performance bond shall be additionally paid at RMB3,000 per time on the basis of the amount previous paid

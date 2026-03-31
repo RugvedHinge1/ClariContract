@@ -1,0 +1,65 @@
+
+
+--- CLAUSE 1 ---
+
+DISTRIBUTOR AGREEMENT
+Distributor
+WGT
+European Micro
+WatchGuard Technologies, Inc.
+November 5, 1997
+November 5, 1997
+The Term will commence on the Effective Date of this Agreement and      will remain in effect, unless sooner terminated under paragraphs 5.2, 5.3,      or 5.4, until the termination date specified in Exhibit A.
+September 30, 1997
+The Term will automatically renew for successive additional periods of one (1) year each, provided that: (a) Distributor has made all Guaranteed Minimum Purchases and has complied with the marketing requirements under paragraph 4.1(b); (b) the parties have agreed in writing upon the Guaranteed Minimum Purchase amounts and Product price discounts for the next subsequent one (1) year renewal period; (c) neither party provided the other party with notice of such party's intention not to renew this Agreement at least thirty (30) days prior to any year's Expiration Date; and (d) neither party provided the other party with such notice as may be required pursuant to paragraphs 5.2, 5.3 or 5.4.
+The Term will automatically renew for successive additional periods of one (1) year each, provided that: (a) Distributor has made all Guaranteed Minimum Purchases and has complied with the marketing requirements under paragraph 4.1(b); (b) the parties have agreed in writing upon the Guaranteed Minimum Purchase amounts and Product price discounts for the next subsequent one (1) year renewal period; (c) neither party provided the other party with notice of such party's intention not to renew this Agreement at least thirty (30) days prior to any year's Expiration Date; and (d) neither party provided the other party with such notice as may be required pursuant to paragraphs 5.2, 5.3 or 5.4.
+This Agreement will be governed by and interpreted in      accordance with the local laws of the State of Washington, U.S.A., without      regard to its conflicts of law provisions and not including the provisions      of the 1980 U.N. Convention in Contracts for the International Sale of      Goods.
+Upon the occurrence of any of the following,      Distributor may terminate the Term by giving WGT written notice of such      termination;
+WGT giving Distributor ninety (90) days' advance written notice of      termination at any time after the expiration of the Initial Term.
+for convenience whether or not extended beyond the Initial Term, provided      Distributor gives WGT thirty (30) days' advance written notice and, within      such thirty (30) day period, Distributor pays to WGT a lump-sum payment      equal to fifty (50%) of the unpaid balance of cumulative Guaranteed Minimum      Purchase amounts.
+Upon the occurrence of any of the following, WGT may      terminate the Term by giving Distributor written notice of such termination      for:
+
+--- CLAUSE 2 ---
+
+any material change in the general management, ownership or control of      Distributor, including without limitation the sale, transfer or      relinquishment by Distributor of any substantial interest in the ownership      of the business to be carried on by Distributor under this Agreement,      unless such change is approved in advance and in writing by an officer of      WGT;
+Upon the occurrence of any of the following, WGT may      terminate the Term by giving Distributor written notice of such termination      for:
+any assignment or attempted assignment of this Agreement by Distributor      without the prior written consent of WGT;
+Upon the occurrence of any of the following, WGT may      terminate the Term by giving Distributor written notice of such termination      for:
+Distributor will not assign all or any part of this Agreement      or any of its rights under this Agreement without the prior written consent      of WGT.
+During the Term, Distributor will make Gross      Purchases in an amount at least equal to the cumulative Guaranteed Minimum      Purchase amounts through committed orders placed pursuant to paragraph 3.5      and calling for shipment on or before the dates set forth in Exhibit A.
+Failure to Make Guaranteed Minimum Purchases. Upon any failure by      Distributor to make Gross Purchases in sufficient amounts to meet or exceed      the applicable cumulative Guaranteed Minimum Purchases, WGT may, at its      sole option and effective upon notice to Distributor, terminate this      Agreement. Distributor shall pay WGT fifty percent (50%) of the unpaid      balance of cumulative Guaranteed Minimum Purchase amounts as liquidated      damages.
+Section A.3 As a Full Service Master Distributor, Distributor agrees to sign up a minimum of 10 new WatchGuard resellers in the Territory within the Initial Term of the Agreement.
+WGT reserves all rights in and to the Trademarks and all      other trademarks and trade names used by WGT in connection with the      Products, but WGT grants to Distributor the nonexclusive right to use and      display the Trademarks during the Term to promote and identify the Product      in the Territory in connection with this Agreement.
+License Grant. Subject to the terms and conditions of this Agreement, WGT      grants to Distributor a nontransferable license to do the following in the      Territory during the Term:
+
+--- CLAUSE 3 ---
+
+(c)  use the Product internally for the sole purpose of providing this product      support specified in paragraph 4.1(c);
+
+--- CLAUSE 4 ---
+
+(d)  use and display the Trademarks in connection with marketing and      distributing the Product in the Territory pursuant to paragraphs (a) and      (b) above.
+Subject to the terms and conditions of this Agreement, WGT      grants to Distributor a nontransferable license to do the following in the      Territory during the Term:
+
+--- CLAUSE 5 ---
+
+(c)  use the Product internally for the sole purpose of providing this product      support specified in paragraph 4.1(c);
+
+--- CLAUSE 6 ---
+
+(d)  use and display the Trademarks in connection with marketing and      distributing the Product in the Territory pursuant to paragraphs (a) and      (b) above.
+return to WGT within twenty (20) days following the expiration or      termination of the Term, any and all (i) demonstration Product provided to      Distributor; (ii) Products not already paid for in full by Distributor; and      (iii) promotional literature, data, information and other items received by      Distributor under this Agreement;
+In the event of termination, Distributor will:
+Upon WGT's request, Distributor will      provide access to such records for examination, reproduction, and audit by      WGT or its representatives. Any such audit will be conducted at such times      and in such a manner so as not to unreasonably interfere with Distributor's      normal operations.
+EXCEPT AS PROVIDED IN PARAGRAPH 15, WGT'S      LIABILITY(WHETHER IN CONTRACT, WARRANTY, TORT (INCLUDING NEGLIGENCE WHETHER      ACTIVE, PASSIVE, IMPUTED), PRODUCT LIABILITY, STRICT LIABILITY OR OTHER      THEORY) UNDER THIS AGREEMENT OR WITH REGARD TO ANY PRODUCT OR OTHER ITEMS      FURNISHED UNDER THIS AGREEMENT WILL IN NO EVENT EXCEED THE COMPENSATION      PAID TO WGT CONCERNING SUCH PRODUCT UNDER THIS AGREEMENT.
+THE WARRANTIES OF WGT AND THE REMEDIES OF      DISTRIBUTOR SET FORTH IN PARGRAPHS 14 AND 15 ARE EXCLUSIVE AND IN      SUBSTITUTION FOR, AND DISTRIBUTOR HEREBY WAIVES, RELEASES AND DISCLAIMS.
+EXCEPT AS PROVIDED IN PARAGRAPH 15, WGT'S      LIABILITY(WHETHER IN CONTRACT, WARRANTY, TORT (INCLUDING NEGLIGENCE WHETHER      ACTIVE, PASSIVE, IMPUTED), PRODUCT LIABILITY, STRICT LIABILITY OR OTHER      THEORY) UNDER THIS AGREEMENT OR WITH REGARD TO ANY PRODUCT OR OTHER ITEMS      FURNISHED UNDER THIS AGREEMENT WILL IN NO EVENT EXCEED THE COMPENSATION      PAID TO WGT CONCERNING SUCH PRODUCT UNDER THIS AGREEMENT.
+IN NO EVENT WILL WGT BE LIABLE, WHETHER IN CONTRACT,      WARRANTY, TORT (INCLUDING NEGLIGENCE (WHETHER ACTIVE, PASSIVE OR IMPUTED),      PRODUCT LIABILITY, STRICT LIABILITY OR OTHER THEORY), TO DISTRIBUTOR OR TO      ANY RESELLER OF DISTRIBUTOR, END-USER OR OTHER PERSON OR ENTITY FOR COST OF      COVER OR FOR ANY INDIRECT, INCIDENTAL, SPECIAL OR CONSEQUENTIAL DAMAGES      (INCLUDING WITHOUT LIMITATION DAMAGES FOR LOSS OF PROFIT, BUSINESS OR DATA)      ARISING OUT OF ITS PERFORMANCE OR NONPERFORMANCE OF THIS AGREEMENT OR THE      USE OF, INABIILTY TO USE OR RESULTS OF USE OF THE PRODUCT.
+Therefore,      the parties have agreed upon the above payment of liquidated damages in      lieu of WGT's claim for actual damages from such breach.
+Distributor shall pay WGT fifty percent (50%) of the unpaid      balance of cumulative Guaranteed Minimum Purchase amounts as liquidated      damages.
+In order to receive the remedy provided for hereunder, Distributor shall
+
+--- CLAUSE 7 ---
+
+deliver to WGT a sample of the Product which Distributor finds to be      defective in workmanship or materials, or damaged in shipment prior to      Distributor assuming the risk of loss or damage , along with a written      explanation of the alleged defect within thirty (30) days from the later of      Distributor's initial receipt of such Product from WGT or from the delivery      of such Product to an end-user.
+Distributor will not register, attempt to register or assist anyone else to      register, directly or indirectly, the Trademarks or any copyright or other      proprietary rights associated with the Product in the Territory or      elsewhere other than in the name of WGT, without WGT's prior written      consent.

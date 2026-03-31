@@ -1,0 +1,44 @@
+SOFTWARE LICENSE AND MAINTENANCE AGREEMENT
+E-Path FX
+Licensee
+551 FX IB Associates, LLC
+Licensor
+SFG Financial Corp
+27th day of April  2009
+Subject to termination pursuant to this Agreement, the Non Exclusive license granted by Licensor to Licensee shall be for an initial  period of 36 months, commencing from the acceptance date, (the "Initial Period").
+The Agreement may be renewed for an additional period of  seven (7) years at the option of the Licensor.
+Accordingly, the parties agree that  the validity, interpretation and legal effect of this Agreement shall be governed by the internal laws of the State of New York, U.S.A., applicable to  contracts entered in and performed entirely within the State of New York, U.S.A. without regard to any conflict of law principles.
+During the Term of this Agreement and during the three year period after the expiration or termination of this  Agreement, the Licensee will not solicit any person employed by Licensor and/or its Affiliates to leave his or her employment with Licensor.
+In the event the Licensor declines or fails to exercise in full the Right of First Refusal before the expiration of the Exercise Period, the
+
+Licensee shall have the right to consummate the transaction with the third party.
+During the term of this Agreement, the Licensor shall have the right (the "Right of First Refusal"), for a period (the "Exercise Period")  expiring at 11:59 PM (Eastern Time) on the fifth (5th) business day after the giving of written notice by the Licensee that it has received a bonafide  offer from a third party to (ii) purchase all or substantially all of the assets of Licensee; or (ii) to engage in a merger or consolidation in which  Licensee is not the surviving corporation or in which, if Licensee is the surviving corporation, the owners of Licensee immediately prior to the  consummation of such merger or consolidation do not, immediately after consummation of such merger or consolidation, own stock or other  securities of Licensee that possess a majority of the voting power of all Licensee's outstanding stock and other securities and the power to elect a  majority of the members of Licensee's board of directors.
+For purposes of the preceding sentence, Licensor will be deemed to have reasonably withheld its consent to a Change of Control if any  person or entity who would acquire direct or indirect control (as defined below) of Licensee pursuant to such Change of Control then conducts a  business that is directly or indirectly competitive with a business then conducted by Licensor or any of its Affiliates and/or Licensor reasonably believes that Licensor's interests will be adversely effected by the continuing of this Agreement upon such a Change in Control.
+Upon the occurrence of any Change of Control (as defined below) this Agreement and all Licensee's rights and licenses hereunder  shall automatically terminate unless, prior to the occurrence of such Change of Control, Licensor has consented to such Change of Control in a  writing executed by an officer of Licensor; provided that Licensor will not unreasonably withhold its consent to the consummation of a Change of  Control.
+Any attempt to assign this Agreement or assign, sublicense and/or transfer in any  manner Licensee's license rights hereunder without such consent will be void and of no effect.
+Licensee agrees it shall not exchange, lease, sublease, distribute, assign, sell or otherwise transfer in any manner any right and/or interest  incident to the License Technology to any third party under any circumstances, without the prior written consent of the Licensor.
+Licensee may not assign this Agreement or assign, sublicense and/or transfer in any manner its license rights hereunder in  whole or in part without Licensor's prior written consent.
+Licensee will not sell, lease, lend, transfer, assign, hypothecate, or otherwise distribute the licensed programs to  any third party for use in the field of foreign exchange transactions unless the Licensee receives specific approval  of the Licensor.
+The rebates shall be payable in shares of Licensor's Common Stock; priced at $.25  cents per share.
+During the term of the non-exclusive license agreement, Licensor shall receive from Licensee one third (33%) of the gross  amounts earned by the Licensee from third parties applicable to the following areas of the Licensed Technology usage (if any),  ("Supplemental Payments"):
+
+(a) Clearing fees
+
+(b) Banking Rebates ("give-up fees")
+
+(c) Processing of half pips
+
+(d) Swap rates (swap interest rate differential)
+
+(e) Currency spreads
+The computation of the rebates received by Licensee shall be expressed as a fixed percentage (15%) of  Billable Platform Fees paid by Licensee to Licensor.
+Licensor hereby, subject to the terms and conditions of this Agreement and provided that Licensee makes  payments to Licensor as required under this Agreement, grants to Licensee a non-exclusive license to utilize  Licensed Technology solely in the Field of Use and subject to the additional restrictions set forth below and otherwise in this License Agreement.
+Licensee acknowledges that the grant of the license set forth in this Section is a non-exclusive license  and that the Licensor shall have the right to use and to license to other parties the Licensed Technology for any purpose  and in any manner as Licensor may determine in its sole discretion.
+Any  such audit shall be permitted by Licensee within 30 days of Licensee's receipt of a written request of Licensor.
+The cost of the audit will be borne by Licensor unless a discrepancy of more than five-percent (5%) is discovered, in which  case the cost of the audit shall be borne by Licensee.
+Licensee agrees to allow an independent Certified Public Accountant or other Audit Professional, (selected by mutual  agreement) to audit and analyze appropriate accounting records to ensure compliance with all terms of this Agreement.
+The Licensee agrees that neither the Licensor, nor any of its respective affiliates, employees, officers,  or agents, shall be liable for any loss, damage, cost or expense, (direct or indirect) except for direct  damages arising from the gross negligence of willful misconduct of the Licensor.
+IN NO EVENT SHALL LICENSOR BE LIABLE TO LICENSEE OR TO ANY THIRD PARTY FOR ANY SPECIAL, INDIRECT,  INCIDENTAL OR CONSEQUENTIAL DAMAGES (INCLUDING WITHOUT LIMITATION LOSS OF USE, DATA, BUSINESS OR PROFITS)  ARISING OUT OF OR IN CONNECTION WITH THIS AGREEMENT OR THE USE, OPERATION OR PERFORMANCE OF ANY OF THE  LICENSED TECHNOLOGY, WHETHER SUCH LIABILITY ARISES FROM ANY CLAIM BASED UPON CONTRACT, WARRANTY, TORT  (INCLUDING NEGLIGENCE), PRODUCT LIABILITY BREACH OR FAILURE OF EXPRESS OR IMPLIED WARRANTY OR CONDITION,  MISREPRESENTATION OR OTHERWISE, AND WHETHER OR NOT LICENSORHAS BEEN ADVISED OF THE POSSIBILITY OF SUCH LOSS  OR DAMAGE (INCLUDING, BUT NOT LIMITED TO, CLAIMS FOR LOSS OF DATA, GOODWILL, USE OF MONEY OR USE OF THE LICENSED TECHNOLOGY, INTERRUPTION IN USE OR AVAILABILITY OF DATA, STOPPAGE OF OTHER WORK OR IMPAIRMENT OR OTHER ASSETS), ARISING OUT OF BREACH OR FAILURE OF EXPRESS OR IMPLIED WARRANTY OR CONDITION, BREACH OF CONTRACT,  MISREPRESENTATION, NEGLIGENCE, STRICT LIABILITY IN TORT, OR OTHERWISE
+IN NO EVENT SHALL LICENSOR'S AGGREGATE CUMULATIVE TOTAL LIABILITY UNDER THIS AGREEMENT EXCEED ONE  HALF OF THE AMOUNT PAID BY THE LICENSEE TO Licensor HEREUNDER.
+NEITHER PARTY WILL BE LIABLE TO THE OTHER FOR DAMAGES OF ANY KIND, INCLUDING  WITHOUT LIMITATION INCIDENTAL OR CONSEQUENTIAL DAMAGES, DAMAGES FOR THE LOSS OF GOODWILL, PROSPECTIVE  PROFITS OR ANTICIPATED INCOME, OR DAMAGES RESULTING FROM ANY EXPENDITURES, INVESTMENTS, LEASES OR  COMMITMENTS MADE BY EITHER PARTY ON ACCOUNT OF THE TERMINATION OR EXPIRATION OF THIS AGREEMENT IN ACCORDANCE WITH ITS TERMS.
+Licensor shall assume no liability, both contingent and otherwise, which may arise out of or be in any  way related to the following; (a) furnishing, performance, maintenance, use of, or inability to use all or  any part of the system, (b) any fault in the delivery or operation of the system, (c) suspension or  termination of the Licensee's ability to use all or part of the system, or any inaccuracies or omissions  in any information or documentation provided, (d) any failure or delay suffered or allegedly suffered  by Licensee in initiating and terminating trades, (e) the termination of all or part of this Licensee  Agreement by the Licensor, (f) the termination or modification of any and all parts of the License.

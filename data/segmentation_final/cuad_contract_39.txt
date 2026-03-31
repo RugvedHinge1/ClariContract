@@ -1,0 +1,67 @@
+--- CLAUSE 1 ---
+
+The term of this Agreement (the “Term”) shall commence on the Effective Date and, unless earlier terminated pursuant to this Agreement, shall expire on the last day of the Royalty Term.
+
+--- CLAUSE 2 ---
+
+This Agreement and all disputes arising out of or relating to this Agreement shall be governed by and construed in accordance with the laws of the State of New York, without giving effect to any choice-of-law principles that would result in the application of the laws of another jurisdiction.
+
+--- CLAUSE 3 ---
+
+Except as expressly permitted under this Agreement, Vyera covenants that it shall not, directly or indirectly, Develop, Manufacture, Commercialize or otherwise exploit any Competitive Product in the Territory during the Royalty Term, including through an Affiliate, and Vyera shall purchase all of its requirements for supply of Licensed Product exclusively from CytoDyn in accordance with the Supply Agreement.
+
+--- CLAUSE 4 ---
+
+CytoDyn hereby grants to Vyera, and Vyera hereby accepts, an exclusive royalty-bearing license under the CytoDyn Patents, CytoDyn Know-How and Inventions, solely to Commercialize, use, offer for sale and sell Licensed Products in the Field and the Territory, and Vyera shall have exclusive responsibility for order acceptance, distribution, pricing (subject to this Agreement), promotion, invoicing, collections, and payment of rebates and chargebacks.
+
+--- CLAUSE 5 ---
+
+Vyera shall not Commercialize, nor authorize the Commercialization of, any Licensed Product outside the Field or outside the Territory, and the licenses granted to Vyera under this Agreement shall not be transferable or sublicensable without CytoDyn’s prior written consent.
+
+--- CLAUSE 6 ---
+
+Following the expiration of the Royalty Term with respect to a Licensed Product, the license granted under this Agreement for such Licensed Product shall become non-exclusive, fully paid-up, royalty-free, perpetual and irrevocable.
+
+--- CLAUSE 7 ---
+
+If Vyera acquires any rights in the Trademarks or Inventions by operation of law or otherwise, such rights shall be deemed irrevocably assigned to CytoDyn, and to the extent any such assignment is unlawful, Vyera hereby grants CytoDyn an exclusive, irrevocable, worldwide, royalty-free, transferable and sublicensable license to such rights.
+
+--- CLAUSE 8 ---
+
+CytoDyn shall have the right to terminate this Agreement in its entirety upon written notice to Vyera upon the occurrence of specified events, including Vyera’s uncured failure to meet Minimum Requirements, breach of competitive restrictions, or challenge to the validity or enforceability of CytoDyn Patents.
+
+--- CLAUSE 9 ---
+
+Vyera shall have the right to terminate this Agreement in its entirety at any time following the second anniversary of the First Commercial Sale of the Licensed Product, for any reason or no reason, upon one hundred eighty (180) days’ prior written notice to CytoDyn.
+
+--- CLAUSE 10 ---
+
+A Change of Control shall be deemed an assignment of this Agreement, and if Vyera undergoes a Change of Control involving a Third Party engaged in Competitive Products, Vyera shall divest such Competitive Product rights, cease such activities, or terminate this Agreement in accordance with the procedures set forth herein.
+
+--- CLAUSE 11 ---
+
+CytoDyn may assign this Agreement to a qualified Third Party without Vyera’s consent, and Vyera may assign this Agreement to an Affiliate or successor to substantially all of its business with CytoDyn’s consent not unreasonably withheld, and any prohibited assignment shall be null and void.
+
+--- CLAUSE 12 ---
+
+Vyera shall pay to CytoDyn royalties equal to fifty percent (50%) of Net Sales of Licensed Products in the Territory during the Royalty Term, subject to a step-down in the royalty rate after the Step-Down Date as provided in this Agreement.
+
+--- CLAUSE 13 ---
+
+Upon termination by Vyera, the Parties shall negotiate in good faith a Transition Services Agreement under which Vyera shall provide Commercialization transition services to CytoDyn for up to six (6) months at actual cost plus ten percent (10%), subject to the limitations set forth herein.
+
+--- CLAUSE 14 ---
+
+Vyera and its Affiliates shall maintain accurate records relating to Net Sales and royalties, which may be audited by CytoDyn no more than once per calendar year by an independent certified public accountant upon reasonable prior notice.
+
+--- CLAUSE 15 ---
+
+Except for indemnification obligations and breaches of confidentiality, neither Party shall be liable to the other for any indirect, incidental, consequential, special, exemplary or punitive damages, and royalties and milestones payable to CytoDyn may constitute direct damages to the extent awarded in accordance with this Agreement.
+
+--- CLAUSE 16 ---
+
+Each Party shall maintain commercially reasonable general liability, product liability and other appropriate insurance during the Term and shall provide certificates of insurance and notice of material changes upon request.
+
+--- CLAUSE 17 ---
+
+Neither Vyera nor its Affiliates shall directly or indirectly challenge, or assist any Third Party to challenge, the patentability, validity or enforceability of any CytoDyn Patents, and any such challenge shall constitute grounds for immediate termination by CytoDyn.

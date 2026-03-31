@@ -1,0 +1,43 @@
+Cooperation Agreement
+Beike Internet Security Technology Co., Ltd.
+Party A
+Party B
+Baidu Online Network Technology (Beijing) Co., Ltd.
+April 2013
+This Agreement is effective on the day of May 1, 2013 and the effective term is the same as the Cooperation Term.
+This Agreement is effective from the date of its date of signature and chop, and any other agreement between the parties regarding to matters which are similar to the cooperation contents hereunder shall be terminated automatically.
+This Agreement is effective on the day of May 1, 2013 and the effective term is the same as the Cooperation Ter
+The Cooperation Term of the parties shall be two years from May 1, 2013 to April 30, 2015.
+One month prior to the expiry of the Cooperation Term, the parties may further negotiate the cooperation forms, if fails, this Agreement will be terminated upon expiry.
+The execution, validity, construction, enforcement and the settlement of any disputes herefrom shall be governed by PRC Laws.
+6. Mix of competing business
+
+Amend the pattern of the Union product or competing business to mislead users.
+All act which may damage the right of user of Baidu promotion, damage user experience, disturb market cooperation order of the Union, adversely affect Baidu product and business reputation of Baidu, constitute unfair competition against Baidu or violate legal right of Baidu are forbidden by the Union, including but not limited to:
+During the cooperation between the parties, Party A agrees not to enter into any form of cooperation with Qihoo 360, unless PartyA needs such cooperation with Qihoo 360 for business or technology and Party B has provided its prior consent.
+5. Breach of exclusivity clause
+
+Breach the exclusivity agreement with Baidu to engage in competing business.
+All act which may damage the right of user of Baidu promotion, damage user experience, disturb market cooperation order of the Union, adversely affect Baidu product and business reputation of Baidu, constitute unfair competition against Baidu or violate legal right of Baidu are forbidden by the Union, including but not limited to:
+During the cooperation between the parties, Party A agrees not to enter into any form of cooperation with Qihoo 360, unless PartyA needs such cooperation with Qihoo 360 for business or technology and Party B has provided its prior consent.
+(7) If the default traffic is more than ***, the share of revenues for the non-default traffic is ***%, and the share of revenuesfor the default traffic is ***%;
+
+  (8) If the default traffic is more than ***, the share of revenues for the non-default traffic is ***%, and the share of revenuesfor the default traffic is ***%; and
+
+  (9) If the default traffic is more than ***, the share of revenues for the non-default traffic is ***%, and the share of revenuesfor the default traffic is ***%.
+The Actual Revenues of the parties arising from the Baidu promotion services in the search results pages shall be dividedproportionately, and Party A shall bear the taxes payable on its own share of revenues:
+
+  (1) The address bar, search bar, homepage/blank page of Cheetah Browser shall use Baidu Search as default search engineservice;
+
+  (2) The default traffic shall mean the default traffic of the website address site and the traffic of the Cheetah Browser;
+
+  (3) The monthly average daily non-default traffic shall not exceed the default traffic. If it does, then the traffic in excess willnot form part of the basis for calculating the share of revenues;
+
+  (4) If the default traffic is lower than ***, the share of revenues for the non-default traffic is ***%, and the share of revenuesfor the default traffic is ***%;
+
+  (5) If the default traffic is more than ***, the share of revenues for the non-default traffic is ***%, and the share of revenuesfor the default traffic is ***%;
+
+  (6) If the default traffic is more than ***, the share of revenues for the non-default traffic is ***%, and the share of revenuesfor the default traffic is ***%;
+In addition, Party A shall not use the functions and information provided by Party B to carry out any commercial activities.
+Party A shall not assign to any third party the functions and contents used in the website column(s) that are made the subject matter of this cooperation agreement.
+In the event that Party B breaches this covenant, Party A has the right to terminate this Agreement at any time and require Party B to pay 30% of Party A's share of revenues as liquidated damages.

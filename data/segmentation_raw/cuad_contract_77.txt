@@ -1,0 +1,35 @@
+CLAUSE 1 — Term & Renewal
+The initial term of this Agreement shall commence on the Effective Date and shall continue for five (5) years thereafter unless terminated earlier pursuant to this Agreement. Thereafter, this Agreement shall automatically renew for one additional three (3) year term unless either party provides written notice of non-renewal at least ninety (90) days prior to the expiration of the Initial Term.
+
+CLAUSE 2 — Governing Law
+This Agreement shall be governed by and construed in accordance with the internal laws of the State of Nevada, without giving effect to any choice or conflict of law principles.
+
+CLAUSE 3 — Grant of Exclusive Content License
+Subject to Licensee’s ongoing compliance with this Agreement, Licensor grants Licensee an exclusive (except as expressly reserved), non-transferable and non-sublicensable license during the Term to reproduce, perform, display, transmit, and distribute the Licensed Content on the Licensee Site and Related Media solely for use by End Users within the Territory, as set forth in Schedule 1.
+
+CLAUSE 4 — Change of Control as Assignment
+Any merger, consolidation, or reorganization involving Licensee shall be deemed a transfer of rights or obligations under this Agreement requiring Licensor’s prior written consent.
+
+CLAUSE 5 — Assignment Restrictions
+Licensee shall not assign, delegate, or otherwise transfer any rights, obligations, or performance under this Agreement, whether voluntarily, involuntarily, by operation of law or otherwise, without Licensor’s prior written consent. Any attempted assignment in violation of this provision shall be void.
+
+CLAUSE 6 — Royalty Payments
+In addition to the License Fee, Licensee shall pay Licensor a royalty calculated as a percentage of Gross Revenue in accordance with the Royalty Schedule set forth in this Agreement.
+
+CLAUSE 7 — Trademark License
+Licensor grants Licensee a limited, non-exclusive, non-transferable, and non-sublicensable royalty-free license during the Term to use designated Licensor Marks solely to provide attribution, comply with obligations under this Agreement, and market or promote the Licensed Content, subject to Licensor’s prior written approval for each use.
+
+CLAUSE 8 — Audit Rights
+Licensee shall maintain accurate books and records and make them available for audit by Licensor during normal business hours, upon reasonable prior notice, no more than once per calendar year unless a prior audit reveals underpayment.
+
+CLAUSE 9 — Audit Cost Allocation
+Licensor shall bear the cost of any audit unless the audit reveals a payment or reporting discrepancy of five percent (5%) or more, in which case Licensee shall reimburse Licensor for the reasonable cost of the audit.
+
+CLAUSE 10 — Indemnity Carve-Out
+The limitations of liability set forth in this Agreement shall not apply to Licensee’s indemnification obligations or to losses arising from Licensee’s gross negligence or willful misconduct.
+
+CLAUSE 11 — Limitation of Liability
+Each party’s total liability arising out of or related to this Agreement shall not exceed the aggregate amounts paid or payable to Licensor during the twelve (12) months preceding the event giving rise to the claim.
+
+CLAUSE 12 — Exclusion of Consequential Damages
+Neither party shall be liable for any indirect, incidental, consequential, special, exemplary, or punitive damages, including loss of business, revenue, or anticipated profits, regardless of foreseeability.

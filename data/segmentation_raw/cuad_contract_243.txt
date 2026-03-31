@@ -1,0 +1,47 @@
+--- CLAUSE 1 ---
+
+The provisions of this Agreement, including all license rights granted herein, shall be perpetual and shall not be terminable or revocable for any reason.
+
+--- CLAUSE 2 ---
+
+This Agreement shall be governed by, and construed and enforced in accordance with, the laws of the State of Delaware, without regard to any conflict or choice-of-law rules that would result in the application of the laws of another jurisdiction.
+
+--- CLAUSE 3 ---
+
+No Party may assign, delegate, sell, or otherwise transfer any rights or obligations under this Agreement, whether by operation of law or otherwise, without the express prior written consent of the other Parties, except as expressly permitted herein, and any assignment in violation of this provision shall be void.
+
+--- CLAUSE 4 ---
+
+Each Assignor Party hereby irrevocably assigns, and agrees to assign, to the applicable Assignee Party all right, title, and interest in and to the Assigned Intellectual Property Rights, including all Performer Foreground and Requester Foreground Intellectual Property Rights conceived or created in the course of services as described herein.
+
+--- CLAUSE 5 ---
+
+Otis and Carrier, on behalf of themselves and their respective group members, hereby irrevocably assign to UTC all right, title, and interest in and to the United Technologies Trademarks, including all goodwill and all registrations and applications for registration thereof worldwide.
+
+--- CLAUSE 6 ---
+
+Subject to the applicable field restrictions, each Licensor Party hereby grants to the applicable Licensee Party a royalty-free, non-exclusive, perpetual, irrevocable, fully paid-up, worldwide license, with the right to sublicense as provided herein, to exploit the Licensed Intellectual Property Rights owned by the Licensor Party immediately following the assignments contemplated by this Agreement.
+
+--- CLAUSE 7 ---
+
+The Licensed Intellectual Property Rights shall include Licensed Patents and other Intellectual Property Rights that are used in, necessary for, or contemplated to be used in the Licensee Party’s business within the applicable field, excluding any Intellectual Property Rights governed by an Excluded Agreement.
+
+--- CLAUSE 8 ---
+
+UTC hereby grants to Otis and Carrier a limited, non-exclusive, non-transferable, personal, and non-sublicensable right to continue temporarily using the United Technologies Trademarks following the Effective Time solely to the extent of pre-separation use, subject to compliance with applicable quality standards and the obligation to eliminate such use diligently.
+
+--- CLAUSE 9 ---
+
+Otis and Carrier shall not hold themselves out as having any affiliation with UTC or any member of the UTC Group and shall not register, renew, or assist any third party in registering or renewing any United Technologies Trademark.
+
+--- CLAUSE 10 ---
+
+In the event of any breach of this Agreement, the sole remedies available to the non-breaching Party shall be monetary damages or equitable relief, including specific performance, and each Party irrevocably waives any right to seek rescission or termination of this Agreement or any license rights granted herein.
+
+--- CLAUSE 11 ---
+
+Except in the case of willful and intentional breach or fraud, no Party or its Affiliates shall be liable for any consequential, incidental, special, indirect, punitive, or exemplary damages, including lost profits or diminution in value, arising out of or relating to this Agreement, regardless of foreseeability or theory of liability.
+
+--- CLAUSE 12 ---
+
+Otis and Carrier irrevocably agree not to challenge the ownership, validity, or enforceability of any United Technologies Trademark or any registration thereof in any jurisdiction.

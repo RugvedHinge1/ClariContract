@@ -1,0 +1,59 @@
+Clause 1 — Term and Renewal
+
+This Agreement shall commence on the Effective Date and, unless earlier terminated in accordance with this Agreement, shall continue for a period of three (3) years. Thereafter, this Agreement shall automatically renew for successive one (1) year terms unless either Party provides written notice of non-renewal no later than six (6) months prior to the expiration of the then-current term.
+
+Clause 2 — Governing Law
+
+This Agreement shall be governed by and construed in accordance with the laws of the State of California, U.S.A., without regard to its conflict of laws principles.
+
+Clause 3 — Convenience Termination
+
+Either Party may terminate this Agreement for convenience upon one hundred eighty (180) days’ prior written notice to the other Party.
+
+Clause 4 — Assignment and Delegation
+
+No Party may assign or delegate this Agreement, in whole or in part, without the prior written consent of the other Party, except that either Party may assign this Agreement to a wholly-owned subsidiary. Any attempted assignment or delegation in violation of this Clause shall be null and void.
+
+Clause 5 — Subcontracting Restrictions
+
+IAC shall not engage any subcontractor in connection with the manufacture of Products without Sonos’ prior written approval. IAC shall remain fully responsible for the acts and omissions of any approved subcontractor.
+
+Clause 6 — Intellectual Property Ownership
+
+All Product Customizations created by IAC or any subcontractor shall be deemed “work made for hire” to the maximum extent permitted by law and shall be the exclusive property of Sonos. To the extent any such rights do not vest automatically, IAC hereby irrevocably assigns all right, title, and interest therein to Sonos.
+
+Clause 7 — Intellectual Property Assignment and Cooperation
+
+IAC shall secure all intellectual property rights created by its subcontractors relating to the Products and shall assign such rights to Sonos. IAC shall execute any documents reasonably required by Sonos, at Sonos’ expense, to perfect such ownership.
+
+Clause 8 — License Grant to Manufacturer
+
+Subject to the terms of this Agreement, Sonos grants IAC a non-exclusive, non-transferable, royalty-free license to manufacture the Products solely for Sonos and to embed specified software solely as required for such manufacture.
+
+Clause 9 — Trademark Usage
+
+Sonos authorizes IAC to use Sonos trademarks solely as specified by Sonos and solely in connection with the manufacture of Products under this Agreement. No other use is permitted.
+
+Clause 10 — Manufacturing Transition Cooperation
+
+Upon termination or transfer of manufacturing, IAC shall cooperate in good faith to ensure an orderly transition of manufacturing to Sonos or a third party designated by Sonos, without disruption to supply.
+
+Clause 11 — Audit and Inspection Rights
+
+Sonos shall have the right, upon reasonable prior notice and during normal business hours, to inspect IAC’s manufacturing facilities, records, processes, and quality systems to verify compliance with this Agreement. Such inspections shall not unreasonably interfere with IAC’s operations.
+
+Clause 12 — Limitation of Liability
+
+Except for breaches of intellectual property ownership, confidentiality, or indemnification obligations, neither Party shall be liable for indirect, incidental, or consequential damages. Each Party’s total liability shall not exceed the amounts paid by Sonos for Products during the applicable look-back period, except for liability arising from personal injury, death, or property damage.
+
+Clause 13 — Warranty
+
+IAC warrants that each Product shall be free from defects in workmanship and manufacturing and shall conform to the applicable Statement of Work for a specified warranty period following manufacture.
+
+Clause 14 — Insurance
+
+Each Party shall maintain insurance coverage sufficient to satisfy its obligations under this Agreement and consistent with industry standards. Coverage shall remain in effect for a specified period following termination or expiration.
+
+Clause 15 — Non-Challenge of Trademarks
+
+IAC shall not challenge, contest, or assist any third party in challenging Sonos trademarks, nor attempt to register any confusingly similar marks.

@@ -1,0 +1,41 @@
+--- CLAUSE 1 ---
+This Agreement shall become effective as of the date first set forth above and shall continue in full force and effect until terminated as provided herein, and the services described herein to be provided by the Contractor shall begin upon execution and delivery of this Agreement and shall continue until termination of the Contractor’s activities to administer the Notes hereunder.
+
+--- CLAUSE 2 ---
+This Agreement shall be governed by and construed in accordance with the laws of the State of Minnesota, without regard to its conflict of law principles.
+
+--- CLAUSE 3 ---
+The Contractor may terminate this Agreement by giving ninety (90) days’ prior written notice to the Company, and the Company may terminate this Agreement by giving sixty (60) days’ prior written notice to the Contractor.
+
+--- CLAUSE 4 ---
+The Company or the Contractor may terminate this Agreement at any time in whole or in part as otherwise provided herein, and in such event, the Contractor shall be paid fees incurred up to the date of such termination plus its accrued expenses within thirty (30) days of such termination.
+
+--- CLAUSE 5 ---
+The Contractor shall not assign this Agreement or any of its rights, powers, duties, or obligations hereunder without the express prior written consent of the Company, which consent shall not be unreasonably withheld, and neither party may otherwise assign its rights or obligations under this Agreement without the written consent of the other party.
+
+--- CLAUSE 6 ---
+In the event that the Company engages a third party to perform any of the obligations of the Contractor under this Agreement, the Company shall provide written notice to the Contractor, and upon such notice, the Contractor shall be relieved of any obligations for which the third party was engaged.
+
+--- CLAUSE 7 ---
+In consideration of the Contractor’s agreement to provide services under this Agreement, the Company shall pay the Contractor a monthly service fee of $7.50 per note based on the maximum number of notes outstanding during the applicable month, subject to a monthly minimum payment of $2,500.
+
+--- CLAUSE 8 ---
+Any and all web pages used by the Contractor in connection with the Offering, together with all associated proprietary rights, shall be owned exclusively by the Company.
+
+--- CLAUSE 9 ---
+During the term of this Agreement, the Company grants the Contractor a limited license to use the Company’s logos, corporate colors, trademarks, trade names, fonts, and other elements of corporate identity in advertisements and marketing materials related to the Notes and on the Contractor’s website, subject to the Company’s prior written approval of each specific use, which approval shall not be unreasonably withheld.
+
+--- CLAUSE 10 ---
+Upon termination of this Agreement or upon instruction by the Company, the Contractor shall promptly deliver to the Company or its designee all Note files, records, computerized data, servicing software (except as prohibited by third-party licenses), and all monies collected in connection with the Renewable Note Program, less any fees or expenses due to the Contractor, and shall use best efforts to effect an orderly and efficient transition of Note administration.
+
+--- CLAUSE 11 ---
+The Company and its agents may, at any reasonable time, inspect documents, files, books, and records relating to the Renewable Note Program, and the Contractor shall provide copies of such materials upon request as soon as reasonably practicable at the Company’s expense.
+
+--- CLAUSE 12 ---
+The Contractor shall take all reasonable additional actions requested by the Company to verify compliance with this Agreement, including providing certificates of insurance and permitting inspection of its premises, books, and records.
+
+--- CLAUSE 13 ---
+The Contractor represents that it maintains insurance coverage in full force and effect with insurers of recognized financial responsibility in amounts customary for its business and comparable to similar companies, and that it has no reason to believe such coverage cannot be renewed or replaced without materially adverse impact on its business operations.
+
+--- CLAUSE 14 ---
+Any successor of a party or controlling person, or any legal representative thereof, shall be entitled to the benefits of the applicable indemnity and contribution obligations under this Agreement.

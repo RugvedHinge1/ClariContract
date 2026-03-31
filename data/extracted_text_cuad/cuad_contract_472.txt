@@ -1,0 +1,16 @@
+MAINTENANCE AGREEMENT
+MORPHO
+XIMAGE
+XIMAGE corporation
+SAGEM S.A.
+31 January, 1994
+December 10, 1993
+XIMAGE's obligations hereunder shall become effective upon the      "Effective Date" and, unless sooner terminated as provided herein, shall      remain in full force and effect for at least one year thereafter.
+This      Agreement shall automatically renew for consecutive one (1) year terms      at XIMAGE's then prevailing rates at the end of each one (1) year term      unless either party gives at least sixty (60) days prior written notice      of the non-renewal of this Agreement.
+This      Agreement shall automatically renew for consecutive one (1) year terms      at XIMAGE's then prevailing rates at the end of each one (1) year term      unless either party gives at least sixty (60) days prior written notice      of the non-renewal of this Agreement.
+The interests of MORPHO in this Agreement are personal and shall not be      assigned, transferred, shared or divided in any manner by MORPHO without a      prior written consent of XIMAGE.
+All interventions on site are subject to a minimum total charge of      $2,000.
+In addition, XIMAGE will provide the      following as additional Customer Support Services:
+(c)  give title to all modifications and improvements to the PSS           Software which XIMAGE generally makes available to its other           customers (at no additional Charge) under standard software           maintenance agreements relating to the Software.
+MORPHO agrees that XIMAGE's total liability to MORPHO for any damages      suffered in connection with, or arising out of, this Agreement or      MORPHO's use of any documentation, product or service provided (or to be      provided) hereunder, regardless of whether any such liability is based      upon contract, tort or other basis, shall be limited to an amount not to      exceed the basic Monthly Maintenance Charges, for a sixty (60) day term      under this Agreement.
+IN NO EVENT SHALL, XIMAGE BE LIABLE TO MORPHO FOR ANY INCIDENTAL,      CONSEQUENTIAL, SPECIAL OR INDIRECT DAMAGES (INCLUDING WITHOUT      LIMITATION, DAMAGES ARISING FROM LOSS OF BUSINESS, DATA, PROFITS OR      GOODWILL) INCURRED OR SUFFERED BY MORPHO IN CONNECTION WITH, OR ARISING      OUT OF, THIS AGREEMENT OR MORPHO'S USE OF ANY DOCUMENTATION OR SOFTWARE      OR SERVICES PROVIDED, OR TO BE PROVIDED, HEREUNDER, EVEN IF XIMAGE HAS      BEEN APPRISED OF THE LIKELIHOOD OF THE SAME. NO ACTION, REGARDLESS OF      FORM, RELATED TO TRANSACTIONS OCCURRING UNDER, OR CONTEMPLATED BY, THIS      AGREEMENT MAY BE BROUGHT BY EITHER PARTY MORE THAN ONE (1) YEAR AFTER      THE CAUSE OF ACTION HAS ACCRUED.
